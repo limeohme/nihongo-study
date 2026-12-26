@@ -1,0 +1,152 @@
+{
+  "lesson": 32,
+  "title": "Advice and Predictions",
+  "vocab": [
+    { "id": "L32-V001", "kana": "うんどうします", "kanji": "運動します", "en": "exercise", "pos": "verb3" },
+    { "id": "L32-V002", "kana": "せいこうします", "kanji": "成功します", "en": "succeed", "pos": "verb3" },
+    { "id": "L32-V003", "kana": "しっぱいします", "kanji": "失敗します", "en": "fail", "pos": "verb3", "note": "しけんに しっぱいします" },
+    { "id": "L32-V004", "kana": "やみます", "en": "stop (rain, snow)", "pos": "verb1", "note": "あめが やみます" },
+    { "id": "L32-V005", "kana": "はれます", "kanji": "晴れます", "en": "clear up, be sunny", "pos": "verb2" },
+    { "id": "L32-V006", "kana": "くもります", "kanji": "曇ります", "en": "become cloudy", "pos": "verb1" },
+    { "id": "L32-V007", "kana": "つづきます", "kanji": "続きます", "en": "continue, last", "pos": "verb1", "note": "Intransitive: ねつが つづきます" },
+    { "id": "L32-V008", "kana": "ひきます", "en": "catch (a cold)", "pos": "verb1", "note": "かぜを ひきます" },
+    { "id": "L32-V009", "kana": "ひやします", "kanji": "冷やします", "en": "cool, chill", "pos": "verb1" },
+    { "id": "L32-V010", "kana": "こみます", "kanji": "込みます", "en": "get crowded", "pos": "verb1", "note": "みちが こんで います" },
+    { "id": "L32-V011", "kana": "むりを します", "kanji": "無理を します", "en": "overdo it, push oneself too hard", "pos": "verb3" },
+    { "id": "L32-V012", "kana": "じゅうぶん", "kanji": "十分", "en": "enough, sufficient", "pos": "na-adj" },
+    { "id": "L32-V013", "kana": "おかしい", "en": "strange, funny", "pos": "i-adj" },
+    { "id": "L32-V014", "kana": "うるさい", "en": "noisy", "pos": "i-adj" },
+    { "id": "L32-V015", "kana": "やけど", "en": "burn (injury)", "pos": "noun", "note": "やけどを します" },
+    { "id": "L32-V016", "kana": "けが", "en": "injury", "pos": "noun", "note": "けがを します" },
+    { "id": "L32-V017", "kana": "せき", "en": "cough", "pos": "noun", "note": "せきを します ／ せきが でます" },
+    { "id": "L32-V018", "kana": "インフルエンザ", "en": "influenza, flu", "pos": "noun" },
+    { "id": "L32-V019", "kana": "つかれ", "kanji": "疲れ", "en": "tiredness, fatigue", "pos": "noun", "note": "Noun from つかれます." },
+    { "id": "L32-V020", "kana": "い", "kanji": "胃", "en": "stomach (organ)", "pos": "noun" },
+    { "id": "L32-V021", "kana": "ストレス", "en": "stress", "pos": "noun" },
+    { "id": "L32-V022", "kana": "けんこう", "kanji": "健康", "en": "health", "pos": "noun" },
+    { "id": "L32-V023", "kana": "つゆ", "kanji": "梅雨", "en": "rainy season", "pos": "noun" },
+    { "id": "L32-V024", "kana": "たいよう", "kanji": "太陽", "en": "sun", "pos": "noun" },
+    { "id": "L32-V025", "kana": "ほし", "kanji": "星", "en": "star", "pos": "noun" },
+    { "id": "L32-V026", "kana": "かぜ", "kanji": "風", "en": "wind", "pos": "noun", "note": "Same sound as かぜ (a cold), which is written 風邪." },
+    { "id": "L32-V027", "kana": "おおゆき", "kanji": "大雪", "en": "heavy snow", "pos": "noun" },
+    { "id": "L32-V028", "kana": "てんきよほう", "kanji": "天気予報", "en": "weather forecast", "pos": "noun" },
+    { "id": "L32-V029", "kana": "とうざいなんぼく", "kanji": "東西南北", "en": "north, south, east and west", "pos": "noun" },
+    { "id": "L32-V030", "kana": "こくさい～", "kanji": "国際～", "en": "international ～", "pos": "other", "note": "こくさいでんわ = international call" },
+    { "id": "L32-V031", "kana": "すいどう", "kanji": "水道", "en": "tap water, water supply", "pos": "noun" },
+    { "id": "L32-V032", "kana": "エンジン", "en": "engine", "pos": "noun" },
+    { "id": "L32-V033", "kana": "チーム", "en": "team", "pos": "noun" },
+    { "id": "L32-V034", "kana": "こんや", "kanji": "今夜", "en": "tonight", "pos": "noun" },
+    { "id": "L32-V035", "kana": "ゆうがた", "kanji": "夕方", "en": "early evening", "pos": "noun" },
+    { "id": "L32-V036", "kana": "おそく", "kanji": "遅く", "en": "late", "pos": "adverb", "note": "よる おそくまで = until late at night" },
+    { "id": "L32-V037", "kana": "もしかしたら", "en": "perhaps, possibly", "pos": "adverb", "note": "Used with ～かもしれません." },
+    { "id": "L32-V038", "kana": "こいびと", "kanji": "恋人", "en": "boyfriend, girlfriend, partner", "pos": "noun" },
+    { "id": "L32-V039", "kana": "それは いけませんね。", "en": "That's too bad. (to someone who is unwell)", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L32-G1",
+      "pattern": "V-た ／ V-ない ほうが いいです",
+      "meaning": "you should / you'd better (not) do…",
+      "explanation": "Use this to give advice about a particular situation. For positive advice use the た-form (やすんだ ほうが いいです), even though the action hasn't happened yet; for negative advice use the ない-form (はいらない ほうが いいです), never なかった. It hints that something bad may happen otherwise, so it can sound strong; add よ to sound caring, and avoid it with superiors. For a light suggestion use ～たら どうですか instead.",
+      "examples": [
+        { "jp": "熱がありますから、今日は早く寝たほうがいいですよ。", "kana": "ねつが ありますから、きょうは はやく ねた ほうが いいですよ。", "en": "You have a fever, so you'd better go to bed early today." },
+        { "jp": "やけどをしたときは、すぐ水で冷やしたほうがいいです。", "kana": "やけどを した ときは、すぐ みずで ひやした ほうが いいです。", "en": "When you burn yourself, you should cool it with water right away." },
+        { "jp": "今夜は車で出かけないほうがいいですよ。大雪ですから。", "kana": "こんやは くるまで でかけない ほうが いいですよ。おおゆきですから。", "en": "You'd better not go out by car tonight, because there's heavy snow." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "せきが でますね。びょういんへ ＿＿ ほうが いいですよ。", "en": "You have a cough. You'd better go to the hospital.", "choices": ["いって", "いった", "いきます"], "answer": 1, "explain": "Positive advice takes the た-form." },
+        { "type": "choice", "prompt": "かぜですか。じゃ、おふろに ＿＿ ほうが いいですよ。", "en": "Do you have a cold? Then you'd better not take a bath.", "choices": ["はいらない", "はいらなかった", "はいらなくて"], "answer": 0, "explain": "Negative advice always takes the plain ない-form." },
+        { "type": "choice", "prompt": "よる おそくまで しごとを ＿＿ ほうが いいです。からだに わるいですから。", "en": "You'd better not work until late at night. It's bad for your health.", "choices": ["した", "したい", "しない"], "answer": 2, "explain": "The reason is that it's bad for you, so the advice is negative: しない." },
+        { "type": "choice", "prompt": "あめが ふりますから、かさを もって ＿＿ ほうが いいです。", "en": "It's going to rain, so you should take an umbrella.", "choices": ["いって", "いこう", "いった"], "answer": 2, "explain": "た-form + ほうが いいです." },
+        { "type": "input", "prompt": "からだに いいですから、まいにち ＿＿ ほうが いいです。（うんどうします）", "en": "You should exercise every day, because it's good for you.", "answer": "うんどうした", "explain": "た-form of うんどうします is うんどうした." },
+        { "type": "input", "prompt": "つかれて いますね。きょうは むりを ＿＿ ほうが いいですよ。（しません）", "en": "You're tired, aren't you? You'd better not overdo it today.", "answer": "しない", "explain": "ない-form of します is しない." }
+      ]
+    },
+    {
+      "id": "L32-G2",
+      "pattern": "plain form ＋ でしょう",
+      "meaning": "will probably…, I expect…",
+      "explanation": "でしょう makes a prediction from information you have, and is typical of weather forecasts. It follows the plain form of verbs and い-adjectives; な-adjectives and nouns drop だ: あした あめでしょう, not あめだでしょう. Said with falling intonation it means \"probably\"; ～でしょう？ with rising intonation checks agreement (\"right?\"), as you learned in Book I. As a question, ～でしょうか sounds softer than ～ですか.",
+      "examples": [
+        { "jp": "明日は晴れるでしょう。", "kana": "あしたは はれるでしょう。", "en": "It will probably be sunny tomorrow." },
+        { "jp": "夕方は道が込むでしょう。", "kana": "ゆうがたは みちが こむでしょう。", "en": "The roads will probably get crowded in the early evening." },
+        { "jp": "今夜は星がきれいでしょう。", "kana": "こんやは ほしが きれいでしょう。", "en": "The stars will probably be beautiful tonight." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "あしたは ゆきが ＿＿でしょう。", "en": "It will probably snow tomorrow.", "choices": ["ふります", "ふる", "ふって"], "answer": 1, "explain": "Use the plain form before でしょう." },
+        { "type": "choice", "prompt": "あしたの てんきは ＿＿でしょう。", "en": "It will probably rain tomorrow.", "choices": ["あめ", "あめだ", "あめな"], "answer": 0, "explain": "Nouns connect directly to でしょう, without だ." },
+        { "type": "choice", "prompt": "きたの まちは もう ＿＿でしょう。", "en": "It's probably cold already in the northern towns.", "choices": ["さむく", "さむくて", "さむい"], "answer": 2, "explain": "い-adjectives stay in the plain form before でしょう." },
+        { "type": "choice", "prompt": "にちようびは デパートが ＿＿でしょう。", "en": "The department store will probably be lively on Sunday.", "choices": ["にぎやかな", "にぎやか", "にぎやかだ"], "answer": 1, "explain": "な-adjectives drop だ/な before でしょう." },
+        { "type": "input", "prompt": "かれは しけんに ＿＿でしょう。（せいこうします）", "en": "He will probably succeed in the exam.", "answer": "せいこうする", "explain": "The plain form of せいこうします is せいこうする." },
+        { "type": "input", "prompt": "かぜが つよいですから、ふねは ＿＿でしょう。（でません）", "en": "The wind is strong, so the ship probably won't leave.", "answer": "でない", "explain": "The plain negative of でます is でない." }
+      ]
+    },
+    {
+      "id": "L32-G3",
+      "pattern": "plain form ＋ かも しれません",
+      "meaning": "might…, may…, it's possible that…",
+      "explanation": "かもしれません says something is possible but you aren't sure; it is much less certain than でしょう. The connection is the same: plain form, with だ dropped after な-adjectives and nouns (びょうきかもしれません). It always ends in the negative-looking しれません, but the meaning is not negative; for \"might not\" change the verb before it: こないかもしれません. In casual speech it shortens to ～かも しれない or just ～かも.",
+      "examples": [
+        { "jp": "道が込んでいますから、約束の時間に遅れるかもしれません。", "kana": "みちが こんでいますから、やくそくの じかんに おくれるかもしれません。", "en": "The roads are crowded, so I might be late for my appointment." },
+        { "jp": "エンジンの音がおかしいです。故障かもしれません。", "kana": "エンジンの おとが おかしいです。こしょうかもしれません。", "en": "The engine sounds strange. It might be broken." },
+        { "jp": "今日は忙しいですから、パーティーに行けないかもしれません。", "kana": "きょうは いそがしいですから、パーティーに いけないかもしれません。", "en": "I'm busy today, so I might not be able to go to the party." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "そらが くらいですね。あめが ＿＿かもしれません。", "en": "The sky is dark, isn't it? It might rain.", "choices": ["ふる", "ふります", "ふろう"], "answer": 0, "explain": "かもしれません follows the plain form." },
+        { "type": "choice", "prompt": "ねつが たかいです。＿＿かもしれません。", "en": "I have a high fever. It might be the flu.", "choices": ["インフルエンザだ", "インフルエンザの", "インフルエンザ"], "answer": 2, "explain": "Nouns connect directly, without だ." },
+        { "type": "choice", "prompt": "あしたは いそがしいですから、＿＿かもしれません。", "en": "I'm busy tomorrow, so I might not come.", "choices": ["こなくて", "こない", "きません"], "answer": 1, "explain": "\"Might not\" is the plain negative + かもしれません." },
+        { "type": "choice", "prompt": "この くすりは こどもには ＿＿かもしれません。", "en": "This medicine might be dangerous for children.", "choices": ["あぶない", "あぶなく", "あぶないだ"], "answer": 0, "explain": "い-adjectives go before かもしれません without だ." },
+        { "type": "input", "prompt": "かれは もう うちへ ＿＿かもしれません。（かえりました）", "en": "He might have gone home already.", "answer": "かえった", "explain": "Use the plain past: かえった." },
+        { "type": "input", "prompt": "やまの うえは ＿＿かもしれません。（さむいです）", "en": "It might be cold on top of the mountain.", "answer": "さむい", "explain": "The plain form of さむいです is さむい." }
+      ]
+    },
+    {
+      "id": "L32-G4",
+      "pattern": "きっと・たぶん ～でしょう ／ もしかしたら ～かもしれません",
+      "meaning": "showing how sure you are: surely, probably, perhaps",
+      "explanation": "These adverbs warn the listener how certain the sentence will be. きっと (almost certain) and たぶん (probably) go with ～でしょう or ～と おもいます, while もしかしたら (perhaps) goes with ～かもしれません. Matching matters: もしかしたら ～でしょう sounds wrong. You can also give an amount or time in the prediction, for example さんじかんぐらい かかるでしょう.",
+      "examples": [
+        { "jp": "田中さんはきっと合格するでしょう。毎日勉強していますから。", "kana": "たなかさんは きっと ごうかくするでしょう。まいにち べんきょうしていますから。", "en": "Tanaka will surely pass, because they study every day." },
+        { "jp": "雨はたぶん夕方やむでしょう。", "kana": "あめは たぶん ゆうがた やむでしょう。", "en": "The rain will probably stop in the early evening." },
+        { "jp": "もしかしたら、来年転勤するかもしれません。", "kana": "もしかしたら、らいねん てんきんするかもしれません。", "en": "I might possibly be transferred next year." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "もしかしたら、わたしたちの チームは まける＿＿。", "en": "Our team might possibly lose.", "choices": ["でしょう", "かもしれません", "ましょう"], "answer": 1, "explain": "もしかしたら pairs with ～かもしれません." },
+        { "type": "choice", "prompt": "＿＿、かれは こないかもしれません。", "en": "Perhaps he might not come.", "choices": ["もしかしたら", "きっと", "ぜひ"], "answer": 0, "explain": "～かもしれません shows low certainty, so use もしかしたら." },
+        { "type": "choice", "prompt": "リーさんは りょうりが じょうずですから、パーティーの りょうりは ＿＿ おいしいでしょう。", "en": "Lee is good at cooking, so the party food will surely be delicious.", "choices": ["ぜんぜん", "もしかしたら", "きっと"], "answer": 2, "explain": "きっと pairs with ～でしょう for a confident prediction." },
+        { "type": "choice", "prompt": "みちが こんで いますから、いちじかんぐらい ＿＿でしょう。", "en": "The roads are crowded, so it will probably take about an hour.", "choices": ["かかって", "かかる", "かかり"], "answer": 1, "explain": "Plain form + でしょう; the amount goes before the verb." },
+        { "type": "input", "prompt": "たぶん あしたは ＿＿でしょう。（はれます）", "en": "It will probably be sunny tomorrow.", "answer": "はれる", "explain": "はれます is group II, so the plain form is はれる." },
+        { "type": "input", "prompt": "もしかしたら、かぜを ＿＿かもしれません。（ひきました）", "en": "I might possibly have caught a cold.", "answer": "ひいた", "explain": "Plain past of ひきます is ひいた." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "水", "meaning": "water", "on": ["スイ"], "kun": ["みず"], "words": [
+      { "word": "水", "kana": "みず", "en": "water" },
+      { "word": "水道", "kana": "すいどう", "en": "tap water, water supply" },
+      { "word": "水曜日", "kana": "すいようび", "en": "Wednesday" }
+    ] },
+    { "char": "風", "meaning": "wind; style", "on": ["フウ", "フ"], "kun": ["かぜ"], "words": [
+      { "word": "風", "kana": "かぜ", "en": "wind" },
+      { "word": "台風", "kana": "たいふう", "en": "typhoon" },
+      { "word": "お風呂", "kana": "おふろ", "en": "bath" }
+    ] },
+    { "char": "星", "meaning": "star", "on": ["セイ"], "kun": ["ほし"], "words": [
+      { "word": "星", "kana": "ほし", "en": "star" },
+      { "word": "火星", "kana": "かせい", "en": "Mars" }
+    ] },
+    { "char": "晴", "meaning": "clear up, sunny", "on": ["セイ"], "kun": ["はれる", "はれ"], "words": [
+      { "word": "晴れる", "kana": "はれる", "en": "to clear up" },
+      { "word": "晴れ", "kana": "はれ", "en": "sunny weather" }
+    ] },
+    { "char": "雪", "meaning": "snow", "on": ["セツ"], "kun": ["ゆき"], "words": [
+      { "word": "雪", "kana": "ゆき", "en": "snow" },
+      { "word": "大雪", "kana": "おおゆき", "en": "heavy snow" }
+    ] },
+    { "char": "疲", "meaning": "get tired", "on": ["ヒ"], "kun": ["つかれる"], "words": [
+      { "word": "疲れる", "kana": "つかれる", "en": "to get tired" },
+      { "word": "疲れ", "kana": "つかれ", "en": "tiredness" },
+      { "word": "疲労", "kana": "ひろう", "en": "fatigue" }
+    ] }
+  ]
+}

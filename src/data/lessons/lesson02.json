@@ -1,0 +1,187 @@
+{
+  "lesson": 2,
+  "title": "Things around you",
+  "vocab": [
+    { "id": "L02-V001", "kana": "これ", "en": "this (near me)", "pos": "pronoun" },
+    { "id": "L02-V002", "kana": "それ", "en": "that (near you)", "pos": "pronoun" },
+    { "id": "L02-V003", "kana": "あれ", "en": "that (over there)", "pos": "pronoun" },
+    { "id": "L02-V004", "kana": "この～", "en": "this ~ (near me)", "pos": "other", "note": "Must be followed by a noun." },
+    { "id": "L02-V005", "kana": "その～", "en": "that ~ (near you)", "pos": "other", "note": "Must be followed by a noun." },
+    { "id": "L02-V006", "kana": "あの～", "en": "that ~ (over there)", "pos": "other", "note": "Must be followed by a noun." },
+    { "id": "L02-V007", "kana": "ほん", "kanji": "本", "en": "book", "pos": "noun" },
+    { "id": "L02-V008", "kana": "じしょ", "kanji": "辞書", "en": "dictionary", "pos": "noun" },
+    { "id": "L02-V009", "kana": "ざっし", "kanji": "雑誌", "en": "magazine", "pos": "noun" },
+    { "id": "L02-V010", "kana": "しんぶん", "kanji": "新聞", "en": "newspaper", "pos": "noun" },
+    { "id": "L02-V011", "kana": "ノート", "en": "notebook", "pos": "noun" },
+    { "id": "L02-V012", "kana": "てちょう", "kanji": "手帳", "en": "planner, pocket notebook", "pos": "noun" },
+    { "id": "L02-V013", "kana": "めいし", "kanji": "名刺", "en": "business card", "pos": "noun" },
+    { "id": "L02-V014", "kana": "カード", "en": "card", "pos": "noun" },
+    { "id": "L02-V015", "kana": "えんぴつ", "kanji": "鉛筆", "en": "pencil", "pos": "noun" },
+    { "id": "L02-V016", "kana": "ボールペン", "en": "ballpoint pen", "pos": "noun" },
+    { "id": "L02-V017", "kana": "シャープペンシル", "en": "mechanical pencil", "pos": "noun" },
+    { "id": "L02-V018", "kana": "かぎ", "kanji": "鍵", "en": "key", "pos": "noun" },
+    { "id": "L02-V019", "kana": "とけい", "kanji": "時計", "en": "watch, clock", "pos": "noun" },
+    { "id": "L02-V020", "kana": "かさ", "kanji": "傘", "en": "umbrella", "pos": "noun" },
+    { "id": "L02-V021", "kana": "かばん", "en": "bag", "pos": "noun" },
+    { "id": "L02-V022", "kana": "テレビ", "en": "TV", "pos": "noun" },
+    { "id": "L02-V023", "kana": "ラジオ", "en": "radio", "pos": "noun" },
+    { "id": "L02-V024", "kana": "カメラ", "en": "camera", "pos": "noun" },
+    { "id": "L02-V025", "kana": "コンピューター", "en": "computer", "pos": "noun" },
+    { "id": "L02-V026", "kana": "くるま", "kanji": "車", "en": "car", "pos": "noun" },
+    { "id": "L02-V027", "kana": "つくえ", "kanji": "机", "en": "desk", "pos": "noun" },
+    { "id": "L02-V028", "kana": "いす", "en": "chair", "pos": "noun" },
+    { "id": "L02-V029", "kana": "チョコレート", "en": "chocolate", "pos": "noun" },
+    { "id": "L02-V030", "kana": "コーヒー", "en": "coffee", "pos": "noun" },
+    { "id": "L02-V031", "kana": "おみやげ", "kanji": "お土産", "en": "souvenir, gift", "pos": "noun" },
+    { "id": "L02-V032", "kana": "えいご", "kanji": "英語", "en": "English (language)", "pos": "noun" },
+    { "id": "L02-V033", "kana": "にほんご", "kanji": "日本語", "en": "Japanese (language)", "pos": "noun" },
+    { "id": "L02-V034", "kana": "～ご", "kanji": "～語", "en": "~ language", "pos": "other" },
+    { "id": "L02-V035", "kana": "なん", "kanji": "何", "en": "what", "pos": "pronoun", "note": "Also read なに." },
+    { "id": "L02-V036", "kana": "そう", "en": "so, that way", "pos": "adverb" },
+    { "id": "L02-V037", "kana": "ちがいます", "kanji": "違います", "en": "No, that's wrong; it's different", "pos": "verb1" },
+    { "id": "L02-V038", "kana": "あのう", "en": "um..., excuse me...", "pos": "expression", "note": "Hesitant opener." },
+    { "id": "L02-V039", "kana": "えっ", "en": "What? Huh? (surprise)", "pos": "expression" },
+    { "id": "L02-V040", "kana": "どうぞ", "en": "Here you are; please", "pos": "expression" },
+    { "id": "L02-V041", "kana": "ありがとう ございます", "en": "Thank you", "pos": "expression" },
+    { "id": "L02-V042", "kana": "ほんとうですか", "kanji": "本当ですか", "en": "Really?", "pos": "expression" },
+    { "id": "L02-V043", "kana": "こちらこそ よろしく", "en": "Pleased to meet you too", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L02-G1",
+      "pattern": "これ／それ／あれ",
+      "meaning": "this one / that one (near you) / that one over there",
+      "explanation": "これ, それ and あれ are pronouns for things and stand alone in the sentence, like nouns. これ is something near the speaker, それ is near the listener, and あれ is far from both. When someone asks about それ (near you), you usually answer with これ. To ask \"what\", use なんですか.",
+      "examples": [
+        { "jp": "これは 辞書です。", "kana": "これは じしょです。", "en": "This is a dictionary." },
+        { "jp": "それは 何ですか。ボールペンです。", "kana": "それは なんですか。ボールペンです。", "en": "What is that? — It's a ballpoint pen." },
+        { "jp": "あれは 時計です。", "kana": "あれは とけいです。", "en": "That over there is a clock." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "(in my hand) ＿＿は ほんです。", "en": "This is a book.", "choices": ["これ", "それ", "あれ"], "answer": 0, "explain": "これ is for things near the speaker." },
+        { "type": "choice", "prompt": "(far from both of us) ＿＿は とけいです。", "en": "That over there is a clock.", "choices": ["これ", "あれ", "それ"], "answer": 1, "explain": "あれ is for things far from both people." },
+        { "type": "choice", "prompt": "それは なんですか。＿＿は ノートです。", "en": "What is that? — This is a notebook.", "choices": ["それ", "あれ", "これ"], "answer": 2, "explain": "The thing is near the person answering, so they say これ." },
+        { "type": "choice", "prompt": "(near you) ＿＿は なんですか。", "en": "What is that?", "choices": ["これ", "それ", "あれ"], "answer": 1, "explain": "それ is for things near the listener." },
+        { "type": "input", "prompt": "これは ＿＿ですか。じしょです。", "en": "What is this? — It's a dictionary.", "answer": "なん", "explain": "なん (what) is used before です." },
+        { "type": "input", "prompt": "(far away) ＿＿は くるまです。", "en": "That over there is a car.", "answer": "あれ", "explain": "あれ points to something far from both people." }
+      ]
+    },
+    {
+      "id": "L02-G2",
+      "pattern": "この／その／あの N",
+      "meaning": "this N / that N (near you) / that N over there",
+      "explanation": "この, その and あの work like これ, それ and あれ, but they cannot stand alone: they must come directly before a noun. So you say この ほん (this book), never ×これ ほん. Likewise ×この は is wrong; use これは. Use あの ひと to point out a person.",
+      "examples": [
+        { "jp": "この 本は 日本語の 本です。", "kana": "この ほんは にほんごの ほんです。", "en": "This book is a Japanese-language book." },
+        { "jp": "その ノートは わたしの ノートです。", "kana": "その ノートは わたしの ノートです。", "en": "That notebook is my notebook." },
+        { "jp": "あの 人は だれですか。", "kana": "あの ひとは だれですか。", "en": "Who is that person?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "＿＿ ほんは えいごの ほんです。", "en": "This book is an English book.", "choices": ["これ", "この", "ここ"], "answer": 1, "explain": "この must be followed by a noun." },
+        { "type": "choice", "prompt": "(near you) ＿＿は カメラですか。", "en": "Is that a camera?", "choices": ["その", "あの", "それ"], "answer": 2, "explain": "No noun follows, so use the pronoun それ." },
+        { "type": "choice", "prompt": "(far away) ＿＿ くるまは だれの くるまですか。", "en": "Whose car is that car over there?", "choices": ["あの", "あれ", "この"], "answer": 0, "explain": "A noun follows, and it's far away: あの." },
+        { "type": "choice", "prompt": "＿＿", "en": "This watch is mine.", "choices": ["これ とけいは わたしのです。", "この とけいは わたしのです。", "この は とけいです。"], "answer": 1, "explain": "この + noun is correct; これ cannot come before a noun." },
+        { "type": "input", "prompt": "(near you) ＿＿ かさは あなたの かさですか。", "en": "Is that umbrella yours?", "answer": "その", "explain": "その + noun for something near the listener." },
+        { "type": "input", "prompt": "(near me) ＿＿ じしょは わたしの じしょです。", "en": "This dictionary is my dictionary.", "answer": "この", "explain": "この + noun for something near the speaker." }
+      ]
+    },
+    {
+      "id": "L02-G3",
+      "pattern": "そうです／そうじゃ ありません",
+      "meaning": "Yes, that's right / No, that's not right",
+      "explanation": "When answering a question that ends in a noun + ですか, you can avoid repeating the noun: はい、そうです (Yes, it is) or いいえ、そうじゃ ありません (No, it isn't). いいえ、ちがいます (No, that's wrong) is also very common. Note the difference between そうですか with a falling tone, which means \"Oh, I see\", and a real question.",
+      "examples": [
+        { "jp": "それは テレビですか。はい、そうです。", "kana": "それは テレビですか。はい、そうです。", "en": "Is that a TV? — Yes, it is." },
+        { "jp": "これは あなたの 傘ですか。いいえ、そうじゃ ありません。", "kana": "これは あなたの かさですか。いいえ、そうじゃ ありません。", "en": "Is this your umbrella? — No, it isn't." },
+        { "jp": "あれは カメラですか。いいえ、違います。ラジオです。", "kana": "あれは カメラですか。いいえ、ちがいます。ラジオです。", "en": "Is that a camera? — No, it's a radio." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "これは じしょですか。はい、＿＿。", "en": "Is this a dictionary? — Yes, it is.", "choices": ["そうです", "そうですか", "ちがいます"], "answer": 0, "explain": "はい、そうです confirms the question." },
+        { "type": "choice", "prompt": "それは ボールペンですか。いいえ、＿＿。シャープペンシルです。", "en": "Is that a ballpoint pen? — No, it isn't. It's a mechanical pencil.", "choices": ["そうです", "そうじゃ ありません", "そうですか"], "answer": 1, "explain": "After いいえ use the negative そうじゃ ありません." },
+        { "type": "choice", "prompt": "あれは やまださんの くるまですか。いいえ、＿＿。", "en": "Is that Mr. Yamada's car? — No, it isn't.", "choices": ["そうです", "はい", "ちがいます"], "answer": 2, "explain": "ちがいます means \"that's wrong\"." },
+        { "type": "choice", "prompt": "これは チョコレートです。＿＿。", "en": "This is chocolate. — Oh, I see.", "choices": ["そうですか", "そうじゃ ありません", "ちがいますか"], "answer": 0, "explain": "そうですか (falling tone) shows you received new information." },
+        { "type": "input", "prompt": "それは あなたの かばんですか。はい、＿＿です。", "en": "Is that your bag? — Yes, it is.", "answer": "そう", "explain": "はい、そうです = yes, that's right." },
+        { "type": "input", "prompt": "これは えいごの ざっしですか。いいえ、＿＿。", "en": "Is this an English magazine? — No, it isn't.", "answer": "ちがいます", "accepted": ["そうじゃありません", "そうじゃ ありません", "そうではありません", "そうでは ありません"], "explain": "ちがいます or そうじゃ ありません gives a no answer." }
+      ]
+    },
+    {
+      "id": "L02-G4",
+      "pattern": "S1 か、S2 か",
+      "meaning": "Is it S1 or S2? (choice question)",
+      "explanation": "Put two questions side by side to ask the listener to choose: ～ですか、～ですか. Do not answer with はい or いいえ; just say the option that is correct, e.g. ～です. There is no separate word for \"or\" here; the two か do the job.",
+      "examples": [
+        { "jp": "それは ボールペンですか、シャープペンシルですか。シャープペンシルです。", "kana": "それは ボールペンですか、シャープペンシルですか。シャープペンシルです。", "en": "Is that a ballpoint pen or a mechanical pencil? — It's a mechanical pencil." },
+        { "jp": "あの 人は 先生ですか、学生ですか。学生です。", "kana": "あの ひとは せんせいですか、がくせいですか。がくせいです。", "en": "Is that person a teacher or a student? — A student." },
+        { "jp": "これは 日本語の 辞書ですか、英語の 辞書ですか。英語の 辞書です。", "kana": "これは にほんごの じしょですか、えいごの じしょですか。えいごの じしょです。", "en": "Is this a Japanese dictionary or an English dictionary? — An English one." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "それは ざっしですか、しんぶんですか。＿＿。", "en": "Is that a magazine or a newspaper? — It's a newspaper.", "choices": ["はい、そうです", "しんぶんです", "いいえ、ちがいます"], "answer": 1, "explain": "Answer a choice question with the correct option, not はい/いいえ." },
+        { "type": "choice", "prompt": "これは かぎですか、カードです＿＿。", "en": "Is this a key or a card?", "choices": ["か", "ね", "よ"], "answer": 0, "explain": "Both options end with か." },
+        { "type": "choice", "prompt": "あの ひとは いしゃですか、せんせいですか。＿＿。", "en": "Is that person a doctor or a teacher? — A doctor.", "choices": ["いしゃです", "はい、いしゃです", "はい、そうです"], "answer": 0, "explain": "No はい in the answer to a choice question." },
+        { "type": "choice", "prompt": "＿＿", "en": "Is this a TV or a computer?", "choices": ["これは テレビか、コンピューターです。", "これは テレビです、コンピューターですか。", "これは テレビですか、コンピューターですか。"], "answer": 2, "explain": "Each option needs ですか." },
+        { "type": "input", "prompt": "それは えんぴつですか、ボールペンです＿＿。", "en": "Is that a pencil or a ballpoint pen?", "answer": "か", "explain": "The second option also ends in か." },
+        { "type": "input", "prompt": "これは にほんの くるまですか、ドイツの くるまですか。ドイツの くるま＿＿。", "en": "Is this a Japanese car or a German car? — It's a German car.", "answer": "です", "explain": "Just state the correct option with です." }
+      ]
+    },
+    {
+      "id": "L02-G5",
+      "pattern": "N1 の N2 (owner / content)",
+      "meaning": "N1's N2; N2 about N1",
+      "explanation": "の can show who owns something (わたしの ほん = my book) or what something is about (くるまの ざっし = a car magazine). Ask \"whose?\" with だれの and \"about what?\" with なんの. Remember that \"my\" is わたしの, not just わたし.",
+      "examples": [
+        { "jp": "これは わたしの 本です。", "kana": "これは わたしの ほんです。", "en": "This is my book." },
+        { "jp": "それは コンピューターの 雑誌です。", "kana": "それは コンピューターの ざっしです。", "en": "That is a computer magazine." },
+        { "jp": "この 傘は だれの 傘ですか。鈴木さんの 傘です。", "kana": "この かさは だれの かさですか。すずきさんの かさです。", "en": "Whose umbrella is this? — It's Ms. Suzuki's umbrella." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "これは わたし＿＿ かばんです。", "en": "This is my bag.", "choices": ["は", "の", "か"], "answer": 1, "explain": "わたしの = my." },
+        { "type": "choice", "prompt": "それは ＿＿ ざっしです。", "en": "That is a magazine about cars.", "choices": ["くるまの", "くるまは", "くるまか"], "answer": 0, "explain": "の shows the content: a car magazine." },
+        { "type": "choice", "prompt": "これは ＿＿ ノートですか。", "en": "Whose notebook is this?", "choices": ["なんの", "どれ", "だれの"], "answer": 2, "explain": "だれの asks \"whose\"." },
+        { "type": "choice", "prompt": "これは なんの ほんですか。＿＿ ほんです。", "en": "What is this book about? — It's a book about Japanese.", "choices": ["にほんごは", "にほんごの", "にほんご"], "answer": 1, "explain": "なんの asks the content; answer with N の." },
+        { "type": "input", "prompt": "それは たなかさん＿＿ めいしです。", "en": "That is Mr. Tanaka's business card.", "answer": "の", "explain": "の shows the owner." },
+        { "type": "input", "prompt": "これは ＿＿の かぎですか。やまださんの かぎです。", "en": "Whose key is this? — It's Mr. Yamada's key.", "answer": "だれ", "explain": "だれの = whose." }
+      ]
+    },
+    {
+      "id": "L02-G6",
+      "pattern": "N1 の (N2 omitted)",
+      "meaning": "N1's (one) — の stands in for a noun already known",
+      "explanation": "When the thing being talked about is clear, you can drop the second noun and just say N1 の: この かさは わたしのです (This umbrella is mine). This works for things, but not for people: say わたしの せんせい, not ×わたしの to mean \"my teacher\". Ask \"whose is it?\" with だれのですか.",
+      "examples": [
+        { "jp": "この 傘は わたしのです。", "kana": "この かさは わたしのです。", "en": "This umbrella is mine." },
+        { "jp": "あの 車は だれのですか。田中さんのです。", "kana": "あの くるまは だれのですか。たなかさんのです。", "en": "Whose is that car? — It's Mr. Tanaka's." },
+        { "jp": "これは あなたの ノートですか。いいえ、わたしのじゃ ありません。", "kana": "これは あなたの ノートですか。いいえ、わたしのじゃ ありません。", "en": "Is this your notebook? — No, it's not mine." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この かばんは ＿＿。", "en": "This bag is mine.", "choices": ["わたしです", "わたしのです", "わたしもです"], "answer": 1, "explain": "わたしの = mine; わたしです would mean \"is me\"." },
+        { "type": "choice", "prompt": "その とけいは だれのですか。＿＿。", "en": "Whose is that watch? — It's Ms. Kim's.", "choices": ["キムさんのです", "キムさんです", "キムさんは です"], "answer": 0, "explain": "Name + の replaces \"Kim's watch\"." },
+        { "type": "choice", "prompt": "この ボールペンは ＿＿ですか。", "en": "Is this ballpoint pen yours?", "choices": ["あなた", "あなたは", "あなたの"], "answer": 2, "explain": "あなたの = yours." },
+        { "type": "choice", "prompt": "これは スミスさんの じしょですか。いいえ、スミスさん＿＿じゃ ありません。", "en": "Is this Mr. Smith's dictionary? — No, it's not Mr. Smith's.", "choices": ["の", "は", "も"], "answer": 0, "explain": "スミスさんの stands for \"Mr. Smith's dictionary\"." },
+        { "type": "input", "prompt": "あの くるまは だれ＿＿ですか。", "en": "Whose is that car?", "answer": "の", "explain": "だれの = whose (one)." },
+        { "type": "input", "prompt": "この めいしは やまださん＿＿です。", "en": "This business card is Mr. Yamada's.", "answer": "の", "explain": "Name + の = that person's (one)." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "語", "meaning": "word, language", "on": ["ゴ"], "kun": ["かたる"], "words": [
+      { "word": "日本語", "kana": "にほんご", "en": "Japanese (language)" },
+      { "word": "英語", "kana": "えいご", "en": "English (language)" }
+    ] },
+    { "char": "何", "meaning": "what", "on": ["カ"], "kun": ["なに", "なん"], "words": [
+      { "word": "何", "kana": "なん", "en": "what" },
+      { "word": "何歳", "kana": "なんさい", "en": "how old" }
+    ] },
+    { "char": "車", "meaning": "car, vehicle", "on": ["シャ"], "kun": ["くるま"], "words": [
+      { "word": "車", "kana": "くるま", "en": "car" },
+      { "word": "電車", "kana": "でんしゃ", "en": "train" }
+    ] },
+    { "char": "新", "meaning": "new", "on": ["シン"], "kun": ["あたらしい"], "words": [
+      { "word": "新聞", "kana": "しんぶん", "en": "newspaper" },
+      { "word": "新しい", "kana": "あたらしい", "en": "new" }
+    ] },
+    { "char": "手", "meaning": "hand", "on": ["シュ"], "kun": ["て"], "words": [
+      { "word": "手帳", "kana": "てちょう", "en": "planner, pocket notebook" },
+      { "word": "手", "kana": "て", "en": "hand" }
+    ] }
+  ]
+}

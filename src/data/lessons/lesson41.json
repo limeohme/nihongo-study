@@ -1,0 +1,183 @@
+{
+  "lesson": 41,
+  "title": "Polite Giving and Receiving",
+  "vocab": [
+    { "id": "L41-V001", "kana": "いただきます", "en": "receive (humble)", "pos": "verb1", "note": "Humble form of もらいます; the giver is someone you respect" },
+    { "id": "L41-V002", "kana": "くださいます", "en": "give (to me) (respectful)", "pos": "verb1", "note": "Respectful form of くれます; dictionary form くださる, て-form くださって" },
+    { "id": "L41-V003", "cue": "はなに みずを ～", "kana": "やります", "en": "give (to a child, animal or plant)", "pos": "verb1", "note": "はなに みずを やります" },
+    { "id": "L41-V004", "kana": "とりかえます", "kanji": "取り替えます", "en": "exchange, replace", "pos": "verb2" },
+    { "id": "L41-V005", "kana": "しんせつに します", "kanji": "親切に します", "en": "be kind to", "pos": "verb3", "note": "ひとに しんせつに します" },
+    { "id": "L41-V006", "kana": "ほします", "kanji": "干します", "en": "hang out to dry", "pos": "verb1" },
+    { "id": "L41-V007", "kana": "あずかります", "kanji": "預かります", "en": "look after, keep (for someone)", "pos": "verb1" },
+    { "id": "L41-V008", "kana": "たすかります", "kanji": "助かります", "en": "be saved, be a great help", "pos": "verb1", "note": "たすかりました = That was a big help" },
+    { "id": "L41-V009", "kana": "かわいい", "en": "cute, lovely", "pos": "i-adj" },
+    { "id": "L41-V010", "kana": "おいわい", "kanji": "お祝い", "en": "celebration, congratulatory gift", "pos": "noun" },
+    { "id": "L41-V011", "kana": "おとしだま", "kanji": "お年玉", "en": "New Year's gift money", "pos": "noun" },
+    { "id": "L41-V012", "kana": "おみまい", "kanji": "お見舞い", "en": "visit or gift to a sick person", "pos": "noun" },
+    { "id": "L41-V013", "kana": "じょうほう", "kanji": "情報", "en": "information", "pos": "noun" },
+    { "id": "L41-V014", "kana": "ぶんぽう", "kanji": "文法", "en": "grammar", "pos": "noun" },
+    { "id": "L41-V015", "kana": "えほん", "kanji": "絵本", "en": "picture book", "pos": "noun" },
+    { "id": "L41-V016", "kana": "えはがき", "kanji": "絵はがき", "en": "picture postcard", "pos": "noun" },
+    { "id": "L41-V017", "kana": "ハンカチ", "en": "handkerchief", "pos": "noun" },
+    { "id": "L41-V018", "kana": "ドライバー", "en": "screwdriver", "pos": "noun" },
+    { "id": "L41-V019", "kana": "おもちゃ", "en": "toy", "pos": "noun" },
+    { "id": "L41-V020", "kana": "えさ", "en": "animal food, feed", "pos": "noun" },
+    { "id": "L41-V021", "kana": "さる", "kanji": "猿", "en": "monkey", "pos": "noun" },
+    { "id": "L41-V022", "kana": "かめ", "kanji": "亀", "en": "turtle, tortoise", "pos": "noun" },
+    { "id": "L41-V023", "kana": "ようちえん", "kanji": "幼稚園", "en": "kindergarten", "pos": "noun" },
+    { "id": "L41-V024", "kana": "かんりにん", "kanji": "管理人", "en": "building caretaker", "pos": "noun" },
+    { "id": "L41-V025", "kana": "おじ", "en": "(my) uncle", "pos": "noun" },
+    { "id": "L41-V026", "kana": "おば", "en": "(my) aunt", "pos": "noun" },
+    { "id": "L41-V027", "kana": "おまごさん", "kanji": "お孫さん", "en": "(someone else's) grandchild", "pos": "noun", "note": "Your own grandchild is まご" },
+    { "id": "L41-V028", "kana": "ひもの", "kanji": "干物", "en": "dried fish", "pos": "noun" },
+    { "id": "L41-V029", "kana": "むかしばなし", "kanji": "昔話", "en": "old tale, folk tale", "pos": "noun" },
+    { "id": "L41-V030", "kana": "なかみ", "kanji": "中身", "en": "contents", "pos": "noun" },
+    { "id": "L41-V031", "kana": "このあいだ", "kanji": "この間", "en": "the other day", "pos": "adverb" },
+    { "id": "L41-V032", "kana": "ひとこと", "kanji": "一言", "en": "a word, a few words", "pos": "noun" }
+  ],
+  "grammar": [
+    {
+      "id": "L41-G1",
+      "pattern": "N を いただきます・くださいます・やります",
+      "meaning": "give and receive things, with the right level of respect",
+      "explanation": "These are the same three directions you already know, adjusted for who is involved. いただきます is the humble もらいます (わたしは せんせいに ほんを いただきました), and くださいます is the respectful くれます (せんせいが わたしに ほんを くださいました). やります is あげます for animals, plants or younger members of your own family, though many people now use あげます there too. Watch the particles: with いただきます the giver takes に, but with くださいます the giver is the subject.",
+      "examples": [
+        { "jp": "わたしは部長に旅行のお土産をいただきました。", "kana": "わたしは ぶちょうに りょこうの おみやげを いただきました。", "en": "I received a souvenir from the department manager's trip." },
+        { "jp": "先生がわたしに古い絵はがきをくださいました。", "kana": "せんせいが わたしに ふるい えはがきを くださいました。", "en": "My teacher gave me an old picture postcard." },
+        { "jp": "毎朝亀にえさをやります。", "kana": "まいあさ かめに えさを やります。", "en": "I feed the turtle every morning." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは せんせいに じしょを ＿＿。", "en": "I received a dictionary from my teacher.", "choices": ["くださいました", "いただきました", "くれました"], "answer": 1, "explain": "I am the receiver and the giver takes に, so use いただきました." },
+        { "type": "choice", "prompt": "しゃちょうが わたしに とけいを ＿＿。", "en": "The company president gave me a watch.", "choices": ["いただきました", "やりました", "くださいました"], "answer": 2, "explain": "A superior gives to me, so use くださいました." },
+        { "type": "choice", "prompt": "まいにち はなに みずを ＿＿。", "en": "I water the flowers every day.", "choices": ["やります", "くださいます", "いただきます"], "answer": 0, "explain": "For plants and animals, use やります." },
+        { "type": "choice", "prompt": "わたしは かちょう＿＿ めずらしい おさけを いただきました。", "en": "I received some rare sake from the section chief.", "choices": ["が", "を", "に"], "answer": 2, "explain": "With いただきます the giver is marked with に." },
+        { "type": "input", "prompt": "せんせい＿＿ わたしに えほんを くださいました。", "en": "My teacher gave me a picture book.", "answer": "が", "accepted": ["は"], "explain": "With くださいます the giver is the subject, marked with が (or は as the topic)." },
+        { "type": "input", "prompt": "もらいます → （humble）", "en": "to receive (humble form)", "answer": "いただきます", "explain": "いただきます is the humble equivalent of もらいます." }
+      ]
+    },
+    {
+      "id": "L41-G2",
+      "pattern": "（わたしは）person に V-て いただきます",
+      "meaning": "have a respected person kindly do V for me",
+      "explanation": "This is the humble version of ～て もらいます. You are the subject, and the respected person who does the action takes に: わたしは せんせいに はつおんを なおして いただきました. Remember that the other person performs the verb, not you. For friends and family, plain ～て もらいます is enough.",
+      "examples": [
+        { "jp": "わたしは先生に作文を直していただきました。", "kana": "わたしは せんせいに さくぶんを なおして いただきました。", "en": "I had my teacher correct my composition." },
+        { "jp": "管理人さんに荷物を預かっていただきました。", "kana": "かんりにんさんに にもつを あずかって いただきました。", "en": "The caretaker kindly kept my package for me." },
+        { "jp": "課長にいい病院を教えていただきました。", "kana": "かちょうに いい びょういんを おしえて いただきました。", "en": "My section chief told me about a good hospital." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは せんせいに ぶんぽうを ＿＿ いただきました。", "en": "I had my teacher explain the grammar.", "choices": ["せつめいして", "せつめいした", "せつめいし"], "answer": 0, "explain": "いただきます attaches to the て-form." },
+        { "type": "choice", "prompt": "わたしは ぶちょう＿＿ えきまで おくって いただきました。", "en": "The department manager took me to the station.", "choices": ["が", "に", "を"], "answer": 1, "explain": "The person who does the favor takes に." },
+        { "type": "choice", "prompt": "わたしは せんせいに しゃしんを みせて ＿＿。", "en": "My teacher showed me some photos.", "choices": ["くださいました", "やりました", "いただきました"], "answer": 2, "explain": "I am the subject and the teacher takes に, so use いただきました." },
+        { "type": "choice", "prompt": "かんりにんさんに でんきを とりかえて いただきました。とりかえた ひとは ＿＿です。", "en": "I had the caretaker replace the light. The person who replaced it is the caretaker.", "choices": ["かんりにんさん", "わたし", "わたしの ともだち"], "answer": 0, "explain": "The person marked with に performs the action." },
+        { "type": "input", "prompt": "わたしは せんせいに ほんを ＿＿ いただきました。（かします）", "en": "My teacher lent me a book.", "answer": "かして", "explain": "The て-form of かします is かして." },
+        { "type": "input", "prompt": "わたしは かちょうに レポートを ＿＿ いただきました。（よみます）", "en": "I had the section chief read my report.", "answer": "よんで", "explain": "The て-form of よみます is よんで." }
+      ]
+    },
+    {
+      "id": "L41-G3",
+      "pattern": "person が（わたしに）V-て くださいます",
+      "meaning": "a respected person kindly does V for me",
+      "explanation": "This is the respectful version of ～て くれます, and the doer is the subject: せんせいが はつおんを なおして くださいました. It describes the same event as ～て いただきます, but from the other person's side, so check the particle: person が … くださいます, person に … いただきます. Only use it when you or your group benefit from the action.",
+      "examples": [
+        { "jp": "先生が日本の昔話を話してくださいました。", "kana": "せんせいが にほんの むかしばなしを はなして くださいました。", "en": "Our teacher told us an old Japanese tale." },
+        { "jp": "隣の方が娘におもちゃを貸してくださいました。", "kana": "となりの かたが むすめに おもちゃを かして くださいました。", "en": "Our neighbor kindly lent my daughter a toy." },
+        { "jp": "部長の奥さんがお城を案内してくださいました。", "kana": "ぶちょうの おくさんが おしろを あんないして くださいました。", "en": "The manager's wife kindly showed us around the castle." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "せんせい＿＿ てがみを かいて くださいました。", "en": "My teacher kindly wrote a letter for me.", "choices": ["に", "が", "を"], "answer": 1, "explain": "With くださいます the doer is the subject." },
+        { "type": "choice", "prompt": "かちょうが じょうほうを ＿＿ くださいました。", "en": "The section chief kindly gave me the information.", "choices": ["おしえ", "おしえる", "おしえて"], "answer": 2, "explain": "くださいます attaches to the て-form." },
+        { "type": "choice", "prompt": "せんせいが わたしの はつおんを なおして ＿＿。", "en": "My teacher corrected my pronunciation.", "choices": ["くださいました", "いただきました", "やりました"], "answer": 0, "explain": "The teacher is the subject and I benefit, so use くださいました." },
+        { "type": "choice", "prompt": "ぶちょう＿＿ おみまいに きて くださいました。", "en": "The department manager came to visit me in the hospital.", "choices": ["を", "に", "が"], "answer": 2, "explain": "The person who came is the subject, so が." },
+        { "type": "input", "prompt": "しゃちょうが くるまで ＿＿ くださいました。（おくります）", "en": "The president kindly drove me home.", "answer": "おくって", "explain": "The て-form of おくります is おくって." },
+        { "type": "input", "prompt": "くれます → （respectful）", "en": "to give me (respectful form)", "answer": "くださいます", "explain": "くださいます is the respectful equivalent of くれます." }
+      ]
+    },
+    {
+      "id": "L41-G4",
+      "pattern": "V-て やります",
+      "meaning": "do V for a child, younger family member or animal",
+      "explanation": "～て やります is ～て あげます for someone lower than you in your own circle, such as your child, a younger brother or sister, or a pet. It can sound rough, so many speakers prefer ～て あげます even for children and animals. Never use ～て やります about a favor for a friend, a guest or a superior. For superiors, avoid ～て あげます as well and offer help with ～ましょうか.",
+      "examples": [
+        { "jp": "わたしは息子に紙の飛行機を作ってやりました。", "kana": "わたしは むすこに かみの ひこうきを つくって やりました。", "en": "I made a paper airplane for my son." },
+        { "jp": "弟の自転車を直してやりました。", "kana": "おとうとの じてんしゃを なおして やりました。", "en": "I fixed my little brother's bicycle." },
+        { "jp": "毎晩孫に絵本を読んでやります。", "kana": "まいばん まごに えほんを よんで やります。", "en": "I read a picture book to my grandchild every night." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは いもうとに おもちゃを ＿＿ やりました。", "en": "I bought a toy for my little sister.", "choices": ["かった", "かって", "かい"], "answer": 1, "explain": "やります attaches to the て-form." },
+        { "type": "choice", "prompt": "いぬを こうえんへ つれて いって ＿＿。", "en": "I took the dog to the park.", "choices": ["やりました", "くださいました", "いただきました"], "answer": 0, "explain": "I do something for an animal, so やりました." },
+        { "type": "choice", "prompt": "ぶちょう、にもつを ＿＿。", "en": "(To your manager) Shall I carry your bags?", "choices": ["もって やりましょうか", "もって くださいましょうか", "もちましょうか"], "answer": 2, "explain": "Offer help to a superior with ～ましょうか, never with ～て やります." },
+        { "type": "choice", "prompt": "わたしは むすこ＿＿ しゅくだいを みて やりました。", "en": "I looked over my son's homework for him.", "choices": ["に", "の", "が"], "answer": 1, "explain": "The homework belongs to my son, so むすこの しゅくだい." },
+        { "type": "input", "prompt": "わたしは おとうとに じを ＿＿ やりました。（おしえます）", "en": "I taught my little brother how to write letters.", "answer": "おしえて", "explain": "The て-form of おしえます is おしえて." },
+        { "type": "input", "prompt": "ねこの しゃしんを ＿＿ やりました。（とります）", "en": "I took a photo of the cat.", "answer": "とって", "explain": "The て-form of とります is とって." }
+      ]
+    },
+    {
+      "id": "L41-G5",
+      "pattern": "V-て くださいませんか",
+      "meaning": "Could you please do V? (polite request)",
+      "explanation": "This is a step more polite than ～て ください, because it asks a question instead of giving an instruction. It is slightly less formal than ～て いただけませんか, which you met in Lesson 26. Note the different verb forms: くださいませんか is not potential, while いただけませんか is, so ～て いただきませんか is wrong as a request. Accept with はい、いいですよ or ええ、どうぞ.",
+      "examples": [
+        { "jp": "すみませんが、この文法を説明してくださいませんか。", "kana": "すみませんが、この ぶんぽうを せつめいして くださいませんか。", "en": "Excuse me, but could you explain this grammar?" },
+        { "jp": "サイズが違うので、取り替えてくださいませんか。", "kana": "サイズが ちがうので、とりかえて くださいませんか。", "en": "It's the wrong size, so could you exchange it?" },
+        { "jp": "パーティーで一言話してくださいませんか。", "kana": "パーティーで ひとこと はなして くださいませんか。", "en": "Could you say a few words at the party?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "すみませんが、ドライバーを ＿＿ くださいませんか。", "en": "Excuse me, could you lend me a screwdriver?", "choices": ["かして", "かりて", "かした"], "answer": 0, "explain": "The listener lends (かします), and くださいませんか follows the て-form." },
+        { "type": "choice", "prompt": "せんせい、はつおんを なおして ＿＿。", "en": "Teacher, could you correct my pronunciation?", "choices": ["いただきませんか", "やりませんか", "くださいませんか"], "answer": 2, "explain": "The polite request is ～て くださいませんか; with いただく it must be potential, いただけませんか." },
+        { "type": "choice", "prompt": "にもつを ＿＿ くださいませんか。", "en": "Could you look after my luggage?", "choices": ["あずかり", "あずかって", "あずかる"], "answer": 1, "explain": "Use the て-form of あずかります: あずかって." },
+        { "type": "choice", "prompt": "まどを あけて くださいませんか。…＿＿。", "en": "Could you open the window? — Sure.", "choices": ["はい、くださいます", "はい、あけて ください", "はい、いいですよ"], "answer": 2, "explain": "Agree to a request with はい、いいですよ." },
+        { "type": "input", "prompt": "もう すこし ゆっくり ＿＿ くださいませんか。（はなします）", "en": "Could you speak a little more slowly?", "answer": "はなして", "explain": "The て-form of はなします is はなして." },
+        { "type": "input", "prompt": "ここに なまえを ＿＿ くださいませんか。（かきます）", "en": "Could you write your name here?", "answer": "かいて", "explain": "The て-form of かきます is かいて." }
+      ]
+    },
+    {
+      "id": "L41-G6",
+      "pattern": "N に V",
+      "meaning": "as a ～, as a token of ～",
+      "explanation": "The particle に can show what a gift or action is meant as: おいわいに (as a congratulatory gift), おみやげに (as a souvenir), おれいに (as thanks). It answers the question \"as what?\", not \"to whom?\", so one sentence can contain two に: ともだちに おいわいに とけいを あげました. Do not use で here.",
+      "examples": [
+        { "jp": "結婚のお祝いに、おばがきれいなお皿をくれました。", "kana": "けっこんの おいわいに、おばが きれいな おさらを くれました。", "en": "My aunt gave me beautiful plates as a wedding present." },
+        { "jp": "旅行のお土産に、干物を買いました。", "kana": "りょこうの おみやげに、ひものを かいました。", "en": "I bought dried fish as a souvenir of my trip." },
+        { "jp": "手伝ってもらったお礼に、ハンカチをあげました。", "kana": "てつだって もらった おれいに、ハンカチを あげました。", "en": "I gave them a handkerchief as thanks for their help." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "たんじょうびの プレゼント＿＿ えほんを もらいました。", "en": "I got a picture book as a birthday present.", "choices": ["に", "を", "が"], "answer": 0, "explain": "に shows what the item was given as." },
+        { "type": "choice", "prompt": "おじが そつぎょうの ＿＿ に かばんを くれました。", "en": "My uncle gave me a bag as a graduation gift.", "choices": ["おみまい", "おいわい", "おとしだま"], "answer": 1, "explain": "A gift celebrating an event such as graduation is おいわい." },
+        { "type": "choice", "prompt": "にゅういんして いる ともだちに ＿＿ に はなを あげました。", "en": "I gave flowers to a friend in the hospital as a get-well gift.", "choices": ["おとしだま", "おいわい", "おみまい"], "answer": 2, "explain": "A gift for someone who is sick is おみまい." },
+        { "type": "choice", "prompt": "おせわに なった おれい＿＿ おかしを おくりました。", "en": "I sent sweets as thanks for their help.", "choices": ["を", "に", "へ"], "answer": 1, "explain": "おれいに means \"as thanks\"." },
+        { "type": "input", "prompt": "おみやげ＿＿ この まちの えはがきを かいました。", "en": "I bought postcards of this town as souvenirs.", "answer": "に", "explain": "おみやげに means \"as a souvenir\"." },
+        { "type": "input", "prompt": "けっこんの おいわい＿＿ なにを あげましょうか。", "en": "What shall we give them as a wedding present?", "answer": "に", "explain": "おいわいに means \"as a congratulatory gift\"." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "取", "meaning": "take", "on": ["シュ"], "kun": ["とる"], "words": [
+      { "word": "取ります", "kana": "とります", "en": "take, get" },
+      { "word": "取り替えます", "kana": "とりかえます", "en": "exchange, replace" }
+    ] },
+    { "char": "替", "meaning": "replace, exchange", "on": ["タイ"], "kun": ["かえる", "かわる"], "words": [
+      { "word": "取り替えます", "kana": "とりかえます", "en": "exchange, replace" },
+      { "word": "両替", "kana": "りょうがえ", "en": "money exchange" }
+    ] },
+    { "char": "孫", "meaning": "grandchild", "on": ["ソン"], "kun": ["まご"], "words": [
+      { "word": "孫", "kana": "まご", "en": "(my) grandchild" },
+      { "word": "お孫さん", "kana": "おまごさん", "en": "(someone's) grandchild" },
+      { "word": "子孫", "kana": "しそん", "en": "descendant" }
+    ] },
+    { "char": "絵", "meaning": "picture", "on": ["カイ", "エ"], "kun": [], "words": [
+      { "word": "絵", "kana": "え", "en": "picture, painting" },
+      { "word": "絵本", "kana": "えほん", "en": "picture book" },
+      { "word": "絵画", "kana": "かいが", "en": "painting (as art)" }
+    ] },
+    { "char": "祖", "meaning": "ancestor", "on": ["ソ"], "kun": [], "words": [
+      { "word": "祖父", "kana": "そふ", "en": "(my) grandfather" },
+      { "word": "祖母", "kana": "そぼ", "en": "(my) grandmother" },
+      { "word": "祖先", "kana": "そせん", "en": "ancestor" }
+    ] },
+    { "char": "干", "meaning": "dry", "on": ["カン"], "kun": ["ほす", "ひる"], "words": [
+      { "word": "干します", "kana": "ほします", "en": "hang out to dry" },
+      { "word": "干物", "kana": "ひもの", "en": "dried fish" }
+    ] }
+  ]
+}

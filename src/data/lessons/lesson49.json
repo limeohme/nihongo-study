@@ -1,0 +1,165 @@
+{
+  "lesson": 49,
+  "title": "Honorific Language",
+  "vocab": [
+    { "id": "L49-V001", "kana": "つとめます", "kanji": "勤めます", "en": "work (for a company)", "pos": "verb2", "note": "かいしゃに つとめます" },
+    { "id": "L49-V002", "kana": "よります", "kanji": "寄ります", "en": "drop in, stop by", "pos": "verb1", "note": "ほんやに よります" },
+    { "id": "L49-V003", "kana": "すごします", "kanji": "過ごします", "en": "spend (time)", "pos": "verb1" },
+    { "id": "L49-V004", "cue": "いすに ～", "kana": "かけます", "kanji": "掛けます", "en": "sit down (on a chair)", "pos": "verb2", "note": "new meaning: いすに かけます" },
+    { "id": "L49-V005", "kana": "なくなります", "kanji": "亡くなります", "en": "pass away", "pos": "verb1", "note": "gentle word for しにます" },
+    { "id": "L49-V006", "kana": "つうきんします", "kanji": "通勤します", "en": "commute to work", "pos": "verb3" },
+    { "id": "L49-V007", "kana": "にゅうしゃします", "kanji": "入社します", "en": "join a company", "pos": "verb3" },
+    { "id": "L49-V008", "kana": "いらっしゃいます", "en": "go, come (honorific)", "pos": "verb1", "note": "new meaning: also いきます and きます, not only います; dictionary form いらっしゃる" },
+    { "id": "L49-V009", "kana": "めしあがります", "kanji": "召し上がります", "en": "eat, drink (honorific)", "pos": "verb1" },
+    { "id": "L49-V010", "kana": "おっしゃいます", "en": "say, be called (honorific)", "pos": "verb1", "note": "dictionary form おっしゃる" },
+    { "id": "L49-V011", "kana": "なさいます", "en": "do (honorific)", "pos": "verb1", "note": "dictionary form なさる" },
+    { "id": "L49-V012", "kana": "ごらんに なります", "kanji": "ご覧に なります", "en": "see, look at (honorific)", "pos": "verb1" },
+    { "id": "L49-V013", "kana": "ごぞんじです", "kanji": "ご存じです", "en": "know (honorific)", "pos": "expression", "note": "honorific of しって います" },
+    { "id": "L49-V014", "kana": "おこしに なります", "kanji": "お越しに なります", "en": "come (honorific)", "pos": "verb1" },
+    { "id": "L49-V015", "kana": "おくさま", "kanji": "奥様", "en": "(someone else's) wife (polite)", "pos": "noun", "note": "more polite than おくさん" },
+    { "id": "L49-V016", "kana": "かたがた", "kanji": "方々", "en": "people (polite plural)", "pos": "noun" },
+    { "id": "L49-V017", "kana": "おきゃくさま", "kanji": "お客様", "en": "customer, guest (polite)", "pos": "noun" },
+    { "id": "L49-V018", "kana": "しゃたく", "kanji": "社宅", "en": "company housing", "pos": "noun" },
+    { "id": "L49-V019", "kana": "ししゃ", "kanji": "支社", "en": "branch office", "pos": "noun" },
+    { "id": "L49-V020", "kana": "しゃいんりょこう", "kanji": "社員旅行", "en": "company trip", "pos": "noun" },
+    { "id": "L49-V021", "kana": "りょこうしゃ", "kanji": "旅行社", "en": "travel agency", "pos": "noun" },
+    { "id": "L49-V022", "kana": "すいぞくかん", "kanji": "水族館", "en": "aquarium", "pos": "noun" },
+    { "id": "L49-V023", "kana": "はいざら", "kanji": "灰皿", "en": "ashtray", "pos": "noun" },
+    { "id": "L49-V024", "kana": "バスてい", "kanji": "バス停", "en": "bus stop", "pos": "noun" },
+    { "id": "L49-V025", "kana": "ぼうえき", "kanji": "貿易", "en": "trade", "pos": "noun" },
+    { "id": "L49-V026", "kana": "こうえん", "kanji": "講演", "en": "lecture, public talk", "pos": "noun", "note": "sounds the same as 公園 (park)" },
+    { "id": "L49-V027", "kana": "ごつごう", "kanji": "ご都合", "en": "your convenience, your schedule", "pos": "noun", "note": "polite form of つごう" },
+    { "id": "L49-V028", "kana": "かえりに", "kanji": "帰りに", "en": "on the way home", "pos": "adverb" },
+    { "id": "L49-V029", "kana": "たまに", "en": "once in a while", "pos": "adverb" },
+    { "id": "L49-V030", "kana": "ちっとも", "en": "not at all", "pos": "adverb", "note": "used with negatives" },
+    { "id": "L49-V031", "kana": "えんりょなく", "kanji": "遠慮なく", "en": "without hesitation, freely", "pos": "adverb" },
+    { "id": "L49-V032", "kana": "ようこそ", "en": "Welcome!", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L49-G1",
+      "pattern": "honorific verbs: V (ら)れます",
+      "meaning": "raises the person who does the action; same shape as the passive",
+      "explanation": "Honorific language raises the person who does the action, such as a boss, a teacher or a customer. The simplest way is to use the same form as the passive: Group I あ-row + れます (よみます → よまれます), Group II られます (でます → でられます), します → されます, きます → こられます. The particles stay the same as in the normal sentence, which is how you tell it from the passive: しゃちょうは しんぶんを よまれます. Never use it for your own actions, or for your own family when you talk to outsiders.",
+      "examples": [
+        { "jp": "部長は何時に出かけられますか。", "kana": "ぶちょうは なんじに でかけられますか。", "en": "What time will you be going out, sir?" },
+        { "jp": "先生は毎朝散歩されるそうです。", "kana": "せんせいは まいあさ さんぽされる そうです。", "en": "I hear the professor takes a walk every morning." },
+        { "jp": "社長は帰りに支社に寄られました。", "kana": "しゃちょうは かえりに ししゃに よられました。", "en": "The president stopped by the branch office on the way home." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "Make the (ら)れます honorific form: かきます →", "en": "write (honorific)", "answer": "かかれます", "explain": "Group I: き → か + れます." },
+        { "type": "input", "prompt": "Make the (ら)れます honorific form: きます（来ます）→", "en": "come (honorific)", "answer": "こられます", "explain": "来ます is irregular: こられます." },
+        { "type": "choice", "prompt": "ぶちょうは あした ほんしゃへ ＿＿。", "en": "The department manager will go to the head office tomorrow.", "choices": ["いきられます", "いかせます", "いかれます"], "answer": 2, "explain": "いきます is Group I: いかれます. いかせます is causative." },
+        { "type": "choice", "prompt": "しゃちょうは もう この しりょう＿＿ よまれましたか。", "en": "Has the president already read this document?", "choices": ["を", "に", "が"], "answer": 0, "explain": "The honorific keeps the verb's normal particles, so the object takes を." },
+        { "type": "choice", "prompt": "せんせいは いつ この ほんを ＿＿か。", "en": "When did you write this book, Professor?", "choices": ["かかせました", "かかれました", "かけました"], "answer": 1, "explain": "The honorific past of かきます is かかれました." },
+        { "type": "choice", "prompt": "わたしは まいあさ 6じに ＿＿。", "en": "I get up at six every morning.", "choices": ["おきて いらっしゃいます", "おおきに なります", "おきます"], "answer": 2, "explain": "Don't use honorific forms for your own actions." }
+      ]
+    },
+    {
+      "id": "L49-G2",
+      "pattern": "お V ます-stem に なります",
+      "meaning": "honorific, more respectful than (ら)れます",
+      "explanation": "Put お before the ます-stem and add に なります: かえります → おかえりに なります. It is more respectful than the (ら)れます form and is very common for customers and superiors. It can't be used with Group III verbs, or with verbs whose stem is only one sound, such as みます, ねます and います; those need a special verb or another form. As with all honorifics, the subject is the respected person, never you.",
+      "examples": [
+        { "jp": "社長はもうお帰りになりました。", "kana": "しゃちょうは もう おかえりに なりました。", "en": "The president has already gone home." },
+        { "jp": "この資料はお読みになりましたか。", "kana": "この しりょうは およみに なりましたか。", "en": "Have you read this document?" },
+        { "jp": "お客様は三時ごろお着きになるはずです。", "kana": "おきゃくさまは さんじごろ おつきに なる はずです。", "en": "The guest should be arriving at around three." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "せんせいは この ペンを ＿＿ なりますか。", "en": "Will you use this pen, Professor?", "choices": ["おつかって", "おつかいに", "おつかう"], "answer": 1, "explain": "The pattern is お + ます-stem + に なります." },
+        { "type": "choice", "prompt": "ぶちょうは なんじごろ おもどり＿＿ なりますか。", "en": "About what time will the department manager be back?", "choices": ["に", "を", "が"], "answer": 0, "explain": "The particle in this pattern is always に." },
+        { "type": "choice", "prompt": "この なかで「お～に なります」に できない どうしは ＿＿です。", "en": "The verb here that can't be used in お～に なります is みます.", "choices": ["まちます", "かいます", "みます"], "answer": 2, "explain": "The stem み is only one sound, so use ごらんに なります instead." },
+        { "type": "choice", "prompt": "わたしは きのう この ほんを ＿＿。", "en": "I bought this book yesterday.", "choices": ["おかいに なりました", "かいました", "かわれました"], "answer": 1, "explain": "The subject is \"I\", so no honorific form is used." },
+        { "type": "input", "prompt": "しゃちょうは もう ＿＿ なりました。（かえります: お～に）", "en": "The president has already gone home.", "answer": "おかえりに", "explain": "かえります → おかえりに なります." },
+        { "type": "input", "prompt": "おきゃくさまは ロビーで ＿＿ なって います。（まちます: お～に）", "en": "The guest is waiting in the lobby.", "answer": "おまちに", "explain": "まちます → おまちに なります." }
+      ]
+    },
+    {
+      "id": "L49-G3",
+      "pattern": "special honorific verbs",
+      "meaning": "いらっしゃいます, めしあがります, おっしゃいます, なさいます …",
+      "explanation": "Some common verbs have their own honorific words: いきます・きます・います → いらっしゃいます, たべます・のみます → めしあがります, いいます → おっしゃいます, します → なさいます, みます → ごらんに なります, しって います → ごぞんじです, くれます → くださいます. When a special word exists, it is usually chosen over お～に なります. いらっしゃいます, おっしゃいます, なさいます and くださいます are Group I with an irregular ます-form: the dictionary forms end in る (いらっしゃる), but the ます-form has い, not り. The て-forms are いらっしゃって, おっしゃって, なさって and くださって.",
+      "examples": [
+        { "jp": "部長は会議室にいらっしゃいます。", "kana": "ぶちょうは かいぎしつに いらっしゃいます。", "en": "The department manager is in the meeting room." },
+        { "jp": "お飲み物は何を召し上がりますか。", "kana": "おのみものは なにを めしあがりますか。", "en": "What would you like to drink?" },
+        { "jp": "先生はそのニュースをご存じでしたか。", "kana": "せんせいは その ニュースを ごぞんじでしたか。", "en": "Did you know about that news, Professor?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "せんせいは「あしたは やすみです」と ＿＿。", "en": "The teacher said, \"There's no class tomorrow.\"", "choices": ["めしあがりました", "おっしゃいました", "なさいました"], "answer": 1, "explain": "The honorific of いいます is おっしゃいます." },
+        { "type": "choice", "prompt": "しゃちょうは しゅうまつ ゴルフを ＿＿。", "en": "The president plays golf on weekends.", "choices": ["なさいます", "いらっしゃいます", "ごぞんじです"], "answer": 0, "explain": "ゴルフを します becomes ゴルフを なさいます." },
+        { "type": "choice", "prompt": "「いらっしゃる」の ますけいは ＿＿です。", "en": "The ます-form of いらっしゃる is いらっしゃいます.", "choices": ["いらっしゃります", "いらっしゃるます", "いらっしゃいます"], "answer": 2, "explain": "It is irregular: り changes to い before ます." },
+        { "type": "choice", "prompt": "おきゃくさま、この えいがを もう ＿＿ なりましたか。", "en": "Have you already seen this movie, sir?", "choices": ["おみに", "ごらんに", "ごぞんじに"], "answer": 1, "explain": "The honorific of みます is ごらんに なります; おみに なります isn't used." },
+        { "type": "input", "prompt": "どうぞ、ケーキを ＿＿ ください。（たべます: honorific て-form）", "en": "Please have some cake.", "answer": "めしあがって", "explain": "たべます → めしあがります → めしあがって." },
+        { "type": "input", "prompt": "ぶちょうは いま どちらに ＿＿か。（います: honorific）", "en": "Where is the department manager now?", "answer": "いらっしゃいます", "explain": "The honorific of います is いらっしゃいます." }
+      ]
+    },
+    {
+      "id": "L49-G4",
+      "pattern": "お V ます-stem ください / ご N ください",
+      "meaning": "please do ～ (respectful request)",
+      "explanation": "This is a respectful way to ask or invite someone to do something, politer than ～て ください: まちます → おまち ください. With Sino-Japanese する-verbs, use ご + noun + ください, without して: ごれんらく ください. As with お～に なります, one-sound stems don't fit, so みます becomes ごらん ください and きます becomes おこし ください. It's common in announcements and shops, but it asks the listener to act, so don't use it for something you will do.",
+      "examples": [
+        { "jp": "どうぞこちらにお掛けください。", "kana": "どうぞ こちらに おかけ ください。", "en": "Please have a seat here." },
+        { "jp": "ご都合が悪い場合は、ご連絡ください。", "kana": "ごつごうが わるい ばあいは、ごれんらく ください。", "en": "Please contact us if the time isn't convenient for you." },
+        { "jp": "こちらの写真をご覧ください。", "kana": "こちらの しゃしんを ごらん ください。", "en": "Please look at this photo." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "しょうしょう ＿＿ ください。", "en": "Please wait a moment.", "choices": ["おまって", "おまつ", "おまち"], "answer": 2, "explain": "Use お + ます-stem: おまち ください." },
+        { "type": "choice", "prompt": "あとで ＿＿れんらく ください。", "en": "Please contact me later.", "choices": ["お", "ご", "み"], "answer": 1, "explain": "れんらく is a Sino-Japanese word, so it takes ご." },
+        { "type": "choice", "prompt": "パンフレットを ＿＿ ください。", "en": "Please look at the brochure.", "choices": ["ごらん", "おみ", "ごぞんじ"], "answer": 0, "explain": "みます becomes ごらん ください." },
+        { "type": "choice", "prompt": "どうぞ ごじゆうに ＿＿ ください。", "en": "Please feel free to use it.", "choices": ["ごつかい", "おつかって", "おつかい"], "answer": 2, "explain": "つかいます is a native Japanese verb, so it's お + つかい." },
+        { "type": "input", "prompt": "どうぞ なかに ＿＿ ください。（はいります: お～）", "en": "Please come in.", "answer": "おはいり", "explain": "はいります → おはいり ください." },
+        { "type": "input", "prompt": "ここに おなまえを ＿＿ ください。（かきます: お～）", "en": "Please write your name here.", "answer": "おかき", "explain": "かきます → おかき ください." }
+      ]
+    },
+    {
+      "id": "L49-G5",
+      "pattern": "お / ご + noun or adjective",
+      "meaning": "polite prefixes for things and qualities connected to the listener",
+      "explanation": "Adding お or ご shows respect for the person something belongs to or describes. In general, native Japanese words take お (おなまえ, おしごと, おいそがしい) and Sino-Japanese words take ご (ごかぞく, ごじゅうしょ, ごしんせつ). There are everyday exceptions with お, such as おでんわ, おげんき, おじかん and おやくそく, so learn them as you meet them. Don't add it to your own things (わたしの なまえ), and it isn't normally used with katakana words.",
+      "examples": [
+        { "jp": "ご家族の皆さんはお元気ですか。", "kana": "ごかぞくの みなさんは おげんきですか。", "en": "Is everyone in your family well?" },
+        { "jp": "お忙しいところ、すみません。", "kana": "おいそがしい ところ、すみません。", "en": "I'm sorry to bother you when you're busy." },
+        { "jp": "こちらにご住所とお名前をお書きください。", "kana": "こちらに ごじゅうしょと おなまえを おかき ください。", "en": "Please write your address and name here." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "せんせいの ＿＿かぞくは どちらに いらっしゃいますか。", "en": "Where is your family, Professor?", "choices": ["ご", "お", "さま"], "answer": 0, "explain": "かぞく is a Sino-Japanese word and takes ご." },
+        { "type": "choice", "prompt": "しゃちょうは いま ＿＿いそがしいです。", "en": "The president is busy now.", "choices": ["ご", "さま", "お"], "answer": 2, "explain": "いそがしい is a native Japanese adjective and takes お." },
+        { "type": "choice", "prompt": "わたしの ＿＿は キムです。", "en": "My name is Kim.", "choices": ["おなまえ", "なまえ", "ごなまえ"], "answer": 1, "explain": "For your own name, don't use the polite prefix." },
+        { "type": "choice", "prompt": "おきゃくさま、＿＿でんわです。", "en": "Sir, there's a phone call for you.", "choices": ["ご", "お", "さん"], "answer": 1, "explain": "でんわ is an exception: it is Sino-Japanese but takes お." },
+        { "type": "input", "prompt": "すみませんが、＿＿じゅうしょを おしえて いただけませんか。（お・ご）", "en": "Excuse me, could you tell me your address?", "answer": "ご", "explain": "じゅうしょ is Sino-Japanese, so it takes ご." },
+        { "type": "input", "prompt": "ぶちょうの ＿＿しごとは たいへんですね。（お・ご）", "en": "Your job is tough, isn't it, sir?", "answer": "お", "explain": "しごと is a native Japanese word, so it takes お." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "勤", "meaning": "work, be employed", "on": ["キン"], "kun": ["つとめる"], "words": [
+      { "word": "勤める", "kana": "つとめる", "en": "to work (for a company)" },
+      { "word": "通勤", "kana": "つうきん", "en": "commuting to work" },
+      { "word": "転勤", "kana": "てんきん", "en": "job transfer" }
+    ] },
+    { "char": "寄", "meaning": "drop in, come near", "on": ["キ"], "kun": ["よる", "よせる"], "words": [
+      { "word": "寄る", "kana": "よる", "en": "to drop in, to stop by" },
+      { "word": "年寄り", "kana": "としより", "en": "elderly person" }
+    ] },
+    { "char": "旅", "meaning": "travel, trip", "on": ["リョ"], "kun": ["たび"], "words": [
+      { "word": "旅行", "kana": "りょこう", "en": "trip, travel" },
+      { "word": "旅館", "kana": "りょかん", "en": "Japanese-style inn" },
+      { "word": "旅", "kana": "たび", "en": "journey" }
+    ] },
+    { "char": "館", "meaning": "large building, hall", "on": ["カン"], "kun": [], "words": [
+      { "word": "図書館", "kana": "としょかん", "en": "library" },
+      { "word": "映画館", "kana": "えいがかん", "en": "movie theater" },
+      { "word": "大使館", "kana": "たいしかん", "en": "embassy" }
+    ] },
+    { "char": "召", "meaning": "summon; eat, wear (honorific)", "on": ["ショウ"], "kun": ["めす"], "words": [
+      { "word": "召し上がる", "kana": "めしあがる", "en": "to eat, to drink (honorific)" },
+      { "word": "お召しになる", "kana": "おめしになる", "en": "to wear, to put on (honorific)" }
+    ] },
+    { "char": "社", "meaning": "company; shrine", "on": ["シャ"], "kun": ["やしろ"], "words": [
+      { "word": "会社", "kana": "かいしゃ", "en": "company" },
+      { "word": "社長", "kana": "しゃちょう", "en": "company president" },
+      { "word": "神社", "kana": "じんじゃ", "en": "Shinto shrine" }
+    ] }
+  ]
+}

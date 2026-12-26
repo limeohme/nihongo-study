@@ -1,0 +1,148 @@
+{
+  "lesson": 22,
+  "title": "Describing People and Things",
+  "vocab": [
+    { "id": "L22-V001", "kana": "きます", "kanji": "着ます", "en": "put on, wear (shirt, coat)", "pos": "verb2" },
+    { "id": "L22-V002", "kana": "はきます", "en": "put on, wear (shoes, trousers)", "pos": "verb1" },
+    { "id": "L22-V003", "kana": "かぶります", "en": "put on, wear (hat)", "pos": "verb1" },
+    { "id": "L22-V004", "kana": "かけます", "en": "put on, wear (glasses)", "pos": "verb2", "note": "めがねを かけます" },
+    { "id": "L22-V005", "kana": "しめます", "kanji": "締めます", "en": "tie, put on (necktie, belt)", "pos": "verb2" },
+    { "id": "L22-V006", "kana": "うまれます", "kanji": "生まれます", "en": "be born", "pos": "verb2" },
+    { "id": "L22-V007", "kana": "まもります", "kanji": "守ります", "en": "keep (a promise), protect", "pos": "verb1" },
+    { "id": "L22-V008", "kana": "コート", "en": "coat", "pos": "noun" },
+    { "id": "L22-V009", "kana": "セーター", "en": "sweater", "pos": "noun" },
+    { "id": "L22-V010", "kana": "スーツ", "en": "suit", "pos": "noun" },
+    { "id": "L22-V011", "kana": "ネクタイ", "en": "necktie", "pos": "noun" },
+    { "id": "L22-V012", "kana": "スカート", "en": "skirt", "pos": "noun" },
+    { "id": "L22-V013", "kana": "ズボン", "en": "trousers", "pos": "noun" },
+    { "id": "L22-V014", "kana": "くつした", "kanji": "靴下", "en": "socks", "pos": "noun" },
+    { "id": "L22-V015", "kana": "てぶくろ", "kanji": "手袋", "en": "gloves", "pos": "noun" },
+    { "id": "L22-V016", "kana": "マフラー", "en": "scarf, muffler", "pos": "noun" },
+    { "id": "L22-V017", "kana": "ぼうし", "kanji": "帽子", "en": "hat, cap", "pos": "noun" },
+    { "id": "L22-V018", "kana": "めがね", "kanji": "眼鏡", "en": "glasses", "pos": "noun" },
+    { "id": "L22-V019", "kana": "ゆびわ", "kanji": "指輪", "en": "ring", "pos": "noun" },
+    { "id": "L22-V020", "kana": "きもの", "kanji": "着物", "en": "kimono", "pos": "noun" },
+    { "id": "L22-V021", "kana": "ようふく", "kanji": "洋服", "en": "(Western) clothes", "pos": "noun" },
+    { "id": "L22-V022", "kana": "かみ", "kanji": "髪", "en": "hair", "pos": "noun" },
+    { "id": "L22-V023", "kana": "ようじ", "kanji": "用事", "en": "errand, something to do", "pos": "noun" },
+    { "id": "L22-V024", "kana": "やくそく", "kanji": "約束", "en": "promise, appointment", "pos": "noun" },
+    { "id": "L22-V025", "kana": "アパート", "en": "apartment", "pos": "noun" },
+    { "id": "L22-V026", "kana": "やちん", "kanji": "家賃", "en": "rent", "pos": "noun" },
+    { "id": "L22-V027", "kana": "ダイニングキッチン", "en": "kitchen with dining area", "pos": "noun" },
+    { "id": "L22-V028", "kana": "わしつ", "kanji": "和室", "en": "Japanese-style room", "pos": "noun" },
+    { "id": "L22-V029", "kana": "ようしつ", "kanji": "洋室", "en": "Western-style room", "pos": "noun" },
+    { "id": "L22-V030", "kana": "おしいれ", "kanji": "押し入れ", "en": "Japanese-style closet", "pos": "noun" },
+    { "id": "L22-V031", "kana": "ふとん", "kanji": "布団", "en": "futon (bedding)", "pos": "noun" },
+    { "id": "L22-V032", "kana": "こちら", "en": "this one (polite)", "pos": "pronoun" },
+    { "id": "L22-V033", "kana": "よく", "en": "often", "pos": "adverb" },
+    { "id": "L22-V034", "kana": "うーん", "en": "hmm, well…", "pos": "other" },
+    { "id": "L22-V035", "kana": "おめでとう ございます", "en": "congratulations", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L22-G1",
+      "pattern": "plain-form clause ＋ N",
+      "meaning": "the N that ～ (relative clause)",
+      "explanation": "To describe a noun with a whole clause, put the clause in front of the noun, in plain form: きのう かった ほん (the book I bought yesterday). Japanese has no word like \"who\", \"which\" or \"that\" — the clause simply comes before the noun. Verbs can be any plain form (いく, いかない, いった, いかなかった, いって いる). A common mistake is to use the ます-form inside the clause: かいました ほん is wrong.",
+      "examples": [
+        { "jp": "これは京都で撮った写真です。", "kana": "これは きょうとで とった しゃしんです。", "en": "This is a photo I took in Kyoto." },
+        { "jp": "めがねをかけている人が田中さんです。", "kana": "めがねを かけて いる ひとが たなかさんです。", "en": "The person wearing glasses is Mr. Tanaka." },
+        { "jp": "きのう来なかった人はだれですか。", "kana": "きのう こなかった ひとは だれですか。", "en": "Who is the person who didn't come yesterday?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "これは きのう ＿＿ ケーキです。", "en": "This is the cake I bought yesterday.", "choices": ["かいました", "かった", "かって"], "answer": 1, "explain": "A clause before a noun uses plain form: かった." },
+        { "type": "choice", "prompt": "あそこで ぼうしを ＿＿ ひとは だれですか。", "en": "Who is the person wearing a hat over there?", "choices": ["かぶって いる", "かぶって います", "かぶるの"], "answer": 0, "explain": "Plain ～て いる describes the person's current state." },
+        { "type": "choice", "prompt": "＿＿は おもしろかったです。", "en": "The book I read was interesting.", "choices": ["ほん わたしが よんだ", "わたしが よみました ほん", "わたしが よんだ ほん"], "answer": 2, "explain": "The clause comes before the noun and must be plain form." },
+        { "type": "choice", "prompt": "パーティーに ＿＿ ひとは てを あげて ください。", "en": "People who aren't coming to the party, please raise your hand.", "choices": ["きません", "こない", "こなくて"], "answer": 1, "explain": "The plain negative of きます is こない." },
+        { "type": "input", "prompt": "これは ははに ＿＿ セーターです。（もらいました）", "en": "This is the sweater I got from my mother.", "answer": "もらった", "explain": "Plain past of もらいます is もらった." },
+        { "type": "input", "prompt": "あした ＿＿ ところは どこですか。（いきます）", "en": "Where is the place you're going tomorrow?", "answer": "いく", "explain": "Dictionary form いく modifies ところ." }
+      ]
+    },
+    {
+      "id": "L22-G2",
+      "pattern": "N1 が V ＋ N2",
+      "meaning": "the subject inside a relative clause takes が",
+      "explanation": "When a describing clause has its own subject, mark it with が (or の), never は. は marks the topic of the whole sentence, so it can't sit inside a clause. Compare: ははが つくった ケーキは おいしいです (The cake my mother made is tasty). Saying ははは つくった ケーキ is a very common mistake.",
+      "examples": [
+        { "jp": "これは母が作ったケーキです。", "kana": "これは ははが つくった ケーキです。", "en": "This is a cake my mother made." },
+        { "jp": "わたしが生まれた町は小さいです。", "kana": "わたしが うまれた まちは ちいさいです。", "en": "The town where I was born is small." },
+        { "jp": "ミラーさんが住んでいるアパートは駅の近くです。", "kana": "ミラーさんが すんで いる アパートは えきの ちかくです。", "en": "The apartment Mr. Miller lives in is near the station." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "これは ちち＿＿ とった しゃしんです。", "en": "This is a photo my father took.", "choices": ["は", "が", "を"], "answer": 1, "explain": "The subject inside a relative clause takes が, not は." },
+        { "type": "choice", "prompt": "わたし＿＿ うまれた まちは きょうとです。", "en": "The town I was born in is Kyoto.", "choices": ["は", "を", "が"], "answer": 2, "explain": "わたしが is the subject of the clause modifying まち." },
+        { "type": "choice", "prompt": "やまださん＿＿ かいた えは どれですか。", "en": "Which is the picture Mr. Yamada painted?", "choices": ["が", "は", "で"], "answer": 0, "explain": "が marks who did the action inside the clause." },
+        { "type": "choice", "prompt": "これは ＿＿ かった ほんです。", "en": "This is the book I bought.", "choices": ["わたしは", "わたしを", "わたしに", "わたしが"], "answer": 3, "explain": "Inside a modifying clause the subject is marked by が." },
+        { "type": "input", "prompt": "せんせい＿＿ かいた ほんを よみました。", "en": "I read a book the teacher wrote.", "answer": "が", "accepted": ["の"], "explain": "The clause subject takes が (の is also possible)." },
+        { "type": "input", "prompt": "これは おとうと＿＿ つくった りょうりです。", "en": "This is a dish my younger brother made.", "answer": "が", "accepted": ["の"], "explain": "Use が (or の) for the subject inside a relative clause." }
+      ]
+    },
+    {
+      "id": "L22-G3",
+      "pattern": "［clause ＋ N］は／を／に… ～",
+      "meaning": "a modified noun can fill any slot in the sentence",
+      "explanation": "A noun with a clause in front of it works just like a single noun. It can be the topic (は), subject (が), object (を), or come with に, と, で, etc. Find the main noun, then the particle after it tells you its role in the sentence. The clause itself just narrows down which person or thing you mean.",
+      "examples": [
+        { "jp": "きのう買った本をもう読みました。", "kana": "きのう かった ほんを もう よみました。", "en": "I've already read the book I bought yesterday." },
+        { "jp": "毎朝公園を走っている人に会いました。", "kana": "まいあさ こうえんを はしって いる ひとに あいました。", "en": "I met a person who runs in the park every morning." },
+        { "jp": "日曜日に行ったレストランはとても安かったです。", "kana": "にちようびに いった レストランは とても やすかったです。", "en": "The restaurant we went to on Sunday was very cheap." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "きのう ＿＿ えいがは おもしろかったです。", "en": "The movie I saw yesterday was interesting.", "choices": ["みた", "みる", "みて"], "answer": 0, "explain": "It happened yesterday, so the clause uses past みた." },
+        { "type": "choice", "prompt": "＿＿ ひとに この てがみを わたして ください。", "en": "Please give this letter to the person who comes tomorrow.", "choices": ["あした きた", "あした くる", "あした きて"], "answer": 1, "explain": "A future action in the clause uses the dictionary form くる." },
+        { "type": "choice", "prompt": "ともだちに かりた ほん＿＿ なくしました。", "en": "I lost the book I borrowed from a friend.", "choices": ["に", "が", "を"], "answer": 2, "explain": "The whole phrase is the object of なくしました, so it takes を." },
+        { "type": "choice", "prompt": "はなしを して いる ひと＿＿ やまださんです。", "en": "The person who is talking is Mr. Yamada.", "choices": ["が", "を", "で"], "answer": 0, "explain": "The modified noun is the subject here, identifying who it is." },
+        { "type": "input", "prompt": "ここは わたしが ＿＿ まちです。（うまれました）", "en": "This is the town where I was born.", "answer": "うまれた", "explain": "Plain past うまれた modifies まち." },
+        { "type": "input", "prompt": "あそこで ＿＿ ひとは だれですか。（うたって います）", "en": "Who is the person singing over there?", "answer": "うたって いる", "accepted": ["うたっている"], "explain": "Plain form of うたって います is うたって いる." }
+      ]
+    },
+    {
+      "id": "L22-G4",
+      "pattern": "V-dict じかん／やくそく／ようじ が あります",
+      "meaning": "have time to V / have a plan to V / have an errand to V",
+      "explanation": "Put a verb in dictionary form before じかん, やくそく or ようじ to say what the time, appointment or errand is for. ほんを よむ じかんが ありません means \"I have no time to read books\". The verb is always dictionary form here because the action hasn't happened yet. ようじ is often used alone as a polite excuse: ちょっと ようじが あります.",
+      "examples": [
+        { "jp": "朝ご飯を食べる時間がありません。", "kana": "あさごはんを たべる じかんが ありません。", "en": "I don't have time to eat breakfast." },
+        { "jp": "今晩友達と会う約束があります。", "kana": "こんばん ともだちと あう やくそくが あります。", "en": "I've arranged to meet a friend tonight." },
+        { "jp": "午後は銀行へ行く用事があります。", "kana": "ごごは ぎんこうへ いく ようじが あります。", "en": "I have to go to the bank this afternoon." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "いそがしくて、えいがを ＿＿ じかんが ありません。", "en": "I'm busy, so I have no time to watch movies.", "choices": ["みて", "みる", "みます"], "answer": 1, "explain": "Use the dictionary form before じかん." },
+        { "type": "choice", "prompt": "こんばん ともだちと しょくじする ＿＿が あります。", "en": "I have plans to have dinner with a friend tonight.", "choices": ["やくそく", "しゅくだい", "みち"], "answer": 0, "explain": "やくそく is an arrangement made with someone." },
+        { "type": "choice", "prompt": "ゆうびんきょくへ いく ＿＿が ありますから、さきに かえります。", "en": "I have an errand at the post office, so I'll leave first.", "choices": ["やちん", "わしつ", "ようじ"], "answer": 2, "explain": "ようじ means an errand or something to take care of." },
+        { "type": "choice", "prompt": "しゅうまつは かぞくに でんわを ＿＿ じかんも ありませんでした。", "en": "On the weekend I didn't even have time to call my family.", "choices": ["かける", "かけた", "かけて"], "answer": 0, "explain": "Even in a past sentence, the verb before じかん stays in dictionary form." },
+        { "type": "input", "prompt": "あした ともだちと ＿＿ やくそくが あります。（あいます）", "en": "I have plans to meet a friend tomorrow.", "answer": "あう", "explain": "Dictionary form of あいます is あう." },
+        { "type": "input", "prompt": "いそがしくて、ほんを ＿＿ じかんが ありません。（よみます）", "en": "I'm busy, so I have no time to read books.", "answer": "よむ", "explain": "Dictionary form of よみます is よむ." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "着", "meaning": "wear, arrive", "on": ["チャク"], "kun": ["き(る)", "つ(く)"], "words": [
+      { "word": "着る", "kana": "きる", "en": "to wear" },
+      { "word": "着物", "kana": "きもの", "en": "kimono" },
+      { "word": "着く", "kana": "つく", "en": "to arrive" }
+    ] },
+    { "char": "約", "meaning": "promise, approximately", "on": ["ヤク"], "kun": [], "words": [
+      { "word": "約束", "kana": "やくそく", "en": "promise, appointment" },
+      { "word": "予約", "kana": "よやく", "en": "reservation" }
+    ] },
+    { "char": "束", "meaning": "bundle", "on": ["ソク"], "kun": ["たば"], "words": [
+      { "word": "約束", "kana": "やくそく", "en": "promise, appointment" },
+      { "word": "花束", "kana": "はなたば", "en": "bouquet" }
+    ] },
+    { "char": "用", "meaning": "use, business", "on": ["ヨウ"], "kun": ["もち(いる)"], "words": [
+      { "word": "用事", "kana": "ようじ", "en": "errand" },
+      { "word": "用意", "kana": "ようい", "en": "preparation" }
+    ] },
+    { "char": "和", "meaning": "Japanese, harmony", "on": ["ワ"], "kun": ["やわ(らぐ)"], "words": [
+      { "word": "和室", "kana": "わしつ", "en": "Japanese-style room" },
+      { "word": "和食", "kana": "わしょく", "en": "Japanese food" },
+      { "word": "平和", "kana": "へいわ", "en": "peace" }
+    ] },
+    { "char": "室", "meaning": "room", "on": ["シツ"], "kun": ["むろ"], "words": [
+      { "word": "和室", "kana": "わしつ", "en": "Japanese-style room" },
+      { "word": "教室", "kana": "きょうしつ", "en": "classroom" },
+      { "word": "会議室", "kana": "かいぎしつ", "en": "meeting room" }
+    ] }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "lesson": 24,
+  "title": "Giving and Receiving Favors",
+  "vocab": [
+    { "id": "L24-V001", "kana": "くれます", "en": "give (to me / my group)", "pos": "verb2" },
+    { "id": "L24-V002", "kana": "なおします", "kanji": "直します", "en": "repair, correct", "pos": "verb1" },
+    { "id": "L24-V003", "kana": "つれて いきます", "kanji": "連れて 行きます", "en": "take (someone) along", "pos": "verb1" },
+    { "id": "L24-V004", "kana": "つれて きます", "kanji": "連れて 来ます", "en": "bring (someone) along", "pos": "verb3" },
+    { "id": "L24-V005", "kana": "おくります", "kanji": "送ります", "en": "see off, take (someone home)", "pos": "verb1", "note": "ひとを えきまで おくります" },
+    { "id": "L24-V006", "kana": "しょうかいします", "kanji": "紹介します", "en": "introduce", "pos": "verb3" },
+    { "id": "L24-V007", "kana": "あんないします", "kanji": "案内します", "en": "show around, guide", "pos": "verb3" },
+    { "id": "L24-V008", "kana": "せつめいします", "kanji": "説明します", "en": "explain", "pos": "verb3" },
+    { "id": "L24-V009", "kana": "いれます", "kanji": "入れます", "en": "make (coffee, tea)", "pos": "verb2", "note": "コーヒーを いれます" },
+    { "id": "L24-V010", "kana": "むかえます", "kanji": "迎えます", "en": "meet, welcome", "pos": "verb2" },
+    { "id": "L24-V011", "kana": "はこびます", "kanji": "運びます", "en": "carry", "pos": "verb1" },
+    { "id": "L24-V012", "kana": "ほめます", "en": "praise", "pos": "verb2" },
+    { "id": "L24-V013", "kana": "しかります", "en": "scold", "pos": "verb1" },
+    { "id": "L24-V014", "kana": "たすけます", "kanji": "助けます", "en": "help, rescue", "pos": "verb2" },
+    { "id": "L24-V015", "kana": "ちこくします", "kanji": "遅刻します", "en": "be late", "pos": "verb3" },
+    { "id": "L24-V016", "kana": "おじいさん", "en": "grandfather, old man", "pos": "noun" },
+    { "id": "L24-V017", "kana": "おばあさん", "en": "grandmother, old woman", "pos": "noun" },
+    { "id": "L24-V018", "kana": "そふ", "kanji": "祖父", "en": "(my) grandfather", "pos": "noun" },
+    { "id": "L24-V019", "kana": "そぼ", "kanji": "祖母", "en": "(my) grandmother", "pos": "noun" },
+    { "id": "L24-V020", "kana": "まご", "kanji": "孫", "en": "grandchild", "pos": "noun" },
+    { "id": "L24-V021", "kana": "じゅんび", "kanji": "準備", "en": "preparation", "pos": "noun" },
+    { "id": "L24-V022", "kana": "ひっこし", "kanji": "引っ越し", "en": "moving house", "pos": "noun" },
+    { "id": "L24-V023", "kana": "おかし", "kanji": "お菓子", "en": "sweets, snacks", "pos": "noun" },
+    { "id": "L24-V024", "kana": "べんとう", "kanji": "弁当", "en": "boxed lunch", "pos": "noun" },
+    { "id": "L24-V025", "kana": "プレゼント", "en": "present, gift", "pos": "noun" },
+    { "id": "L24-V026", "kana": "おれい", "kanji": "お礼", "en": "thanks, thank-you gift", "pos": "noun" },
+    { "id": "L24-V027", "kana": "ホームステイ", "en": "homestay", "pos": "noun" },
+    { "id": "L24-V028", "kana": "ワイン", "en": "wine", "pos": "noun" },
+    { "id": "L24-V029", "kana": "かいだん", "kanji": "階段", "en": "stairs", "pos": "noun" },
+    { "id": "L24-V030", "kana": "ぜんぶ", "kanji": "全部", "en": "all, everything", "pos": "noun" },
+    { "id": "L24-V031", "kana": "じぶんで", "kanji": "自分で", "en": "by oneself", "pos": "adverb" },
+    { "id": "L24-V032", "kana": "ほかに", "en": "besides, anything else", "pos": "adverb" },
+    { "id": "L24-V033", "kana": "ははの ひ", "kanji": "母の 日", "en": "Mother's Day", "pos": "noun" }
+  ],
+  "grammar": [
+    {
+      "id": "L24-G1",
+      "pattern": "（person が）わたしに N を くれます",
+      "meaning": "someone gives N to me (or my family/group)",
+      "explanation": "Japanese has two verbs for \"give\". あげます is for giving away from you or between others; くれます is for when someone gives something to you or to someone in your group, like your family. You can't say ～が わたしに あげました — that's a very common mistake. わたしに is often left out because くれます already shows the receiver is you.",
+      "examples": [
+        { "jp": "佐藤さんはわたしにお菓子をくれました。", "kana": "さとうさんは わたしに おかしを くれました。", "en": "Ms. Sato gave me some sweets." },
+        { "jp": "姉がこの時計をくれました。", "kana": "あねが この とけいを くれました。", "en": "My older sister gave me this watch." },
+        { "jp": "友達が妹に本をくれました。", "kana": "ともだちが いもうとに ほんを くれました。", "en": "A friend gave my younger sister a book." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "やまださんは わたしに はなを ＿＿。", "en": "Mr. Yamada gave me flowers.", "choices": ["あげました", "くれました", "もらいました"], "answer": 1, "explain": "When the receiver is me, use くれます." },
+        { "type": "choice", "prompt": "わたしは やまださんに ほんを ＿＿。", "en": "I gave Mr. Yamada a book.", "choices": ["あげました", "くれました", "くださいました"], "answer": 0, "explain": "When I give to someone else, use あげます." },
+        { "type": "choice", "prompt": "ははが わたしに セーターを ＿＿。", "en": "My mother gave me a sweater.", "choices": ["あげました", "やりました", "くれました"], "answer": 2, "explain": "Something given to me takes くれます." },
+        { "type": "choice", "prompt": "カリナさんが いもうと＿＿ ケーキを くれました。", "en": "Karina gave my younger sister a cake.", "choices": ["を", "に", "が"], "answer": 1, "explain": "The receiver is marked with に; my sister is in my group, so くれます." },
+        { "type": "input", "prompt": "ともだちが わたしに プレゼントを ＿＿。（gave me）", "en": "A friend gave me a present.", "answer": "くれました", "explain": "Giving to me is くれます; past is くれました." },
+        { "type": "input", "prompt": "だれが この とけいを くれましたか。そぼ＿＿ くれました。", "en": "Who gave you this watch? — My grandmother did.", "answer": "が", "explain": "The giver is marked with が when answering a だれが question." }
+      ]
+    },
+    {
+      "id": "L24-G2",
+      "pattern": "V-て あげます",
+      "meaning": "do V for someone (as a favor)",
+      "explanation": "Add あげます to the て-form to show you do something for someone else's benefit. Keep the particles the verb normally takes: ともだちを えきまで おくって あげます, いもうとに えを かいて あげます. If the verb has no slot for a person, use の: おばあさんの にもつを もって あげます. Saying ～て あげます directly to a superior can sound pushy, so offer with ～ましょうか instead.",
+      "examples": [
+        { "jp": "わたしは友達に地図をかいてあげました。", "kana": "わたしは ともだちに ちずを かいて あげました。", "en": "I drew a map for my friend." },
+        { "jp": "わたしはおばあさんの荷物を持ってあげました。", "kana": "わたしは おばあさんの にもつを もって あげました。", "en": "I carried an old woman's bags for her." },
+        { "jp": "わたしは弟を動物園へ連れて行ってあげました。", "kana": "わたしは おとうとを どうぶつえんへ つれて いって あげました。", "en": "I took my little brother to the zoo." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは ともだちに にほんごを ＿＿ あげました。", "en": "I taught my friend Japanese.", "choices": ["おしえて", "おしえ", "おしえた"], "answer": 0, "explain": "あげます attaches to the て-form." },
+        { "type": "choice", "prompt": "わたしは おじいさん＿＿ にもつを もって あげました。", "en": "I carried an old man's luggage for him.", "choices": ["に", "の", "を"], "answer": 1, "explain": "もちます has no slot for a person, so use の (his luggage)." },
+        { "type": "choice", "prompt": "わたしは リーさん＿＿ くうこうまで おくって あげました。", "en": "I took Mr. Lee to the airport.", "choices": ["に", "の", "を"], "answer": 2, "explain": "おくります takes the person with を, and that stays the same." },
+        { "type": "choice", "prompt": "せんせい、にもつを ＿＿。", "en": "Teacher, shall I carry your bags?", "choices": ["もって あげます", "もちましょうか", "もって くれます"], "answer": 1, "explain": "To a superior, offer with ～ましょうか rather than ～て あげます." },
+        { "type": "input", "prompt": "わたしは いもうとに えを ＿＿ あげました。（かきます）", "en": "I drew a picture for my little sister.", "answer": "かいて", "explain": "て-form of かきます is かいて." },
+        { "type": "input", "prompt": "わたしは ともだちを えきまで ＿＿ あげました。（おくります）", "en": "I took my friend to the station.", "answer": "おくって", "explain": "て-form of おくります is おくって." }
+      ]
+    },
+    {
+      "id": "L24-G3",
+      "pattern": "（わたしは）person に V-て もらいます",
+      "meaning": "have someone do V for me; receive the favor of V",
+      "explanation": "V-て もらいます looks at a favor from the receiver's side: わたしは ちちに じてんしゃを なおして もらいました (I had my father fix my bike). The receiver is the subject (usually わたし), and the person who did the favor takes に. It shows you're grateful. Be careful not to mix this up with くれます, where the doer is the subject with が.",
+      "examples": [
+        { "jp": "わたしは山田さんに傘を貸してもらいました。", "kana": "わたしは やまださんに かさを かして もらいました。", "en": "Mr. Yamada kindly lent me an umbrella." },
+        { "jp": "わたしは父に自転車を直してもらいました。", "kana": "わたしは ちちに じてんしゃを なおして もらいました。", "en": "I had my father fix my bicycle." },
+        { "jp": "わたしは友達に京都を案内してもらいました。", "kana": "わたしは ともだちに きょうとを あんないして もらいました。", "en": "A friend showed me around Kyoto." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは ともだち＿＿ しゃしんを とって もらいました。", "en": "I had a friend take a photo for me.", "choices": ["が", "に", "を"], "answer": 1, "explain": "With ～て もらいます, the person doing the favor takes に." },
+        { "type": "choice", "prompt": "わたしは あねに ケーキを ＿＿ もらいました。", "en": "My older sister made a cake for me.", "choices": ["つくって", "つくった", "つくり"], "answer": 0, "explain": "もらいます attaches to the て-form." },
+        { "type": "choice", "prompt": "わたしは ともだちに ほんを ＿＿。", "en": "My friend lent me a book.", "choices": ["かして あげました", "かりて あげました", "かして もらいました"], "answer": 2, "explain": "I received the favor of lending, so かして もらいました." },
+        { "type": "choice", "prompt": "わたしは ミラーさんに えきまで ＿＿ もらいました。", "en": "Mr. Miller took me to the station.", "choices": ["おくった", "おくって", "おくる"], "answer": 1, "explain": "Use the て-form: おくって もらいました." },
+        { "type": "input", "prompt": "わたしは ははに セーターを ＿＿ もらいました。（かいます）", "en": "My mother bought me a sweater.", "answer": "かって", "explain": "て-form of かいます (buy) is かって." },
+        { "type": "input", "prompt": "わたしは ともだち＿＿ ひっこしを てつだって もらいました。", "en": "I had friends help me move.", "answer": "に", "explain": "The helper is marked with に in ～て もらいます." }
+      ]
+    },
+    {
+      "id": "L24-G4",
+      "pattern": "person が（わたしに）V-て くれます",
+      "meaning": "someone kindly does V for me",
+      "explanation": "V-て くれます describes a favor from the doer's side when the receiver is you or your group: ははが べんとうを つくって くれました. The doer is the subject with が, and it sounds warm and thankful. Like plain くれます, never use it for favors you do for others. If the action is to something of yours, use わたしの: わたしの にもつを もって くれました.",
+      "examples": [
+        { "jp": "母が弁当を作ってくれました。", "kana": "ははが べんとうを つくって くれました。", "en": "My mother made me a boxed lunch." },
+        { "jp": "佐藤さんが駅まで迎えに来てくれました。", "kana": "さとうさんが えきまで むかえに きて くれました。", "en": "Ms. Sato kindly came to meet me at the station." },
+        { "jp": "友達がわたしの引っ越しを手伝ってくれました。", "kana": "ともだちが わたしの ひっこしを てつだって くれました。", "en": "My friends helped me move." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ともだち＿＿ にもつを もって くれました。", "en": "My friend carried my bags for me.", "choices": ["に", "を", "が"], "answer": 2, "explain": "With ～て くれます the doer is the subject, marked with が." },
+        { "type": "choice", "prompt": "やまださんが わたしに ちずを ＿＿ くれました。", "en": "Mr. Yamada drew me a map.", "choices": ["かいて", "かきて", "かいた"], "answer": 0, "explain": "かきます → かいて." },
+        { "type": "choice", "prompt": "たなかさんが わたしに ひらがなを ＿＿。", "en": "Mr. Tanaka taught me hiragana.", "choices": ["おしえて あげました", "おしえて くれました", "おしえて もらいました"], "answer": 1, "explain": "The doer is the subject and I'm the receiver, so くれました." },
+        { "type": "choice", "prompt": "あにが わたし＿＿ じてんしゃを なおして くれました。", "en": "My older brother fixed my bicycle for me.", "choices": ["に", "の", "を"], "answer": 1, "explain": "なおします has no slot for a person, so say わたしの じてんしゃ." },
+        { "type": "input", "prompt": "ははが ケーキを ＿＿ くれました。（つくります）", "en": "My mother made a cake for me.", "answer": "つくって", "explain": "て-form of つくります is つくって." },
+        { "type": "input", "prompt": "リーさんが かさを ＿＿ くれました。（かします）", "en": "Mr. Lee kindly lent me an umbrella.", "answer": "かして", "explain": "て-form of かします is かして." }
+      ]
+    },
+    {
+      "id": "L24-G5",
+      "pattern": "question word が V",
+      "meaning": "who/what does V? — the question word as subject takes が",
+      "explanation": "When a question word like だれ, なに or どれ is the subject, it must be followed by が, never は. The answer also uses が: だれが てつだって くれましたか — たなかさんが てつだって くれました. Using は in either the question or the answer is a common mistake.",
+      "examples": [
+        { "jp": "だれが手伝ってくれましたか。田中さんが手伝ってくれました。", "kana": "だれが てつだって くれましたか。たなかさんが てつだって くれました。", "en": "Who helped you? — Mr. Tanaka helped me." },
+        { "jp": "だれがこの写真を撮りましたか。", "kana": "だれが この しゃしんを とりましたか。", "en": "Who took this photo?" },
+        { "jp": "何が足りませんか。", "kana": "なにが たりませんか。", "en": "What's missing?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "だれ＿＿ この ケーキを つくりましたか。", "en": "Who made this cake?", "choices": ["は", "が", "を"], "answer": 1, "explain": "A question word as subject takes が." },
+        { "type": "choice", "prompt": "だれが そうじして くれましたか。ミラーさん＿＿ して くれました。", "en": "Who cleaned for us? — Mr. Miller did.", "choices": ["が", "は", "に"], "answer": 0, "explain": "The answer to a だれが question also uses が." },
+        { "type": "choice", "prompt": "パーティーの じゅんびは なに＿＿ たりませんか。", "en": "What's still missing for the party preparations?", "choices": ["は", "を", "が"], "answer": 2, "explain": "なに is the subject of たりません, so it takes が." },
+        { "type": "choice", "prompt": "だれ＿＿ ホームステイの かぞくを しょうかいして くれましたか。", "en": "Who introduced you to your homestay family?", "choices": ["は", "が", "で"], "answer": 1, "explain": "だれ as subject is followed by が." },
+        { "type": "input", "prompt": "だれ＿＿ まどを あけましたか。", "en": "Who opened the window?", "answer": "が", "explain": "Question word subject + が." },
+        { "type": "input", "prompt": "だれが あんないして くれましたか。やまださん＿＿ あんないして くれました。", "en": "Who showed you around? — Mr. Yamada did.", "answer": "が", "explain": "Answer a だれが question with が." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "送", "meaning": "send, see off", "on": ["ソウ"], "kun": ["おく(る)"], "words": [
+      { "word": "送る", "kana": "おくる", "en": "to send, to see off" },
+      { "word": "放送", "kana": "ほうそう", "en": "broadcast" },
+      { "word": "送料", "kana": "そうりょう", "en": "shipping fee" }
+    ] },
+    { "char": "連", "meaning": "take along, connect", "on": ["レン"], "kun": ["つ(れる)"], "words": [
+      { "word": "連れる", "kana": "つれる", "en": "to take along" },
+      { "word": "連絡", "kana": "れんらく", "en": "contact" }
+    ] },
+    { "char": "案", "meaning": "plan, idea", "on": ["アン"], "kun": [], "words": [
+      { "word": "案内", "kana": "あんない", "en": "guidance, showing around" },
+      { "word": "案", "kana": "あん", "en": "plan, idea" }
+    ] },
+    { "char": "内", "meaning": "inside", "on": ["ナイ"], "kun": ["うち"], "words": [
+      { "word": "案内", "kana": "あんない", "en": "guidance, showing around" },
+      { "word": "家内", "kana": "かない", "en": "(my) wife" },
+      { "word": "国内", "kana": "こくない", "en": "domestic" }
+    ] },
+    { "char": "説", "meaning": "explain, theory", "on": ["セツ"], "kun": ["と(く)"], "words": [
+      { "word": "説明", "kana": "せつめい", "en": "explanation" },
+      { "word": "小説", "kana": "しょうせつ", "en": "novel" }
+    ] },
+    { "char": "直", "meaning": "fix; straight", "on": ["チョク", "ジキ"], "kun": ["なお(す)", "なお(る)"], "words": [
+      { "word": "直す", "kana": "なおす", "en": "to repair, to correct" },
+      { "word": "直接", "kana": "ちょくせつ", "en": "directly" },
+      { "word": "正直", "kana": "しょうじき", "en": "honest" }
+    ] }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "lesson": 10,
+  "title": "Where things are",
+  "vocab": [
+    { "id": "L10-V001", "kana": "あります", "en": "there is, exist (things, plants)", "pos": "verb1" },
+    { "id": "L10-V002", "kana": "います", "en": "there is, exist (people, animals)", "pos": "verb2" },
+    { "id": "L10-V003", "kana": "いろいろ", "en": "various", "pos": "na-adj" },
+    { "id": "L10-V004", "kana": "おとこの ひと", "kanji": "男の 人", "en": "man", "pos": "noun" },
+    { "id": "L10-V005", "kana": "おんなの ひと", "kanji": "女の 人", "en": "woman", "pos": "noun" },
+    { "id": "L10-V006", "kana": "おとこの こ", "kanji": "男の 子", "en": "boy", "pos": "noun" },
+    { "id": "L10-V007", "kana": "おんなの こ", "kanji": "女の 子", "en": "girl", "pos": "noun" },
+    { "id": "L10-V008", "kana": "いぬ", "kanji": "犬", "en": "dog", "pos": "noun" },
+    { "id": "L10-V009", "kana": "ねこ", "kanji": "猫", "en": "cat", "pos": "noun" },
+    { "id": "L10-V010", "kana": "パンダ", "en": "panda", "pos": "noun" },
+    { "id": "L10-V011", "kana": "ぞう", "kanji": "象", "en": "elephant", "pos": "noun" },
+    { "id": "L10-V012", "kana": "き", "kanji": "木", "en": "tree, wood", "pos": "noun" },
+    { "id": "L10-V013", "kana": "もの", "kanji": "物", "en": "thing", "pos": "noun" },
+    { "id": "L10-V014", "kana": "でんち", "kanji": "電池", "en": "battery", "pos": "noun" },
+    { "id": "L10-V015", "kana": "はこ", "kanji": "箱", "en": "box", "pos": "noun" },
+    { "id": "L10-V016", "kana": "スイッチ", "en": "switch", "pos": "noun" },
+    { "id": "L10-V017", "kana": "れいぞうこ", "kanji": "冷蔵庫", "en": "refrigerator", "pos": "noun" },
+    { "id": "L10-V018", "kana": "テーブル", "en": "table", "pos": "noun" },
+    { "id": "L10-V019", "kana": "ベッド", "en": "bed", "pos": "noun" },
+    { "id": "L10-V020", "kana": "たな", "kanji": "棚", "en": "shelf", "pos": "noun" },
+    { "id": "L10-V021", "kana": "ドア", "en": "door", "pos": "noun" },
+    { "id": "L10-V022", "kana": "まど", "kanji": "窓", "en": "window", "pos": "noun" },
+    { "id": "L10-V023", "kana": "ポスト", "en": "postbox, mailbox", "pos": "noun" },
+    { "id": "L10-V024", "kana": "ビル", "en": "building", "pos": "noun" },
+    { "id": "L10-V025", "kana": "コンビニ", "en": "convenience store", "pos": "noun" },
+    { "id": "L10-V026", "kana": "こうえん", "kanji": "公園", "en": "park", "pos": "noun" },
+    { "id": "L10-V027", "kana": "きっさてん", "kanji": "喫茶店", "en": "café, coffee shop", "pos": "noun" },
+    { "id": "L10-V028", "kana": "ほんや", "kanji": "本屋", "en": "bookshop", "pos": "noun" },
+    { "id": "L10-V029", "kana": "～や", "kanji": "～屋", "en": "… shop", "pos": "other", "note": "ほんや, はなや, パンや" },
+    { "id": "L10-V030", "kana": "のりば", "kanji": "乗り場", "en": "stop, stand (taxi, bus)", "pos": "noun" },
+    { "id": "L10-V031", "kana": "うえ", "kanji": "上", "en": "on, above, over", "pos": "noun" },
+    { "id": "L10-V032", "kana": "した", "kanji": "下", "en": "under, below", "pos": "noun" },
+    { "id": "L10-V033", "kana": "まえ", "kanji": "前", "en": "in front of", "pos": "noun" },
+    { "id": "L10-V034", "kana": "うしろ", "en": "behind", "pos": "noun" },
+    { "id": "L10-V035", "kana": "みぎ", "kanji": "右", "en": "right", "pos": "noun" },
+    { "id": "L10-V036", "kana": "ひだり", "kanji": "左", "en": "left", "pos": "noun" },
+    { "id": "L10-V037", "kana": "なか", "kanji": "中", "en": "in, inside", "pos": "noun" },
+    { "id": "L10-V038", "kana": "そと", "kanji": "外", "en": "outside", "pos": "noun" },
+    { "id": "L10-V039", "kana": "となり", "kanji": "隣", "en": "next to (side by side)", "pos": "noun" },
+    { "id": "L10-V040", "kana": "ちかく", "kanji": "近く", "en": "near, vicinity", "pos": "noun" },
+    { "id": "L10-V041", "kana": "あいだ", "kanji": "間", "en": "between", "pos": "noun", "note": "N1 と N2 の あいだ" },
+    { "id": "L10-V042", "kana": "など", "en": "and so on, etc.", "pos": "particle" }
+  ],
+  "grammar": [
+    {
+      "id": "L10-G1",
+      "pattern": "N が あります／います",
+      "meaning": "There is N.",
+      "explanation": "Japanese has two verbs for 'there is'. あります is for things that don't move by themselves, including plants: きが あります. います is for people and animals: ねこが います. Something mentioned for the first time is marked with が. For 'there is nothing / nobody', use なにも ありません and だれも いません. Using あります for a pet or a person is a common mistake.",
+      "examples": [
+        { "jp": "あ、猫が いますよ。", "kana": "あ、ねこが いますよ。", "en": "Oh, there's a cat!" },
+        { "jp": "公園に 子どもが たくさん います。", "kana": "こうえんに こどもが たくさん います。", "en": "There are lots of children in the park." },
+        { "jp": "近くに 銀行が ありません。", "kana": "ちかくに ぎんこうが ありません。", "en": "There's no bank nearby." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "こうえんに いぬが ＿＿。", "en": "There's a dog in the park.", "choices": ["あります", "います", "です"], "answer": 1, "explain": "A dog is an animal, so use います." },
+        { "type": "choice", "prompt": "テーブルに はなが ＿＿。", "en": "There are flowers on the table.", "choices": ["あります", "います", "いきます"], "answer": 0, "explain": "Flowers are plants, so use あります." },
+        { "type": "choice", "prompt": "あそこに おとこの ひとが ＿＿。", "en": "There's a man over there.", "choices": ["あります", "ありません", "います"], "answer": 2, "explain": "People take います." },
+        { "type": "choice", "prompt": "There is a cat. → ＿＿", "en": "There is a cat.", "choices": ["きが います", "ねこが います", "ねこが あります"], "answer": 1, "explain": "Animals use います; trees use あります." },
+        { "type": "input", "prompt": "にわに おおきい きが ＿＿。", "en": "There's a big tree in the garden.", "answer": "あります", "explain": "Trees are plants, so あります." },
+        { "type": "input", "prompt": "きょうしつに だれも ＿＿。", "en": "There's nobody in the classroom.", "answer": "いません", "explain": "だれも + いません = there is nobody." }
+      ]
+    },
+    {
+      "id": "L10-G2",
+      "pattern": "place に N が あります／います",
+      "meaning": "There is N in/at (place).",
+      "explanation": "To say where something exists, mark the place with に: えきの まえに ほんやが あります. The usual order is place に + thing が + verb. Don't use で here; で is for places where an action happens. To ask what or who is there, use a question word with が: なにが ありますか, だれが いますか.",
+      "examples": [
+        { "jp": "駅の 前に 本屋が あります。", "kana": "えきの まえに ほんやが あります。", "en": "There's a bookshop in front of the station." },
+        { "jp": "部屋に だれが いますか。", "kana": "へやに だれが いますか。", "en": "Who is in the room?" },
+        { "jp": "箱の 中に 何が ありますか。", "kana": "はこの なかに なにが ありますか。", "en": "What's in the box?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "にわ＿＿ ねこが います。", "en": "There's a cat in the garden.", "choices": ["で", "に", "を"], "answer": 1, "explain": "The place where something exists takes に." },
+        { "type": "choice", "prompt": "つくえの うえに ＿＿が ありますか。ほんが あります。", "en": "What's on the desk? There's a book.", "choices": ["なに", "だれ", "どこ"], "answer": 0, "explain": "For things, ask なにが ありますか." },
+        { "type": "choice", "prompt": "ロビーに ＿＿が いますか。やまださんが います。", "en": "Who is in the lobby? Mr. Yamada is.", "choices": ["なに", "どこ", "だれ"], "answer": 2, "explain": "For people, ask だれが いますか." },
+        { "type": "choice", "prompt": "Choose the correct sentence: ＿＿", "en": "There are children in the park.", "choices": ["こうえんで こどもが います", "こうえんに こどもが います", "こうえんを こどもが います"], "answer": 1, "explain": "Existence uses に, not で." },
+        { "type": "input", "prompt": "へや＿＿ テレビが あります。", "en": "There's a TV in the room.", "answer": "に", "explain": "Location of existence is marked with に." },
+        { "type": "input", "prompt": "はこの なかに なに＿＿ ありますか。", "en": "What's in the box?", "answer": "が", "explain": "A question word as the subject takes が." }
+      ]
+    },
+    {
+      "id": "L10-G3",
+      "pattern": "N は place に あります／います",
+      "meaning": "N is in/at (place).",
+      "explanation": "When the thing or person is already the topic, put it first with は and then say where it is: ゆうびんきょくは えきの ちかくに あります. This is how you answer 'Where is …?' (～は どこに ありますか). Compare: えきの まえに ほんやが あります introduces something new, while ほんやは えきの まえに あります tells where a known thing is. You can often shorten it to N は place です.",
+      "examples": [
+        { "jp": "郵便局は 駅の 近くに あります。", "kana": "ゆうびんきょくは えきの ちかくに あります。", "en": "The post office is near the station." },
+        { "jp": "ミラーさんは 会議室に います。", "kana": "ミラーさんは かいぎしつに います。", "en": "Mr. Miller is in the meeting room." },
+        { "jp": "わたしの かばんは どこに ありますか。", "kana": "わたしの かばんは どこに ありますか。", "en": "Where is my bag?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "トイレは ＿＿に ありますか。", "en": "Where is the toilet?", "choices": ["どこ", "なに", "だれ"], "answer": 0, "explain": "Ask for a location with どこに." },
+        { "type": "choice", "prompt": "A: やまださんは どこに いますか。 B: やまださんは ＿＿。", "en": "A: Where is Mr. Yamada? B: He's in the library.", "choices": ["としょかんに あります", "としょかんに います", "としょかんで います"], "answer": 1, "explain": "A person takes います, and the place takes に." },
+        { "type": "choice", "prompt": "A: でんちは どこに ありますか。 B: ＿＿。", "en": "A: Where are the batteries? B: They're in the box.", "choices": ["はこの なかに います", "はこの なかが あります", "はこの なかに あります"], "answer": 2, "explain": "Things take あります, and the place takes に." },
+        { "type": "choice", "prompt": "ねこ＿＿ どこに いますか。", "en": "Where is the cat?", "choices": ["は", "を", "で"], "answer": 0, "explain": "The known topic is marked with は." },
+        { "type": "input", "prompt": "わたしの じてんしゃは えきの まえに ＿＿。", "en": "My bicycle is in front of the station.", "answer": "あります", "explain": "A bicycle is a thing, so あります." },
+        { "type": "input", "prompt": "せんせいは きょうしつ＿＿ います。", "en": "The teacher is in the classroom.", "answer": "に", "explain": "The place of existence takes に." }
+      ]
+    },
+    {
+      "id": "L10-G4",
+      "pattern": "N1 の うえ／した／まえ／うしろ／なか／となり／ちかく…",
+      "meaning": "on / under / in front of / behind / in / next to / near N1",
+      "explanation": "Position words like うえ, した, まえ, うしろ, なか, そと, みぎ, ひだり, となり and ちかく are nouns, so they come after N1 の and take particles: つくえの うえに. The order is the reverse of English: 'on the desk' is つくえの うえ, not うえの つくえ. となり is used for two things of the same kind side by side, such as two buildings. For 'between A and B', say A と B の あいだ.",
+      "examples": [
+        { "jp": "机の 上に 写真が あります。", "kana": "つくえの うえに しゃしんが あります。", "en": "There's a photo on the desk." },
+        { "jp": "銀行の となりに 喫茶店が あります。", "kana": "ぎんこうの となりに きっさてんが あります。", "en": "There's a café next to the bank." },
+        { "jp": "猫は ベッドの 下に います。", "kana": "ねこは ベッドの したに います。", "en": "The cat is under the bed." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "いぬは いすの ＿＿に います。", "en": "The dog is under the chair.", "choices": ["うえ", "した", "なか"], "answer": 1, "explain": "'Under' is した." },
+        { "type": "choice", "prompt": "ポストは ゆうびんきょくの ＿＿に あります。", "en": "The postbox is in front of the post office.", "choices": ["まえ", "うしろ", "となり"], "answer": 0, "explain": "'In front of' is まえ." },
+        { "type": "choice", "prompt": "えきの ちかく＿＿ スーパーが あります。", "en": "There's a supermarket near the station.", "choices": ["で", "を", "に"], "answer": 2, "explain": "Position word + に marks where something exists." },
+        { "type": "choice", "prompt": "Which means 'inside the box'? ＿＿", "en": "inside the box", "choices": ["なかの はこ", "はこ なか", "はこの なか"], "answer": 2, "explain": "N1 の + position word: はこの なか." },
+        { "type": "input", "prompt": "ほんやは はなやの ＿＿に あります。(next to)", "en": "The bookshop is next to the flower shop.", "answer": "となり", "explain": "Two shops side by side: となり." },
+        { "type": "input", "prompt": "かばん＿＿ なかに なにが ありますか。", "en": "What's in the bag?", "answer": "の", "explain": "Connect N1 and the position word with の." }
+      ]
+    },
+    {
+      "id": "L10-G5",
+      "pattern": "N1 や N2［など］",
+      "meaning": "N1, N2 and so on (non-exhaustive list)",
+      "explanation": "や joins nouns when you give a few examples but there are other things too: てがみや しゃしんが あります (there are letters, photos and such). You can add など after the last noun to make 'and so on' explicit. と, in contrast, lists everything with nothing left out. Using や when you mean a complete list is a common mistake.",
+      "examples": [
+        { "jp": "箱の 中に 手紙や 写真が あります。", "kana": "はこの なかに てがみや しゃしんが あります。", "en": "There are letters, photos and things in the box." },
+        { "jp": "冷蔵庫の 中に 卵や 牛乳などが あります。", "kana": "れいぞうこの なかに たまごや ぎゅうにゅうなどが あります。", "en": "In the fridge there are eggs, milk and so on." },
+        { "jp": "デパートで くつや かばんを 買いました。", "kana": "デパートで くつや かばんを かいました。", "en": "I bought shoes, bags and such at the department store." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "つくえの うえに ほん＿＿ ノートなどが あります。", "en": "On the desk there are books, notebooks and so on.", "choices": ["や", "を", "で"], "answer": 0, "explain": "や lists examples; など shows there are more." },
+        { "type": "choice", "prompt": "かばんの なかに さいふや かぎ＿＿が あります。", "en": "In the bag there are a wallet, keys and so on.", "choices": ["から", "など", "まで"], "answer": 1, "explain": "など after the last item means 'and so on'." },
+        { "type": "choice", "prompt": "へやに つくえ＿＿ いすが あります。ほかに なにも ありません。", "en": "In the room there's a desk and a chair. There's nothing else.", "choices": ["や", "も", "と"], "answer": 2, "explain": "A complete list uses と, not や." },
+        { "type": "choice", "prompt": "Choose the sentence that lists only some examples: ＿＿", "en": "I bought bread, eggs and other things.", "choices": ["パンと たまごを かいました", "パンや たまごを かいました", "パンを かいました"], "answer": 1, "explain": "や suggests there were other items as well." },
+        { "type": "input", "prompt": "れいぞうこに ビール＿＿ ジュースなどが あります。", "en": "In the fridge there's beer, juice and so on.", "answer": "や", "explain": "や + など gives a non-exhaustive list." },
+        { "type": "input", "prompt": "にわに いぬや ねこ＿＿が います。", "en": "There are dogs, cats and so on in the garden.", "answer": "など", "explain": "など means 'and so on'." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "上", "meaning": "up, above", "on": ["ジョウ"], "kun": ["うえ", "あがる"], "words": [
+      { "word": "上", "kana": "うえ", "en": "on, above" },
+      { "word": "上手", "kana": "じょうず", "en": "skillful" }
+    ] },
+    { "char": "下", "meaning": "down, below", "on": ["カ", "ゲ"], "kun": ["した", "さがる"], "words": [
+      { "word": "下", "kana": "した", "en": "under, below" },
+      { "word": "下手", "kana": "へた", "en": "unskillful" },
+      { "word": "地下鉄", "kana": "ちかてつ", "en": "subway" }
+    ] },
+    { "char": "右", "meaning": "right", "on": ["ウ", "ユウ"], "kun": ["みぎ"], "words": [
+      { "word": "右", "kana": "みぎ", "en": "right" },
+      { "word": "右手", "kana": "みぎて", "en": "right hand" }
+    ] },
+    { "char": "左", "meaning": "left", "on": ["サ"], "kun": ["ひだり"], "words": [
+      { "word": "左", "kana": "ひだり", "en": "left" },
+      { "word": "左手", "kana": "ひだりて", "en": "left hand" }
+    ] },
+    { "char": "外", "meaning": "outside", "on": ["ガイ"], "kun": ["そと"], "words": [
+      { "word": "外", "kana": "そと", "en": "outside" },
+      { "word": "外国", "kana": "がいこく", "en": "foreign country" },
+      { "word": "外国人", "kana": "がいこくじん", "en": "foreigner" }
+    ] },
+    { "char": "男", "meaning": "man, male", "on": ["ダン", "ナン"], "kun": ["おとこ"], "words": [
+      { "word": "男の人", "kana": "おとこのひと", "en": "man" },
+      { "word": "男の子", "kana": "おとこのこ", "en": "boy" }
+    ] },
+    { "char": "女", "meaning": "woman, female", "on": ["ジョ", "ニョ"], "kun": ["おんな"], "words": [
+      { "word": "女の人", "kana": "おんなのひと", "en": "woman" },
+      { "word": "女の子", "kana": "おんなのこ", "en": "girl" }
+    ] }
+  ]
+}

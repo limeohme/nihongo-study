@@ -1,0 +1,190 @@
+{
+  "lesson": 1,
+  "title": "Introductions",
+  "vocab": [
+    { "id": "L01-V001", "kana": "わたし", "kanji": "私", "en": "I, me", "pos": "pronoun" },
+    { "id": "L01-V002", "kana": "わたしたち", "kanji": "私たち", "en": "we, us", "pos": "pronoun" },
+    { "id": "L01-V003", "kana": "あなた", "en": "you", "pos": "pronoun", "note": "Often avoided; use the person's name + さん instead." },
+    { "id": "L01-V004", "kana": "あのひと", "kanji": "あの人", "en": "that person, he, she", "pos": "pronoun" },
+    { "id": "L01-V005", "kana": "あのかた", "kanji": "あの方", "en": "that person (polite)", "pos": "pronoun" },
+    { "id": "L01-V006", "kana": "みなさん", "kanji": "皆さん", "en": "everyone, ladies and gentlemen", "pos": "pronoun" },
+    { "id": "L01-V007", "kana": "～さん", "en": "Mr./Ms. (name suffix)", "pos": "other", "note": "Never used with your own name." },
+    { "id": "L01-V008", "kana": "～ちゃん", "en": "suffix for children's names", "pos": "other" },
+    { "id": "L01-V009", "kana": "～じん", "kanji": "～人", "en": "-ese, -an (nationality)", "pos": "other", "note": "にほんじん = Japanese person" },
+    { "id": "L01-V010", "kana": "せんせい", "kanji": "先生", "en": "teacher, doctor (title)", "pos": "noun", "note": "Not used about your own job." },
+    { "id": "L01-V011", "kana": "きょうし", "kanji": "教師", "en": "teacher, instructor", "pos": "noun", "note": "Used when stating your own job." },
+    { "id": "L01-V012", "kana": "がくせい", "kanji": "学生", "en": "student", "pos": "noun" },
+    { "id": "L01-V013", "kana": "かいしゃいん", "kanji": "会社員", "en": "company employee", "pos": "noun" },
+    { "id": "L01-V014", "kana": "しゃいん", "kanji": "社員", "en": "employee (of a named company)", "pos": "noun" },
+    { "id": "L01-V015", "kana": "ぎんこういん", "kanji": "銀行員", "en": "bank employee", "pos": "noun" },
+    { "id": "L01-V016", "kana": "いしゃ", "kanji": "医者", "en": "doctor", "pos": "noun" },
+    { "id": "L01-V017", "kana": "けんきゅうしゃ", "kanji": "研究者", "en": "researcher", "pos": "noun" },
+    { "id": "L01-V018", "kana": "エンジニア", "en": "engineer", "pos": "noun" },
+    { "id": "L01-V019", "kana": "だいがく", "kanji": "大学", "en": "university", "pos": "noun" },
+    { "id": "L01-V020", "kana": "びょういん", "kanji": "病院", "en": "hospital", "pos": "noun" },
+    { "id": "L01-V021", "kana": "だれ", "en": "who", "pos": "pronoun" },
+    { "id": "L01-V022", "kana": "どなた", "en": "who (polite)", "pos": "pronoun" },
+    { "id": "L01-V023", "kana": "～さい", "kanji": "～歳", "en": "-years old", "pos": "counter", "note": "1 いっさい, 8 はっさい, 10 じゅっさい, 20 はたち" },
+    { "id": "L01-V024", "kana": "なんさい", "kanji": "何歳", "en": "how old", "pos": "noun" },
+    { "id": "L01-V025", "kana": "おいくつ", "en": "how old (polite)", "pos": "expression" },
+    { "id": "L01-V026", "kana": "はたち", "kanji": "二十歳", "en": "20 years old", "pos": "noun" },
+    { "id": "L01-V027", "kana": "はい", "en": "yes", "pos": "expression" },
+    { "id": "L01-V028", "kana": "いいえ", "en": "no", "pos": "expression" },
+    { "id": "L01-V029", "kana": "はじめまして", "kanji": "初めまして", "en": "How do you do?", "pos": "expression", "note": "Said when meeting someone for the first time." },
+    { "id": "L01-V030", "kana": "～から きました", "kanji": "～から来ました", "en": "I'm from ~", "pos": "expression" },
+    { "id": "L01-V031", "kana": "どうぞ よろしく おねがいします", "kanji": "どうぞよろしくお願いします", "en": "Nice to meet you (please be kind to me)", "pos": "expression" },
+    { "id": "L01-V032", "kana": "しつれいですが", "kanji": "失礼ですが", "en": "Excuse me, but...", "pos": "expression" },
+    { "id": "L01-V033", "kana": "おなまえは？", "kanji": "お名前は？", "en": "May I have your name?", "pos": "expression" },
+    { "id": "L01-V034", "kana": "こちらは ～さんです", "en": "This is Mr./Ms. ~ (introducing)", "pos": "expression" },
+    { "id": "L01-V035", "kana": "アメリカ", "en": "USA", "pos": "noun" },
+    { "id": "L01-V036", "kana": "イギリス", "en": "UK", "pos": "noun" },
+    { "id": "L01-V037", "kana": "にほん", "kanji": "日本", "en": "Japan", "pos": "noun" },
+    { "id": "L01-V038", "kana": "ちゅうごく", "kanji": "中国", "en": "China", "pos": "noun" },
+    { "id": "L01-V039", "kana": "かんこく", "kanji": "韓国", "en": "South Korea", "pos": "noun" },
+    { "id": "L01-V040", "kana": "ブラジル", "en": "Brazil", "pos": "noun" },
+    { "id": "L01-V041", "kana": "タイ", "en": "Thailand", "pos": "noun" }
+  ],
+  "grammar": [
+    {
+      "id": "L01-G1",
+      "pattern": "N1 は N2 です",
+      "meaning": "N1 is N2.",
+      "explanation": "This is the basic sentence for saying what something or someone is. は marks the topic (what you are talking about) and is pronounced \"wa\", even though it is written with the kana は. です comes at the end and makes the sentence polite. Japanese has no words for \"a\" or \"the\", and です does not change for I/you/he or singular/plural.",
+      "examples": [
+        { "jp": "わたしは 学生です。", "kana": "わたしは がくせいです。", "en": "I am a student." },
+        { "jp": "田中さんは 医者です。", "kana": "たなかさんは いしゃです。", "en": "Mr. Tanaka is a doctor." },
+        { "jp": "トムさんは アメリカ人です。", "kana": "トムさんは アメリカじんです。", "en": "Tom is American." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたし＿＿ がくせいです。", "en": "I am a student.", "choices": ["を", "は", "に"], "answer": 1, "explain": "は marks the topic of the sentence." },
+        { "type": "choice", "prompt": "たなかさんは せんせい＿＿。", "en": "Mr. Tanaka is a teacher.", "choices": ["です", "は", "の"], "answer": 0, "explain": "です ends a polite \"A is B\" sentence." },
+        { "type": "choice", "prompt": "わたしは ＿＿です。", "en": "I am a doctor.", "choices": ["がくせい", "いしゃ", "せんせい"], "answer": 1, "explain": "いしゃ means doctor." },
+        { "type": "choice", "prompt": "＿＿は かいしゃいんです。", "en": "That person is a company employee.", "choices": ["わたし", "あなた", "あのひと"], "answer": 2, "explain": "あのひと means \"that person\"." },
+        { "type": "input", "prompt": "すずきさん＿＿ きょうしです。", "en": "Mr. Suzuki is a teacher.", "answer": "は", "explain": "The topic particle は (read \"wa\") follows the person." },
+        { "type": "input", "prompt": "わたしは にほんじん＿＿。", "en": "I am Japanese.", "answer": "です", "explain": "A polite noun sentence ends in です." }
+      ]
+    },
+    {
+      "id": "L01-G2",
+      "pattern": "N1 は N2 じゃ（では）ありません",
+      "meaning": "N1 is not N2.",
+      "explanation": "This is the negative of ～です. じゃ ありません is used in conversation; では ありません means the same but sounds more formal or written. In では, the は is again pronounced \"wa\". A common mistake is saying ～です ありません: drop です and replace it with じゃ ありません.",
+      "examples": [
+        { "jp": "わたしは 先生じゃ ありません。", "kana": "わたしは せんせいじゃ ありません。", "en": "I am not a teacher." },
+        { "jp": "マリアさんは アメリカ人では ありません。ブラジル人です。", "kana": "マリアさんは アメリカじんでは ありません。ブラジルじんです。", "en": "Maria is not American. She is Brazilian." },
+        { "jp": "あの人は 医者じゃ ありません。研究者です。", "kana": "あのひとは いしゃじゃ ありません。けんきゅうしゃです。", "en": "That person is not a doctor. He is a researcher." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは がくせい＿＿。", "en": "I am not a student.", "choices": ["です", "じゃ ありません", "ですか"], "answer": 1, "explain": "じゃ ありません is the negative of です." },
+        { "type": "choice", "prompt": "トムさんは イギリスじんでは ＿＿。アメリカじんです。", "en": "Tom is not British. He is American.", "choices": ["あります", "です", "ありません"], "answer": 2, "explain": "では ありません is the formal negative." },
+        { "type": "choice", "prompt": "やまださんは かいしゃいん＿＿ ありません。", "en": "Mr. Yamada is not a company employee.", "choices": ["は", "の", "では"], "answer": 2, "explain": "The negative needs では (or じゃ) before ありません." },
+        { "type": "choice", "prompt": "いいえ、わたしは いしゃ＿＿。", "en": "No, I'm not a doctor.", "choices": ["じゃ ありません", "です", "ですか"], "answer": 0, "explain": "After いいえ you give the negative form." },
+        { "type": "input", "prompt": "わたしは ちゅうごくじん＿＿ ありません。", "en": "I am not Chinese.", "answer": "じゃ", "accepted": ["では"], "explain": "じゃ (casual) or では (formal) comes before ありません." },
+        { "type": "input", "prompt": "キムさんは せんせいでは ＿＿。", "en": "Ms. Kim is not a teacher.", "answer": "ありません", "explain": "では is followed by ありません to make the negative." }
+      ]
+    },
+    {
+      "id": "L01-G3",
+      "pattern": "～ですか / はい・いいえ",
+      "meaning": "Turning a sentence into a question, and answering it.",
+      "explanation": "Add か to the end of a sentence to make it a question; the word order does not change, and in writing you normally use 。 rather than ？. Answer yes with はい + the sentence, and no with いいえ + the negative. For questions with a question word like だれ (who), put the question word where the answer will go and answer without はい/いいえ.",
+      "examples": [
+        { "jp": "田中さんは 先生ですか。はい、先生です。", "kana": "たなかさんは せんせいですか。はい、せんせいです。", "en": "Is Mr. Tanaka a teacher? — Yes, he is." },
+        { "jp": "あなたは 学生ですか。いいえ、学生じゃ ありません。", "kana": "あなたは がくせいですか。いいえ、がくせいじゃ ありません。", "en": "Are you a student? — No, I'm not." },
+        { "jp": "あの人は だれですか。キムさんです。", "kana": "あのひとは だれですか。キムさんです。", "en": "Who is that person? — That's Ms. Kim." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "あなたは かいしゃいんです＿＿。", "en": "Are you a company employee?", "choices": ["か", "は", "も"], "answer": 0, "explain": "か at the end turns a sentence into a question." },
+        { "type": "choice", "prompt": "リーさんは ちゅうごくじんですか。＿＿、ちゅうごくじんです。", "en": "Is Mr. Lee Chinese? — Yes, he is.", "choices": ["いいえ", "はい", "だれ"], "answer": 1, "explain": "はい is used for a yes answer." },
+        { "type": "choice", "prompt": "やまださんは いしゃですか。いいえ、＿＿。", "en": "Is Ms. Yamada a doctor? — No, she isn't.", "choices": ["いしゃです", "いしゃですか", "いしゃじゃ ありません"], "answer": 2, "explain": "いいえ is followed by the negative form." },
+        { "type": "choice", "prompt": "あのひとは ＿＿ですか。たなかさんです。", "en": "Who is that person? — It's Mr. Tanaka.", "choices": ["なんさい", "おいくつ", "だれ"], "answer": 2, "explain": "だれ asks \"who\"." },
+        { "type": "input", "prompt": "あなたは がくせいです＿＿。", "en": "Are you a student?", "answer": "か", "explain": "Add か to make a question." },
+        { "type": "input", "prompt": "スミスさんは せんせいですか。いいえ、せんせい＿＿ ありません。", "en": "Is Mr. Smith a teacher? — No, he isn't.", "answer": "じゃ", "accepted": ["では"], "explain": "The negative answer uses じゃ／では ありません." }
+      ]
+    },
+    {
+      "id": "L01-G4",
+      "pattern": "N も",
+      "meaning": "N also / too.",
+      "explanation": "も means \"also\" or \"too\" and replaces は when the same thing is true of a second person or thing. Do not use は and も together (×は も). If the second statement is different, keep は: use も only when you are repeating the same information.",
+      "examples": [
+        { "jp": "わたしは 学生です。リーさんも 学生です。", "kana": "わたしは がくせいです。リーさんも がくせいです。", "en": "I'm a student. Mr. Lee is a student too." },
+        { "jp": "田中さんは 会社員です。鈴木さんも 会社員です。", "kana": "たなかさんは かいしゃいんです。すずきさんも かいしゃいんです。", "en": "Mr. Tanaka is a company employee. Ms. Suzuki is also a company employee." },
+        { "jp": "あの人も アメリカ人ですか。いいえ、アメリカ人じゃ ありません。", "kana": "あのひとも アメリカじんですか。いいえ、アメリカじんじゃ ありません。", "en": "Is that person American too? — No, she isn't." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは いしゃです。たなかさん＿＿ いしゃです。", "en": "I'm a doctor. Mr. Tanaka is also a doctor.", "choices": ["は", "も", "か"], "answer": 1, "explain": "も means \"also\" and replaces は." },
+        { "type": "choice", "prompt": "キムさんは かんこくじんです。パクさん＿＿ かんこくじんです。", "en": "Ms. Kim is Korean. Mr. Park is also Korean.", "choices": ["の", "か", "も"], "answer": 2, "explain": "The same fact applies to a second person, so use も." },
+        { "type": "choice", "prompt": "あなたも がくせいですか。はい、わたし＿＿ がくせいです。", "en": "Are you a student too? — Yes, I'm a student too.", "choices": ["も", "の", "か"], "answer": 0, "explain": "Answer with も to confirm \"me too\"." },
+        { "type": "choice", "prompt": "マリアさんは せんせいです。わたしは ＿＿。", "en": "Maria is a teacher. I am not a teacher.", "choices": ["せんせいも", "せんせいじゃ ありません", "せんせいです"], "answer": 1, "explain": "The second statement is different, so は stays and the verb is negative." },
+        { "type": "input", "prompt": "わたしは にほんじんです。やまださん＿＿ にほんじんです。", "en": "I'm Japanese. Mr. Yamada is Japanese too.", "answer": "も", "explain": "も = also." },
+        { "type": "input", "prompt": "スミスさんは イギリスじんです。ブラウンさん＿＿ イギリスじんです。", "en": "Mr. Smith is British. Ms. Brown is British too.", "answer": "も", "explain": "Same nationality, so も replaces は." }
+      ]
+    },
+    {
+      "id": "L01-G5",
+      "pattern": "N1 の N2 (affiliation)",
+      "meaning": "N2 of / belonging to N1 (e.g. a student of a university).",
+      "explanation": "の joins two nouns; N1 describes N2. Here it shows the group someone belongs to: ひかりだいがくの がくせい means \"a student at Hikari University\". The order is the reverse of English \"of\": the organization comes first, then the person's role. Don't use は between the two nouns.",
+      "examples": [
+        { "jp": "わたしは ひかり大学の 学生です。", "kana": "わたしは ひかりだいがくの がくせいです。", "en": "I am a student at Hikari University." },
+        { "jp": "田中さんは 東京病院の 医者です。", "kana": "たなかさんは とうきょうびょういんの いしゃです。", "en": "Mr. Tanaka is a doctor at Tokyo Hospital." },
+        { "jp": "キムさんは みらい銀行の 銀行員です。", "kana": "キムさんは みらいぎんこうの ぎんこういんです。", "en": "Ms. Kim is an employee of Mirai Bank." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは ひかりだいがく＿＿ がくせいです。", "en": "I am a student at Hikari University.", "choices": ["の", "は", "も"], "answer": 0, "explain": "の links the university and the student." },
+        { "type": "choice", "prompt": "やまださんは みらいぎんこう＿＿ ぎんこういんです。", "en": "Mr. Yamada is an employee of Mirai Bank.", "choices": ["か", "の", "を"], "answer": 1, "explain": "の shows which organization he belongs to." },
+        { "type": "choice", "prompt": "さとうさんは ＿＿ いしゃです。", "en": "Ms. Sato is a doctor at Tokyo Hospital.", "choices": ["とうきょうびょういんは", "とうきょうびょういんも", "とうきょうびょういんの"], "answer": 2, "explain": "Noun + の + noun: the hospital comes first." },
+        { "type": "choice", "prompt": "＿＿", "en": "I am a student at Hikari University.", "choices": ["わたしは ひかりだいがくの がくせいです。", "わたしは がくせいの ひかりだいがくです。", "ひかりだいがくは わたしの がくせいです。"], "answer": 0, "explain": "The organization goes before の, the role after it." },
+        { "type": "input", "prompt": "リーさんは ひかりだいがく＿＿ せんせいです。", "en": "Mr. Lee is a teacher at Hikari University.", "answer": "の", "explain": "の connects the university to the teacher." },
+        { "type": "input", "prompt": "すずきさんは とうきょうびょういん＿＿ いしゃですか。", "en": "Is Ms. Suzuki a doctor at Tokyo Hospital?", "answer": "の", "explain": "の links the hospital and the doctor." }
+      ]
+    },
+    {
+      "id": "L01-G6",
+      "pattern": "～さん / ～さい・なんさい・おいくつ",
+      "meaning": "Name suffix さん, and saying or asking someone's age.",
+      "explanation": "Put さん after other people's family or given names, but never after your own name. For small children ちゃん is common. To give an age, add さい to the number; watch the sound changes いっさい (1), はっさい (8), じゅっさい (10), and 20 is usually はたち. Ask なんさいですか, or the more polite おいくつですか for adults.",
+      "examples": [
+        { "jp": "田中さんは 何歳ですか。25歳です。", "kana": "たなかさんは なんさいですか。にじゅうごさいです。", "en": "How old is Mr. Tanaka? — He's 25." },
+        { "jp": "失礼ですが、おいくつですか。40歳です。", "kana": "しつれいですが、おいくつですか。よんじゅっさいです。", "en": "Excuse me, but how old are you? — I'm 40." },
+        { "jp": "わたしは マリアです。二十歳です。", "kana": "わたしは マリアです。はたちです。", "en": "I'm Maria. I'm twenty." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "はじめまして。わたしは ＿＿です。", "en": "How do you do? I'm Tanaka.", "choices": ["たなかさん", "たなか", "たなかちゃん"], "answer": 1, "explain": "Never add さん to your own name." },
+        { "type": "choice", "prompt": "しつれいですが、＿＿ですか。", "en": "Excuse me, but how old are you? (polite)", "choices": ["だれ", "おいくつ", "どなた"], "answer": 1, "explain": "おいくつ is the polite way to ask age." },
+        { "type": "choice", "prompt": "ケンちゃんは ＿＿です。(8)", "en": "Little Ken is 8 years old.", "choices": ["はちさい", "やっさい", "はっさい"], "answer": 2, "explain": "8 + さい becomes はっさい." },
+        { "type": "choice", "prompt": "マイクさんは なんさいですか。＿＿", "en": "How old is Mike? — He's 30.", "choices": ["さんじゅっさいです。", "アメリカじんです。", "がくせいです。"], "answer": 0, "explain": "なんさい asks for an age, so answer with number + さい." },
+        { "type": "input", "prompt": "Write \"1 year old\" in kana: ＿＿", "en": "1 year old", "answer": "いっさい", "explain": "1 + さい becomes いっさい." },
+        { "type": "input", "prompt": "あなたは ＿＿ですか。にじゅういっさいです。", "en": "How old are you? — I'm 21.", "answer": "なんさい", "accepted": ["おいくつ"], "explain": "なんさい or おいくつ asks someone's age." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "人", "meaning": "person", "on": ["ジン", "ニン"], "kun": ["ひと"], "words": [
+      { "word": "日本人", "kana": "にほんじん", "en": "Japanese person" },
+      { "word": "あの人", "kana": "あのひと", "en": "that person" },
+      { "word": "アメリカ人", "kana": "アメリカじん", "en": "American" }
+    ] },
+    { "char": "日", "meaning": "sun, day", "on": ["ニチ", "ジツ"], "kun": ["ひ", "か"], "words": [
+      { "word": "日本", "kana": "にほん", "en": "Japan" },
+      { "word": "日本人", "kana": "にほんじん", "en": "Japanese person" }
+    ] },
+    { "char": "本", "meaning": "origin, book", "on": ["ホン"], "kun": ["もと"], "words": [
+      { "word": "日本", "kana": "にほん", "en": "Japan" },
+      { "word": "本", "kana": "ほん", "en": "book" }
+    ] },
+    { "char": "学", "meaning": "study, learning", "on": ["ガク"], "kun": ["まなぶ"], "words": [
+      { "word": "学生", "kana": "がくせい", "en": "student" },
+      { "word": "大学", "kana": "だいがく", "en": "university" }
+    ] },
+    { "char": "生", "meaning": "life, birth", "on": ["セイ", "ショウ"], "kun": ["いきる", "うまれる"], "words": [
+      { "word": "学生", "kana": "がくせい", "en": "student" },
+      { "word": "先生", "kana": "せんせい", "en": "teacher" }
+    ] },
+    { "char": "大", "meaning": "big", "on": ["ダイ", "タイ"], "kun": ["おおきい"], "words": [
+      { "word": "大学", "kana": "だいがく", "en": "university" },
+      { "word": "大学生", "kana": "だいがくせい", "en": "university student" }
+    ] }
+  ]
+}

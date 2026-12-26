@@ -1,0 +1,168 @@
+{
+  "lesson": 50,
+  "title": "Humble Language",
+  "vocab": [
+    { "id": "L50-V001", "kana": "まいります", "kanji": "参ります", "en": "go, come (humble)", "pos": "verb1" },
+    { "id": "L50-V002", "kana": "おります", "en": "be (humble)", "pos": "verb1", "note": "humble of います" },
+    { "id": "L50-V003", "cue": "（わたしは）コーヒーを ～", "kana": "いただきます", "en": "eat, drink (humble)", "pos": "verb1", "note": "here for たべます and のみます; it is also the humble form of もらいます" },
+    { "id": "L50-V004", "kana": "もうします", "kanji": "申します", "en": "say, be called (humble)", "pos": "verb1" },
+    { "id": "L50-V005", "kana": "いたします", "en": "do (humble)", "pos": "verb1", "note": "humble of します" },
+    { "id": "L50-V006", "kana": "はいけんします", "kanji": "拝見します", "en": "see, look at (humble)", "pos": "verb3" },
+    { "id": "L50-V007", "kana": "はいしゃくします", "kanji": "拝借します", "en": "borrow (humble)", "pos": "verb3" },
+    { "id": "L50-V008", "kana": "ぞんじて おります", "kanji": "存じて おります", "en": "know (humble)", "pos": "expression", "note": "negative: ぞんじません" },
+    { "id": "L50-V009", "kana": "うかがいます", "kanji": "伺います", "en": "ask, hear, visit (humble)", "pos": "verb1" },
+    { "id": "L50-V010", "kana": "おめに かかります", "kanji": "お目に かかります", "en": "meet (humble)", "pos": "verb1", "note": "humble of あいます; person + に" },
+    { "id": "L50-V011", "kana": "さしあげます", "kanji": "差し上げます", "en": "give (humble)", "pos": "verb2", "note": "humble of あげます" },
+    { "id": "L50-V012", "kana": "ございます", "en": "be, exist (polite)", "pos": "verb1", "note": "polite of あります" },
+    { "id": "L50-V013", "kana": "かんしゃします", "kanji": "感謝します", "en": "be thankful, appreciate", "pos": "verb3" },
+    { "id": "L50-V014", "kana": "かんどうします", "kanji": "感動します", "en": "be deeply moved", "pos": "verb3", "note": "うたに かんどうします" },
+    { "id": "L50-V015", "kana": "きょうりょくします", "kanji": "協力します", "en": "cooperate", "pos": "verb3" },
+    { "id": "L50-V016", "kana": "あやまります", "kanji": "謝ります", "en": "apologize", "pos": "verb1" },
+    { "id": "L50-V017", "kana": "わたくし", "kanji": "私", "en": "I (formal)", "pos": "pronoun" },
+    { "id": "L50-V018", "kana": "かんそう", "kanji": "感想", "en": "impressions, thoughts", "pos": "noun" },
+    { "id": "L50-V019", "kana": "きょうかい", "kanji": "協会", "en": "association", "pos": "noun" },
+    { "id": "L50-V020", "kana": "もうしでます", "kanji": "申し出ます", "en": "offer, propose, report", "pos": "verb2" },
+    { "id": "L50-V021", "kana": "しかい", "kanji": "司会", "en": "host, master of ceremonies", "pos": "noun" },
+    { "id": "L50-V022", "kana": "だいひょう", "kanji": "代表", "en": "representative", "pos": "noun" },
+    { "id": "L50-V023", "kana": "ガイド", "en": "guide", "pos": "noun" },
+    { "id": "L50-V024", "kana": "アルバム", "en": "album", "pos": "noun" },
+    { "id": "L50-V025", "kana": "こうがい", "kanji": "郊外", "en": "suburbs", "pos": "noun" },
+    { "id": "L50-V026", "kana": "さいしょに", "kanji": "最初に", "en": "first, at the beginning", "pos": "adverb" },
+    { "id": "L50-V027", "kana": "さいごに", "kanji": "最後に", "en": "lastly, at the end", "pos": "adverb" },
+    { "id": "L50-V028", "kana": "ただいま", "kanji": "ただ今", "en": "now, right away (formal)", "pos": "adverb", "note": "new meaning: not the greeting \"I'm home\"" },
+    { "id": "L50-V029", "kana": "こころから", "kanji": "心から", "en": "from the heart, sincerely", "pos": "adverb" },
+    { "id": "L50-V030", "kana": "かしこまりました", "en": "Certainly. (to a customer)", "pos": "expression" },
+    { "id": "L50-V031", "kana": "おそれいりますが", "kanji": "恐れ入りますが", "en": "I'm sorry to trouble you, but", "pos": "expression" },
+    { "id": "L50-V032", "kana": "おまたせしました", "kanji": "お待たせしました", "en": "Sorry to have kept you waiting.", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L50-G1",
+      "pattern": "お V ます-stem します / ご N します",
+      "meaning": "humble: I do something for or toward you",
+      "explanation": "Humble language lowers your own action to show respect to the person it is directed at. For Groups I and II use お + ます-stem + します (もちます → おもちします); for Sino-Japanese する-verbs use ご + noun + します (ごあんないします), with a few exceptions such as おでんわします. It only works when your action involves the listener or another respected person, so わたしは まいあさ おおきします is wrong. One-sound stems such as みます and います don't fit; and don't confuse it with お～に なります, which raises someone else.",
+      "examples": [
+        { "jp": "お荷物をお持ちします。", "kana": "おにもつを おもちします。", "en": "Let me carry your luggage." },
+        { "jp": "会場までわたしがご案内します。", "kana": "かいじょうまで わたしが ごあんないします。", "en": "I'll show you to the venue." },
+        { "jp": "先生に旅行の写真をお見せしました。", "kana": "せんせいに りょこうの しゃしんを おみせしました。", "en": "I showed my teacher the photos from my trip." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "せんせい、かさを ＿＿ します。どうぞ。", "en": "I'll lend you an umbrella, Professor. Here you are.", "choices": ["おかして", "おかす", "おかし"], "answer": 2, "explain": "かします → お + ます-stem かし + します." },
+        { "type": "choice", "prompt": "あした じかんを ＿＿れんらくします。", "en": "I'll let you know the time tomorrow.", "choices": ["ご", "お", "さま"], "answer": 0, "explain": "れんらく is a Sino-Japanese する-verb, so use ご." },
+        { "type": "choice", "prompt": "おもいですね。わたしが ＿＿。", "en": "That's heavy, isn't it? I'll carry it for you.", "choices": ["おもちに なります", "おもちします", "おもち ください"], "answer": 1, "explain": "It's my own action for you, so use the humble お～します." },
+        { "type": "choice", "prompt": "わたしは まいばん 11じに ＿＿。", "en": "I go to bed at eleven every night.", "choices": ["おねします", "おやすみに なります", "ねます"], "answer": 2, "explain": "Going to bed doesn't involve a respected person, so no humble form is needed." },
+        { "type": "input", "prompt": "タクシーを ＿＿ しましょうか。（よびます: humble）", "en": "Shall I call a taxi for you?", "answer": "および", "explain": "よびます → およびします." },
+        { "type": "input", "prompt": "わたしが かいぎの よていを ＿＿ します。（せつめいします: humble）", "en": "I will explain the meeting plans to you.", "answer": "ごせつめい", "explain": "Sino-Japanese する-verbs take ご: ごせつめいします." }
+      ]
+    },
+    {
+      "id": "L50-G2",
+      "pattern": "special humble verbs",
+      "meaning": "まいります, いただきます, もうします, はいけんします, うかがいます …",
+      "explanation": "Several common verbs have their own humble words: いきます・きます → まいります, います → おります, たべます・のみます・もらいます → いただきます, いいます → もうします, します → いたします, みます → はいけんします, あいます → おめに かかります, しって います → ぞんじて おります. うかがいます is the humble word for ききます (ask, hear) and for visiting someone you respect. The subject is always you or your own group, such as your family or your company. Using one for a superior's action, as in しゃちょうは まいりますか, is a serious mistake.",
+      "examples": [
+        { "jp": "先生のお書きになった本を拝見しました。", "kana": "せんせいの おかきに なった ほんを はいけんしました。", "en": "I looked at the book you wrote, Professor." },
+        { "jp": "来週、お宅へ伺います。", "kana": "らいしゅう、おたくへ うかがいます。", "en": "I'll visit your home next week." },
+        { "jp": "昨日、社長の奥様にお目にかかりました。", "kana": "きのう、しゃちょうの おくさまに おめに かかりました。", "en": "I met the president's wife yesterday." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "はじめまして。わたしは キムと ＿＿。", "en": "How do you do? My name is Kim.", "choices": ["おっしゃいます", "もうします", "いたします"], "answer": 1, "explain": "To give your own name, use もうします, the humble form of いいます." },
+        { "type": "choice", "prompt": "わたしは せんせいの おてがみを ＿＿。", "en": "I read your letter, Professor.", "choices": ["はいけんしました", "ごらんに なりました", "おめに かかりました"], "answer": 0, "explain": "For looking at something of a respected person's, use はいけんします." },
+        { "type": "choice", "prompt": "わたしは この しごとを ＿＿。", "en": "I will do this job.", "choices": ["なさいます", "おります", "いたします"], "answer": 2, "explain": "The humble form of します is いたします." },
+        { "type": "choice", "prompt": "すみません、ちょっと みちを ＿＿たいんですが。", "en": "Excuse me, I'd like to ask the way.", "choices": ["うかがい", "おっしゃい", "めしあがり"], "answer": 0, "explain": "うかがいます is the humble word for asking." },
+        { "type": "input", "prompt": "らいげつ しゅっちょうで おおさかへ ＿＿。（いきます: humble）", "en": "I'm going to Osaka on business next month.", "answer": "まいります", "explain": "The humble form of いきます is まいります." },
+        { "type": "input", "prompt": "せんせいの おたくで ばんごはんを ＿＿。（たべました: humble）", "en": "I had dinner at my teacher's home.", "answer": "いただきました", "explain": "たべます → いただきます; the past is いただきました." }
+      ]
+    },
+    {
+      "id": "L50-G3",
+      "pattern": "ございます / で ございます",
+      "meaning": "very polite あります / です",
+      "explanation": "These are polite to the listener but neither raise nor lower anyone, so they are typical of shop staff, announcements and formal speeches. ございます replaces あります for things (トイレは 2かいに ございます), and で ございます replaces です after a noun or な-adjective (こちらは うけつけで ございます). Don't use ございます for where people are; use いらっしゃいます or おります. When talking about a respected person, say ～で いらっしゃいます instead of ～で ございます.",
+      "examples": [
+        { "jp": "お手洗いは階段の右側にございます。", "kana": "おてあらいは かいだんの みぎがわに ございます。", "en": "The restroom is to the right of the stairs." },
+        { "jp": "こちらが申込書でございます。", "kana": "こちらが もうしこみしょで ございます。", "en": "This is the application form." },
+        { "jp": "ほかの色もございますが、いかがですか。", "kana": "ほかの いろも ございますが、いかがですか。", "en": "We also have other colors. Would you like to see them?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "エレベーターは あちらに ＿＿。", "en": "The elevator is over there.", "choices": ["ございます", "いらっしゃいます", "おります"], "answer": 0, "explain": "For things, the polite form of あります is ございます." },
+        { "type": "choice", "prompt": "はい、さくらホテル＿＿ ございます。", "en": "Hello, this is the Sakura Hotel.", "choices": ["に", "が", "で"], "answer": 2, "explain": "です becomes で ございます." },
+        { "type": "choice", "prompt": "こちらは たなかせんせいで ＿＿。", "en": "This is Professor Tanaka.", "choices": ["ございます", "いらっしゃいます", "まいります"], "answer": 1, "explain": "For a respected person, use ～で いらっしゃいます." },
+        { "type": "choice", "prompt": "ちちは いま うちに ＿＿。", "en": "My father is at home now. (speaking to an outsider)", "choices": ["ございます", "いらっしゃいます", "おります"], "answer": 2, "explain": "For a member of your own family, use the humble おります; ございます isn't used for people." },
+        { "type": "input", "prompt": "ちゅうしゃじょうは ちか 1かい＿＿ ございます。", "en": "The parking lot is on basement level one.", "answer": "に", "explain": "Location + に ございます, the same particle as あります." },
+        { "type": "input", "prompt": "おかいけいは 3000えんで ＿＿。（です: very polite）", "en": "Your total is 3,000 yen.", "answer": "ございます", "explain": "です becomes で ございます." }
+      ]
+    },
+    {
+      "id": "L50-G4",
+      "pattern": "V て おります / まいります / もうします (polite introductions)",
+      "meaning": "humble ～て います and set phrases for introducing yourself",
+      "explanation": "おります replaces います in ～て います when you talk about yourself or your group: つとめて おります, すんで おります. In formal self-introductions you combine the humble verbs: name + と もうします, place + から まいりました, and どうぞ よろしく おねがいいたします. Family and co-workers count as your group when you speak to outsiders, so say ちちは ぎんこうに つとめて おります and leave out さん for your colleagues. For the listener's action, use ～て いらっしゃいます.",
+      "examples": [
+        { "jp": "ブラジルから参りましたマリアと申します。", "kana": "ブラジルから まいりました マリアと もうします。", "en": "My name is Maria, and I'm from Brazil." },
+        { "jp": "わたくしは貿易会社に勤めております。", "kana": "わたくしは ぼうえきがいしゃに つとめて おります。", "en": "I work for a trading company." },
+        { "jp": "皆様のご協力に心から感謝しております。", "kana": "みなさまの ごきょうりょくに こころから かんしゃして おります。", "en": "I sincerely appreciate everyone's cooperation." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたくしは かんこくから ＿＿。", "en": "I'm from Korea.", "choices": ["いらっしゃいました", "まいりました", "おこしに なりました"], "answer": 1, "explain": "For your own coming, use the humble まいりました." },
+        { "type": "choice", "prompt": "あねは おおさかに すんで ＿＿。", "en": "My older sister lives in Osaka. (speaking to an outsider)", "choices": ["おります", "ございます", "いらっしゃいます"], "answer": 0, "explain": "Your own family is in your group, so use ～て おります." },
+        { "type": "choice", "prompt": "せんせいは いま ほんを よんで ＿＿。", "en": "The professor is reading a book now.", "choices": ["まいります", "おります", "いらっしゃいます"], "answer": 2, "explain": "For a respected person's action, use ～て いらっしゃいます." },
+        { "type": "choice", "prompt": "どうぞ よろしく ＿＿。", "en": "I look forward to working with you. (formal)", "choices": ["おねがいなさいます", "おねがいに なります", "おねがいいたします"], "answer": 2, "explain": "You are the one asking, so use いたします, the humble form of します." },
+        { "type": "input", "prompt": "わたくしは リー＿＿ もうします。", "en": "My name is Lee.", "answer": "と", "explain": "もうします takes と, like いいます." },
+        { "type": "input", "prompt": "わたしは とうきょうに すんで ＿＿。（います: humble）", "en": "I live in Tokyo.", "answer": "おります", "explain": "The humble form of ～て います is ～て おります." }
+      ]
+    },
+    {
+      "id": "L50-G5",
+      "pattern": "honorific vs humble: choosing",
+      "meaning": "whose action is it? — raise theirs, lower mine",
+      "explanation": "First ask who does the action. If it is the listener or someone you respect, use an honorific: いらっしゃいます, めしあがります, お～に なります, (ら)れます. If it is you or your own group, use a humble form: まいります, いただきます, お～します. A question to a superior and your answer therefore use different verbs: ごらんに なりましたか — はい、はいけんしました. When talking to an outsider, even your own boss is in your group, so say ぶちょうは でかけて おります.",
+      "examples": [
+        { "jp": "何時にいらっしゃいますか。三時に参ります。", "kana": "なんじに いらっしゃいますか。さんじに まいります。", "en": "What time will you come? — I'll come at three." },
+        { "jp": "この写真をご覧になりましたか。はい、拝見しました。", "kana": "この しゃしんを ごらんに なりましたか。はい、はいけんしました。", "en": "Have you seen this photo? — Yes, I have." },
+        { "jp": "お客様がお待ちになっていますから、すぐお呼びします。", "kana": "おきゃくさまが おまちに なって いますから、すぐ およびします。", "en": "The customer is waiting, so I'll call them right away." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "なにを めしあがりますか。— コーヒーを ＿＿。", "en": "What would you like to drink? — I'll have coffee.", "choices": ["めしあがります", "いただきます", "おのみに なります"], "answer": 1, "explain": "The answer is about my own action, so use the humble いただきます." },
+        { "type": "choice", "prompt": "しゃちょうは なんじに ＿＿か。", "en": "What time will the president come?", "choices": ["まいります", "うかがいます", "いらっしゃいます"], "answer": 2, "explain": "It's the president's action, so use the honorific." },
+        { "type": "choice", "prompt": "せんせいは この ニュースを ＿＿か。", "en": "Do you know this news, Professor?", "choices": ["ごぞんじです", "ぞんじて おります", "はいけんします"], "answer": 0, "explain": "For someone you respect, しって います becomes ごぞんじです." },
+        { "type": "choice", "prompt": "おきゃくさまの おにもつは わたしが ＿＿。", "en": "I'll carry the customer's luggage.", "choices": ["おもちに なります", "おもちします", "もたれます"], "answer": 1, "explain": "I do the carrying, so use the humble お～します." },
+        { "type": "input", "prompt": "どちらに おすまいですか。— こうがいに ＿＿ おります。（すみます）", "en": "Where do you live? — I live in the suburbs.", "answer": "すんで", "explain": "すみます → すんで + おります for your own situation." },
+        { "type": "input", "prompt": "せんせいは なんと ＿＿か。（いいました: おっしゃいます・もうします）", "en": "What did the teacher say?", "answer": "おっしゃいました", "explain": "It's the teacher's action, so use the honorific おっしゃいます in the past." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "伺", "meaning": "ask, visit (humble)", "on": ["シ"], "kun": ["うかがう"], "words": [
+      { "word": "伺う", "kana": "うかがう", "en": "to ask, to hear, to visit (humble)" },
+      { "word": "お伺いする", "kana": "おうかがいする", "en": "to ask, to visit (humble)" }
+    ] },
+    { "char": "拝", "meaning": "worship; humbly", "on": ["ハイ"], "kun": ["おがむ"], "words": [
+      { "word": "拝見", "kana": "はいけん", "en": "looking at (humble)" },
+      { "word": "拝借", "kana": "はいしゃく", "en": "borrowing (humble)" },
+      { "word": "拝む", "kana": "おがむ", "en": "to pray, to worship" }
+    ] },
+    { "char": "存", "meaning": "exist; know", "on": ["ソン", "ゾン"], "kun": [], "words": [
+      { "word": "ご存じ", "kana": "ごぞんじ", "en": "knowing (honorific)" },
+      { "word": "存じる", "kana": "ぞんじる", "en": "to know, to think (humble)" },
+      { "word": "保存", "kana": "ほぞん", "en": "saving, preserving" }
+    ] },
+    { "char": "申", "meaning": "say (humble), apply", "on": ["シン"], "kun": ["もうす"], "words": [
+      { "word": "申す", "kana": "もうす", "en": "to say, to be called (humble)" },
+      { "word": "申込書", "kana": "もうしこみしょ", "en": "application form" }
+    ] },
+    { "char": "感", "meaning": "feel, feeling", "on": ["カン"], "kun": [], "words": [
+      { "word": "感謝", "kana": "かんしゃ", "en": "thanks, gratitude" },
+      { "word": "感想", "kana": "かんそう", "en": "impressions, thoughts" },
+      { "word": "感じる", "kana": "かんじる", "en": "to feel" }
+    ] },
+    { "char": "謝", "meaning": "thank; apologize", "on": ["シャ"], "kun": ["あやまる"], "words": [
+      { "word": "感謝", "kana": "かんしゃ", "en": "thanks, gratitude" },
+      { "word": "謝る", "kana": "あやまる", "en": "to apologize" }
+    ] },
+    { "char": "協", "meaning": "cooperate", "on": ["キョウ"], "kun": [], "words": [
+      { "word": "協力", "kana": "きょうりょく", "en": "cooperation" },
+      { "word": "協会", "kana": "きょうかい", "en": "association" }
+    ] }
+  ]
+}

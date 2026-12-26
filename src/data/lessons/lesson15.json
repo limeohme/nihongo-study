@@ -1,0 +1,145 @@
+{
+  "lesson": 15,
+  "title": "Permission and states",
+  "vocab": [
+    { "id": "L15-V001", "kana": "おきます", "kanji": "置きます", "en": "put, place", "pos": "verb1" },
+    { "id": "L15-V002", "kana": "つくります", "kanji": "作ります", "en": "make, produce", "pos": "verb1" },
+    { "id": "L15-V003", "kana": "うります", "kanji": "売ります", "en": "sell", "pos": "verb1" },
+    { "id": "L15-V004", "kana": "しります", "kanji": "知ります", "en": "get to know", "pos": "verb1", "note": "しって います = know; negative: しりません" },
+    { "id": "L15-V005", "kana": "すみます", "kanji": "住みます", "en": "live (in a place)", "pos": "verb1", "note": "～に すんで います" },
+    { "id": "L15-V006", "kana": "けんきゅうします", "kanji": "研究します", "en": "do research", "pos": "verb3" },
+    { "id": "L15-V007", "kana": "すいます", "kanji": "吸います", "en": "smoke (a cigarette); breathe in", "pos": "verb1", "note": "たばこを すいます" },
+    { "id": "L15-V008", "kana": "さわります", "kanji": "触ります", "en": "touch", "pos": "verb1", "note": "～に さわります" },
+    { "id": "L15-V009", "kana": "おもいだします", "kanji": "思い出します", "en": "remember, recall", "pos": "verb1" },
+    { "id": "L15-V010", "kana": "いらっしゃいます", "en": "be, come, go (honorific)", "pos": "verb1", "note": "honorific of います" },
+    { "id": "L15-V011", "kana": "しりょう", "kanji": "資料", "en": "materials, documents", "pos": "noun" },
+    { "id": "L15-V012", "kana": "カタログ", "en": "catalog", "pos": "noun" },
+    { "id": "L15-V013", "kana": "じこくひょう", "kanji": "時刻表", "en": "timetable", "pos": "noun" },
+    { "id": "L15-V014", "kana": "ふく", "kanji": "服", "en": "clothes", "pos": "noun" },
+    { "id": "L15-V015", "kana": "せいひん", "kanji": "製品", "en": "products", "pos": "noun" },
+    { "id": "L15-V016", "kana": "ソフト", "en": "software", "pos": "noun" },
+    { "id": "L15-V017", "kana": "でんしじしょ", "kanji": "電子辞書", "en": "electronic dictionary", "pos": "noun" },
+    { "id": "L15-V018", "kana": "けいざい", "kanji": "経済", "en": "economics, economy", "pos": "noun" },
+    { "id": "L15-V019", "kana": "しやくしょ", "kanji": "市役所", "en": "city hall", "pos": "noun" },
+    { "id": "L15-V020", "kana": "こうこう", "kanji": "高校", "en": "high school", "pos": "noun" },
+    { "id": "L15-V021", "kana": "はいしゃ", "kanji": "歯医者", "en": "dentist", "pos": "noun" },
+    { "id": "L15-V022", "kana": "どくしん", "kanji": "独身", "en": "single, unmarried", "pos": "noun" },
+    { "id": "L15-V023", "kana": "みなさん", "kanji": "皆さん", "en": "everyone, ladies and gentlemen", "pos": "pronoun" },
+    { "id": "L15-V024", "kana": "たばこ", "en": "cigarette, tobacco", "pos": "noun" },
+    { "id": "L15-V025", "kana": "ボタン", "en": "button", "pos": "noun" },
+    { "id": "L15-V026", "kana": "とくに", "kanji": "特に", "en": "especially", "pos": "adverb" },
+    { "id": "L15-V027", "kana": "こうじょう", "kanji": "工場", "en": "factory", "pos": "noun" },
+    { "id": "L15-V028", "kana": "きかい", "kanji": "機械", "en": "machine", "pos": "noun" },
+    { "id": "L15-V029", "kana": "ちゅうしゃじょう", "kanji": "駐車場", "en": "parking lot", "pos": "noun" },
+    { "id": "L15-V030", "kana": "きんえん", "kanji": "禁煙", "en": "no smoking", "pos": "noun" },
+    { "id": "L15-V031", "kana": "しょうせつ", "kanji": "小説", "en": "novel", "pos": "noun" }
+  ],
+  "grammar": [
+    {
+      "id": "L15-G1",
+      "pattern": "V-ても いいですか／V-ても いいです",
+      "meaning": "Asking for and giving permission: 'May I ～?' / 'You may ～.'",
+      "explanation": "Add も いいです to the て-form to say something is allowed: かえっても いいです (you may go home). Add か to ask permission: すわっても いいですか (may I sit?). Typical answers are ええ、いいですよ／ええ、どうぞ, or to refuse softly, すみません、ちょっと…. Don't drop the も or replace it with は — ～ては means something very different.",
+      "examples": [
+        { "jp": "ここで 写真を 撮っても いいですか。", "kana": "ここで しゃしんを とっても いいですか。", "en": "May I take photos here?" },
+        { "jp": "この カタログを もらっても いいですか。…ええ、どうぞ。", "kana": "この カタログを もらっても いいですか。ええ、どうぞ。", "en": "May I take this catalog? — Sure, go ahead." },
+        { "jp": "鉛筆で 書いても いいです。", "kana": "えんぴつで かいても いいです。", "en": "You may write in pencil." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ここに ＿＿ いいですか。", "en": "May I sit here?", "choices": ["すわっても", "すわって", "すわっては"], "answer": 0, "explain": "Permission: て-form + も いいですか." },
+        { "type": "choice", "prompt": "まどを ＿＿も いいですか。", "en": "May I open the window?", "choices": ["あけ", "あけて", "あける"], "answer": 1, "explain": "も attaches to the て-form あけて." },
+        { "type": "choice", "prompt": "A：この じしょを つかっても いいですか。 B：＿＿。", "en": "May I use this dictionary? — Sure, go ahead.", "choices": ["ええ、つかいません", "いいえ、いいです", "ええ、どうぞ"], "answer": 2, "explain": "Grant permission with ええ、どうぞ." },
+        { "type": "choice", "prompt": "テストで でんしじしょを ＿＿。", "en": "You may use an electronic dictionary in the test.", "choices": ["つかっては いけません", "つかっても いいです", "つかいましょうか"], "answer": 1, "explain": "～ても いいです gives permission." },
+        { "type": "input", "prompt": "ここで たばこを ＿＿ いいですか。（すいます）", "en": "May I smoke here?", "answer": "すっても", "explain": "すいます → すって + も." },
+        { "type": "input", "prompt": "あした かいしゃを ＿＿ いいですか。（やすみます）", "en": "May I take tomorrow off work?", "answer": "やすんでも", "explain": "み → んで, then add も." }
+      ]
+    },
+    {
+      "id": "L15-G2",
+      "pattern": "V-ては いけません",
+      "meaning": "'You must not ～' (prohibition).",
+      "explanation": "Add は いけません to the て-form to forbid something: ここで たばこを すっては いけません. It sounds strong, like a rule or a teacher's instruction, so don't use it toward superiors. If someone asks ～ても いいですか and the answer is no, いいえ、いけません is firm; すみません、ちょっと… is softer. In speech ～ては often contracts to ～ちゃ, but use ては in polite speech.",
+      "examples": [
+        { "jp": "ここで たばこを 吸っては いけません。", "kana": "ここで たばこを すっては いけません。", "en": "You must not smoke here." },
+        { "jp": "美術館の 中で 写真を 撮っては いけません。", "kana": "びじゅつかんの なかで しゃしんを とっては いけません。", "en": "You must not take photos inside the art museum." },
+        { "jp": "この 部屋に 入っても いいですか。…いいえ、入っては いけません。", "kana": "この へやに はいっても いいですか。いいえ、はいっては いけません。", "en": "May I enter this room? — No, you must not." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ここに くるまを ＿＿ いけません。", "en": "You must not park your car here.", "choices": ["とめても", "とめては", "とめて"], "answer": 1, "explain": "Prohibition: て-form + は いけません." },
+        { "type": "choice", "prompt": "としょかんで パンを ＿＿は いけません。", "en": "You must not eat bread in the library.", "choices": ["たべて", "たべ", "たべる"], "answer": 0, "explain": "は attaches to the て-form." },
+        { "type": "choice", "prompt": "A：ここで しゃしんを とっても いいですか。 B：いいえ、＿＿。", "en": "May I take photos here? — No, you must not.", "choices": ["とりません", "とっても いいです", "とっては いけません"], "answer": 2, "explain": "A firm 'no' to a permission question: ～ては いけません." },
+        { "type": "choice", "prompt": "きかいの ボタンに ＿＿ いけません。", "en": "You must not touch the machine's buttons.", "choices": ["さわっては", "さわっても", "さわりて"], "answer": 0, "explain": "さわります → さわって + は いけません." },
+        { "type": "input", "prompt": "ここは きんえんです。たばこを ＿＿は いけません。（すいます）", "en": "This is no smoking. You must not smoke.", "answer": "すって", "explain": "すいます → すって." },
+        { "type": "input", "prompt": "この へやに ＿＿は いけません。（はいります）", "en": "You must not enter this room.", "answer": "はいって", "explain": "はいります is Group I: はいって." }
+      ]
+    },
+    {
+      "id": "L15-G3",
+      "pattern": "V-て います（resulting state）",
+      "meaning": "A state that continues after an action: 'is married', 'lives in', 'knows'.",
+      "explanation": "With some verbs, ～て います describes the state that results from an action, not an action in progress. けっこんして います means 'is married', すんで います means 'lives', しって います means 'knows', もって います means 'has'. すみます takes に for the place: おおさかに すんで います. Watch out: 'I don't know' is しりません, not ×しって いません.",
+      "examples": [
+        { "jp": "姉は 結婚して います。", "kana": "あねは けっこんして います。", "en": "My older sister is married." },
+        { "jp": "私は 大阪に 住んで います。", "kana": "わたしは おおさかに すんで います。", "en": "I live in Osaka." },
+        { "jp": "田中さんの 電話番号を 知って いますか。…いいえ、知りません。", "kana": "たなかさんの でんわばんごうを しって いますか。いいえ、しりません。", "en": "Do you know Mr. Tanaka's phone number? — No, I don't." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは とうきょう＿＿ すんで います。", "en": "I live in Tokyo.", "choices": ["に", "で", "を"], "answer": 0, "explain": "すみます takes に for the place." },
+        { "type": "choice", "prompt": "A：ミラーさんの じゅうしょを しって いますか。 B：いいえ、＿＿。", "en": "Do you know Mr. Miller's address? — No, I don't.", "choices": ["しって いません", "しりません", "しりませんでした"], "answer": 1, "explain": "The negative of しって います is しりません." },
+        { "type": "choice", "prompt": "あには ＿＿。", "en": "My older brother is married.", "choices": ["けっこんします", "けっこんしました います", "けっこんして います"], "answer": 2, "explain": "A continuing state uses ～て います." },
+        { "type": "choice", "prompt": "A：くるまを もって いますか。 B：＿＿。", "en": "Do you have a car? — No, I don't.", "choices": ["いいえ、もちません", "いいえ、もって いません", "はい、もちます"], "answer": 1, "explain": "Possession is a state: もって います／もって いません." },
+        { "type": "input", "prompt": "わたしは きょうとに ＿＿ います。（すみます）", "en": "I live in Kyoto.", "answer": "すんで", "explain": "み → んで: すんで." },
+        { "type": "input", "prompt": "A：この ことばを しって いますか。 B：いいえ、＿＿。", "en": "Do you know this word? — No, I don't.", "answer": "しりません", "explain": "Not しって いません — say しりません." }
+      ]
+    },
+    {
+      "id": "L15-G4",
+      "pattern": "V-て います（habit, occupation）",
+      "meaning": "Describing what someone does regularly, such as their job.",
+      "explanation": "～て います also describes ongoing habits or occupations: あには ぎんこうで はたらいて います (my brother works at a bank). It is a natural way to say what someone does for a living, what a company makes, or what a shop sells. Remember that the place of work takes で, not に. The ます-form alone sounds like a one-time or future action, so use ～て います for long-term situations.",
+      "examples": [
+        { "jp": "兄は 銀行で 働いて います。", "kana": "あには ぎんこうで はたらいて います。", "en": "My older brother works at a bank." },
+        { "jp": "この 工場は 車の 部品を 作って います。", "kana": "この こうじょうは くるまの ぶひんを つくって います。", "en": "This factory makes car parts." },
+        { "jp": "妹は 大学で 経済を 勉強して います。", "kana": "いもうとは だいがくで けいざいを べんきょうして います。", "en": "My younger sister studies economics at university." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "あには びょういんで ＿＿ います。", "en": "My older brother works at a hospital.", "choices": ["はたらって", "はたらいて", "はたらきて"], "answer": 1, "explain": "はたらきます → はたらいて (き → いて)." },
+        { "type": "choice", "prompt": "A：おしごとは？ B：ぎんこうで ＿＿。", "en": "What do you do? — I work at a bank.", "choices": ["はたらいて います", "はたらきました", "はたらきましょう"], "answer": 0, "explain": "Occupation is described with ～て います." },
+        { "type": "choice", "prompt": "あの スーパーで いろいろな ものを ＿＿ います。", "en": "That supermarket sells all sorts of things.", "choices": ["うりて", "うんで", "うって"], "answer": 2, "explain": "うります → うって (り → って)." },
+        { "type": "choice", "prompt": "あねは こうこうで えいごを ＿＿。", "en": "My older sister teaches English at a high school.", "choices": ["おしえって います", "おしえて います", "おしえて いきます"], "answer": 1, "explain": "Group II: おしえます → おしえて います." },
+        { "type": "input", "prompt": "わたしの かいしゃは コンピューターの ソフトを ＿＿ います。（つくります）", "en": "My company makes computer software.", "answer": "つくって", "explain": "り → って: つくって." },
+        { "type": "input", "prompt": "ちちは だいがくで けいざいを ＿＿ います。（けんきゅうします）", "en": "My father does research in economics at a university.", "answer": "けんきゅうして", "explain": "Group III: します → して." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "住", "meaning": "live, dwell", "on": ["ジュウ"], "kun": ["すむ"], "words": [
+      { "word": "住みます", "kana": "すみます", "en": "live" },
+      { "word": "住所", "kana": "じゅうしょ", "en": "address" }
+    ] },
+    { "char": "知", "meaning": "know", "on": ["チ"], "kun": ["しる"], "words": [
+      { "word": "知ります", "kana": "しります", "en": "get to know" },
+      { "word": "知って います", "kana": "しって います", "en": "know" },
+      { "word": "知人", "kana": "ちじん", "en": "acquaintance" }
+    ] },
+    { "char": "作", "meaning": "make", "on": ["サク", "サ"], "kun": ["つくる"], "words": [
+      { "word": "作ります", "kana": "つくります", "en": "make" },
+      { "word": "作文", "kana": "さくぶん", "en": "composition, essay" },
+      { "word": "作家", "kana": "さっか", "en": "writer, author" }
+    ] },
+    { "char": "売", "meaning": "sell", "on": ["バイ"], "kun": ["うる"], "words": [
+      { "word": "売ります", "kana": "うります", "en": "sell" },
+      { "word": "売り場", "kana": "うりば", "en": "sales floor, counter" },
+      { "word": "売店", "kana": "ばいてん", "en": "kiosk, stand" }
+    ] },
+    { "char": "置", "meaning": "put, place", "on": ["チ"], "kun": ["おく"], "words": [
+      { "word": "置きます", "kana": "おきます", "en": "put" },
+      { "word": "位置", "kana": "いち", "en": "position, location" }
+    ] },
+    { "char": "服", "meaning": "clothes", "on": ["フク"], "kun": [], "words": [
+      { "word": "服", "kana": "ふく", "en": "clothes" },
+      { "word": "洋服", "kana": "ようふく", "en": "(Western) clothes" },
+      { "word": "和服", "kana": "わふく", "en": "Japanese clothes, kimono" }
+    ] }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "lesson": 7,
+  "title": "Giving, receiving and tools",
+  "vocab": [
+    { "id": "L07-V001", "kana": "きります", "kanji": "切ります", "en": "cut, slice", "pos": "verb1" },
+    { "id": "L07-V002", "kana": "おくります", "kanji": "送ります", "en": "send", "pos": "verb1" },
+    { "id": "L07-V003", "kana": "あげます", "en": "give", "pos": "verb2" },
+    { "id": "L07-V004", "kana": "もらいます", "en": "receive, get", "pos": "verb1" },
+    { "id": "L07-V005", "kana": "かします", "kanji": "貸します", "en": "lend", "pos": "verb1" },
+    { "id": "L07-V006", "kana": "かります", "kanji": "借ります", "en": "borrow", "pos": "verb2" },
+    { "id": "L07-V007", "kana": "おしえます", "kanji": "教えます", "en": "teach", "pos": "verb2" },
+    { "id": "L07-V008", "kana": "ならいます", "kanji": "習います", "en": "learn (from someone)", "pos": "verb1" },
+    { "id": "L07-V009", "kana": "かけます", "en": "make (a phone call)", "pos": "verb2", "note": "でんわを かけます" },
+    { "id": "L07-V010", "kana": "て", "kanji": "手", "en": "hand, arm", "pos": "noun" },
+    { "id": "L07-V011", "kana": "はし", "en": "chopsticks", "pos": "noun" },
+    { "id": "L07-V012", "kana": "スプーン", "en": "spoon", "pos": "noun" },
+    { "id": "L07-V013", "kana": "ナイフ", "en": "knife", "pos": "noun" },
+    { "id": "L07-V014", "kana": "フォーク", "en": "fork", "pos": "noun" },
+    { "id": "L07-V015", "kana": "はさみ", "en": "scissors", "pos": "noun" },
+    { "id": "L07-V016", "kana": "パソコン", "en": "personal computer", "pos": "noun" },
+    { "id": "L07-V017", "kana": "ケータイ", "en": "mobile phone", "pos": "noun" },
+    { "id": "L07-V018", "kana": "メール", "en": "e-mail", "pos": "noun" },
+    { "id": "L07-V019", "kana": "ねんがじょう", "kanji": "年賀状", "en": "New Year's greeting card", "pos": "noun" },
+    { "id": "L07-V020", "kana": "パンチ", "en": "hole punch", "pos": "noun" },
+    { "id": "L07-V021", "kana": "ホッチキス", "en": "stapler", "pos": "noun" },
+    { "id": "L07-V022", "kana": "セロテープ", "en": "sticky tape", "pos": "noun" },
+    { "id": "L07-V023", "kana": "けしゴム", "kanji": "消しゴム", "en": "eraser", "pos": "noun" },
+    { "id": "L07-V024", "kana": "かみ", "kanji": "紙", "en": "paper", "pos": "noun" },
+    { "id": "L07-V025", "kana": "はな", "kanji": "花", "en": "flower", "pos": "noun" },
+    { "id": "L07-V026", "kana": "シャツ", "en": "shirt", "pos": "noun" },
+    { "id": "L07-V027", "kana": "プレゼント", "en": "present, gift", "pos": "noun" },
+    { "id": "L07-V028", "kana": "にもつ", "kanji": "荷物", "en": "luggage, parcel", "pos": "noun" },
+    { "id": "L07-V029", "kana": "おかね", "kanji": "お金", "en": "money", "pos": "noun" },
+    { "id": "L07-V030", "kana": "きっぷ", "kanji": "切符", "en": "ticket", "pos": "noun" },
+    { "id": "L07-V031", "kana": "クリスマス", "en": "Christmas", "pos": "noun" },
+    { "id": "L07-V032", "kana": "ちち", "kanji": "父", "en": "(my) father", "pos": "noun" },
+    { "id": "L07-V033", "kana": "はは", "kanji": "母", "en": "(my) mother", "pos": "noun" },
+    { "id": "L07-V034", "kana": "おとうさん", "kanji": "お父さん", "en": "(someone else's) father", "pos": "noun" },
+    { "id": "L07-V035", "kana": "おかあさん", "kanji": "お母さん", "en": "(someone else's) mother", "pos": "noun" },
+    { "id": "L07-V036", "kana": "もう", "en": "already", "pos": "adverb" },
+    { "id": "L07-V037", "kana": "まだ", "en": "not yet", "pos": "adverb" },
+    { "id": "L07-V038", "kana": "これから", "en": "from now on, soon", "pos": "adverb" },
+    { "id": "L07-V039", "kana": "～ご", "kanji": "～語", "en": "… language", "pos": "other", "note": "にほんご, えいご" },
+    { "id": "L07-V040", "kana": "すてきですね", "en": "How lovely! / That's nice.", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L07-G1",
+      "pattern": "N（tool / means）で V",
+      "meaning": "で marks the tool or means used to do something.",
+      "explanation": "The particle で can show the tool, method or language you use: はしで たべます (eat with chopsticks), にほんごで かきます (write in Japanese). It is the same で you met for the place of an action, so look at the noun to tell which meaning is meant. To ask 'with what?', say なんで.",
+      "examples": [
+        { "jp": "はしで ごはんを 食べます。", "kana": "はしで ごはんを たべます。", "en": "I eat rice with chopsticks." },
+        { "jp": "はさみで 紙を 切ります。", "kana": "はさみで かみを きります。", "en": "I cut paper with scissors." },
+        { "jp": "日本語で レポートを 書きました。", "kana": "にほんごで レポートを かきました。", "en": "I wrote the report in Japanese." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ナイフ＿＿ パンを きります。", "en": "I cut bread with a knife.", "choices": ["で", "を", "に"], "answer": 0, "explain": "The knife is the tool, so it takes で." },
+        { "type": "choice", "prompt": "＿＿で たべますか。はしで たべます。", "en": "What do you eat with? I eat with chopsticks.", "choices": ["どこ", "なん", "だれ"], "answer": 1, "explain": "なんで asks about the tool; the answer はしで confirms it." },
+        { "type": "choice", "prompt": "メール＿＿ しゃしんを おくります。", "en": "I send photos by e-mail.", "choices": ["へ", "が", "で"], "answer": 2, "explain": "E-mail is the means of sending, so use で." },
+        { "type": "choice", "prompt": "スプーンで カレーを ＿＿。", "en": "I eat curry with a spoon.", "choices": ["よみます", "たべます", "かきます"], "answer": 1, "explain": "You eat (たべます) with a spoon." },
+        { "type": "input", "prompt": "パソコン＿＿ レポートを かきます。", "en": "I write reports on a computer.", "answer": "で", "explain": "The computer is the tool used." },
+        { "type": "input", "prompt": "ボールペン＿＿ なまえを かきます。", "en": "I write my name with a ballpoint pen.", "answer": "で", "explain": "The pen is the tool, so use で." }
+      ]
+    },
+    {
+      "id": "L07-G2",
+      "pattern": "「word」は ～ご で なんですか",
+      "meaning": "How do you say '…' in (language)?",
+      "explanation": "Use this pattern to ask what a word is in another language: 「はし」は えいごで なんですか. ～ご means 'language' (にほんご, えいご) and で here means 'in' that language. The answer is simply 「…」です. Use なん, not なに, before で.",
+      "examples": [
+        { "jp": "「ありがとう」は 英語で 何ですか。", "kana": "ありがとうは えいごで なんですか。", "en": "How do you say 'arigatou' in English?" },
+        { "jp": "「はし」は 英語で 何ですか。", "kana": "はしは えいごで なんですか。", "en": "What is 'hashi' in English?" },
+        { "jp": "これは 日本語で 何ですか。ホッチキスです。", "kana": "これは にほんごで なんですか。ホッチキスです。", "en": "What is this called in Japanese? It's a 'hotchkiss' (stapler)." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "「ありがとう」は えいご＿＿ なんですか。", "en": "How do you say 'arigatou' in English?", "choices": ["で", "に", "を"], "answer": 0, "explain": "'In English' is えいごで." },
+        { "type": "choice", "prompt": "「はさみ」は えいごで ＿＿ですか。", "en": "What is 'hasami' in English?", "choices": ["どこ", "だれ", "なん", "いつ"], "answer": 2, "explain": "Ask about a word with なんですか." },
+        { "type": "choice", "prompt": "A: 「Merry Christmas」は にほんごで なんですか。 B: ＿＿。", "en": "A: How do you say 'Merry Christmas' in Japanese? B: It's 'merii kurisumasu'.", "choices": ["メリークリスマスです", "にほんごです", "はい、そうです"], "answer": 0, "explain": "Answer with the word itself + です." },
+        { "type": "choice", "prompt": "「さかな」は ＿＿で fish です。", "en": "'Sakana' is 'fish' in English.", "choices": ["にほんご", "えいご", "ちゅうごくご"], "answer": 1, "explain": "'Fish' is the English word, so えいごで." },
+        { "type": "input", "prompt": "「ごはん」は えいごで ＿＿ですか。", "en": "What is 'gohan' in English?", "answer": "なん", "explain": "Before です, 'what' is なん." },
+        { "type": "input", "prompt": "「pen」は にほんご＿＿ ペンです。", "en": "'Pen' is 'pen' in Japanese.", "answer": "で", "explain": "'In Japanese' is にほんごで." }
+      ]
+    },
+    {
+      "id": "L07-G3",
+      "pattern": "person に N を あげます／かします／おしえます",
+      "meaning": "give / lend / teach something to someone",
+      "explanation": "These verbs describe something moving from the subject to another person. The receiver is marked with に and the thing with を: わたしは ちちに ネクタイを あげました. かします means 'lend' and おしえます 'teach'. Other verbs that send something toward a person work the same way, such as おくります (send) and でんわを かけます (phone). Don't use あげます when someone gives something to you; that needs もらいます (or くれます, later).",
+      "examples": [
+        { "jp": "わたしは 父に ネクタイを あげました。", "kana": "わたしは ちちに ネクタイを あげました。", "en": "I gave my father a tie." },
+        { "jp": "山田さんに 傘を 貸しました。", "kana": "やまださんに かさを かしました。", "en": "I lent Mr. Yamada an umbrella." },
+        { "jp": "わたしは 友達に 英語を 教えます。", "kana": "わたしは ともだちに えいごを おしえます。", "en": "I teach English to my friend." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは はは＿＿ はなを あげました。", "en": "I gave my mother flowers.", "choices": ["を", "に", "で"], "answer": 1, "explain": "The receiver is marked with に." },
+        { "type": "choice", "prompt": "ともだちに ほんを ＿＿。", "en": "I lent a book to my friend.", "choices": ["かりました", "もらいました", "かしました"], "answer": 2, "explain": "'Lend' is かします; かります is 'borrow'." },
+        { "type": "choice", "prompt": "リーさんは こどもに ちゅうごくごを ＿＿。", "en": "Mr. Lee teaches Chinese to children.", "choices": ["ならいます", "おしえます", "もらいます"], "answer": 1, "explain": "Teaching goes from the subject to others: おしえます." },
+        { "type": "choice", "prompt": "わたしは まいばん ともだちに でんわを ＿＿。", "en": "I phone my friend every evening.", "choices": ["かけます", "もらいます", "ならいます"], "answer": 0, "explain": "'Make a phone call' is でんわを かけます." },
+        { "type": "input", "prompt": "わたしは やまださん＿＿ メールを おくりました。", "en": "I sent an e-mail to Mr. Yamada.", "answer": "に", "explain": "The person you send to is marked with に." },
+        { "type": "input", "prompt": "Write 'gave': わたしは おとうとに ケーキを ＿＿。", "en": "I gave my younger brother a cake.", "answer": "あげました", "explain": "The past of あげます is あげました." }
+      ]
+    },
+    {
+      "id": "L07-G4",
+      "pattern": "person に（から） N を もらいます／かります／ならいます",
+      "meaning": "receive / borrow / learn something from someone",
+      "explanation": "These verbs describe something coming to the subject from someone else. The source is marked with に or から: ははに（から） はなを もらいました. かります means 'borrow' and ならいます 'learn'. When the source is an organization such as a school, bank or company, use から rather than に. Be careful not to mix up かします (lend) and かります (borrow).",
+      "examples": [
+        { "jp": "わたしは 母に 花を もらいました。", "kana": "わたしは ははに はなを もらいました。", "en": "I received flowers from my mother." },
+        { "jp": "図書館から 本を 借りました。", "kana": "としょかんから ほんを かりました。", "en": "I borrowed a book from the library." },
+        { "jp": "木村さんに ピアノを 習います。", "kana": "きむらさんに ピアノを ならいます。", "en": "I learn the piano from Ms. Kimura." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは ともだち＿＿ チョコレートを もらいました。", "en": "I got chocolate from a friend.", "choices": ["を", "で", "から"], "answer": 2, "explain": "The giver is marked with から (or に)." },
+        { "type": "choice", "prompt": "ぎんこう＿＿ おかねを かりました。", "en": "I borrowed money from the bank.", "choices": ["を", "から", "へ"], "answer": 1, "explain": "With an organization as the source, use から." },
+        { "type": "choice", "prompt": "せんせいに にほんごを ＿＿。", "en": "I learn Japanese from my teacher.", "choices": ["ならいます", "おしえます", "かします"], "answer": 0, "explain": "Learning from someone is ならいます." },
+        { "type": "choice", "prompt": "わたしは きむらさんに かさを ＿＿。", "en": "I borrowed an umbrella from Mr. Kimura.", "choices": ["かしました", "かりました", "あげました"], "answer": 1, "explain": "'Borrow' is かります; かします means 'lend'." },
+        { "type": "input", "prompt": "わたしは ちち＿＿ とけいを もらいました。", "en": "I got a watch from my father.", "answer": "に", "accepted": ["から"], "explain": "The person you receive from takes に or から." },
+        { "type": "input", "prompt": "Write the verb meaning 'borrow' (the opposite of かします): ＿＿", "en": "borrow", "answer": "かります", "explain": "かします = lend, かります = borrow." }
+      ]
+    },
+    {
+      "id": "L07-G5",
+      "pattern": "もう V-ました／まだです",
+      "meaning": "have already done / not yet",
+      "explanation": "もう with a past verb means 'already': もう たべました (I've already eaten). The question もう ～ましたか asks 'Have you … yet?'. Answer yes with はい、もう ～ました, and no with いいえ、まだです. Don't answer 'not yet' with ～ませんでした; that just means 'I didn't do it' and sounds like you have no plan to.",
+      "examples": [
+        { "jp": "もう 昼ごはんを 食べましたか。はい、もう 食べました。", "kana": "もう ひるごはんを たべましたか。はい、もう たべました。", "en": "Have you had lunch yet? Yes, I've already eaten." },
+        { "jp": "もう 宿題を しましたか。いいえ、まだです。", "kana": "もう しゅくだいを しましたか。いいえ、まだです。", "en": "Have you done your homework yet? No, not yet." },
+        { "jp": "荷物は もう 送りました。", "kana": "にもつは もう おくりました。", "en": "I've already sent the package." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "もう レポートを かきましたか。いいえ、＿＿。", "en": "Have you written the report yet? No, not yet.", "choices": ["もうです", "まだです", "かきました"], "answer": 1, "explain": "'Not yet' is まだです." },
+        { "type": "choice", "prompt": "もう きっぷを かいましたか。はい、もう ＿＿。", "en": "Have you bought the ticket yet? Yes, I already bought it.", "choices": ["かいません", "かいます", "かいました"], "answer": 2, "explain": "もう is used with the past form." },
+        { "type": "choice", "prompt": "＿＿ メールを おくりましたか。", "en": "Have you sent the e-mail yet?", "choices": ["もう", "まだ", "いつも"], "answer": 0, "explain": "'… yet?' questions use もう ～ましたか." },
+        { "type": "choice", "prompt": "もう ばんごはんを たべましたか。いいえ、＿＿。", "en": "Have you eaten dinner yet? No, not yet.", "choices": ["まだです", "たべませんでした", "たべません"], "answer": 0, "explain": "まだです is the natural 'not yet' answer." },
+        { "type": "input", "prompt": "もう しゃしんを とりましたか。いいえ、＿＿です。", "en": "Have you taken the photos yet? No, not yet.", "answer": "まだ", "explain": "いいえ、まだです = No, not yet." },
+        { "type": "input", "prompt": "にもつを おくりましたか。はい、＿＿ おくりました。", "en": "Did you send the parcel? Yes, I've already sent it.", "answer": "もう", "explain": "もう + past = already." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "手", "meaning": "hand", "on": ["シュ"], "kun": ["て"], "words": [
+      { "word": "手", "kana": "て", "en": "hand" },
+      { "word": "手紙", "kana": "てがみ", "en": "letter" },
+      { "word": "切手", "kana": "きって", "en": "postage stamp" }
+    ] },
+    { "char": "紙", "meaning": "paper", "on": ["シ"], "kun": ["かみ"], "words": [
+      { "word": "紙", "kana": "かみ", "en": "paper" },
+      { "word": "手紙", "kana": "てがみ", "en": "letter" }
+    ] },
+    { "char": "花", "meaning": "flower", "on": ["カ"], "kun": ["はな"], "words": [
+      { "word": "花", "kana": "はな", "en": "flower" },
+      { "word": "お花見", "kana": "おはなみ", "en": "cherry-blossom viewing" },
+      { "word": "花瓶", "kana": "かびん", "en": "vase" }
+    ] },
+    { "char": "父", "meaning": "father", "on": ["フ"], "kun": ["ちち"], "words": [
+      { "word": "父", "kana": "ちち", "en": "(my) father" },
+      { "word": "お父さん", "kana": "おとうさん", "en": "(someone's) father" },
+      { "word": "父母", "kana": "ふぼ", "en": "parents (formal)" }
+    ] },
+    { "char": "母", "meaning": "mother", "on": ["ボ"], "kun": ["はは"], "words": [
+      { "word": "母", "kana": "はは", "en": "(my) mother" },
+      { "word": "お母さん", "kana": "おかあさん", "en": "(someone's) mother" },
+      { "word": "母国", "kana": "ぼこく", "en": "home country" }
+    ] },
+    { "char": "切", "meaning": "cut", "on": ["セツ"], "kun": ["きる"], "words": [
+      { "word": "切ります", "kana": "きります", "en": "cut" },
+      { "word": "切符", "kana": "きっぷ", "en": "ticket" },
+      { "word": "大切", "kana": "たいせつ", "en": "important, precious" }
+    ] }
+  ]
+}

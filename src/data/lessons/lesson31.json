@@ -1,0 +1,190 @@
+{
+  "lesson": 31,
+  "title": "Plans and Intentions",
+  "vocab": [
+    { "id": "L31-V001", "kana": "つづけます", "kanji": "続けます", "en": "continue (something)", "pos": "verb2" },
+    { "id": "L31-V002", "kana": "みつけます", "kanji": "見つけます", "en": "find (something)", "pos": "verb2", "note": "しごとを みつけます. The intransitive partner is みつかります (be found)." },
+    { "id": "L31-V003", "kana": "うけます", "kanji": "受けます", "en": "take (an exam)", "pos": "verb2", "note": "しけんを うけます" },
+    { "id": "L31-V004", "kana": "めんきょ", "kanji": "免許", "en": "license", "pos": "noun", "note": "くるまの めんきょを とります" },
+    { "id": "L31-V005", "kana": "にゅうがくします", "kanji": "入学します", "en": "enter (a school, university)", "pos": "verb3", "note": "だいがくに にゅうがくします" },
+    { "id": "L31-V006", "kana": "きゅうけいします", "kanji": "休憩します", "en": "take a break", "pos": "verb3" },
+    { "id": "L31-V007", "kana": "のこります", "kanji": "残ります", "en": "remain, stay behind, be left", "pos": "verb1" },
+    { "id": "L31-V008", "kana": "とじます", "kanji": "閉じます", "en": "close (eyes, a book)", "pos": "verb2", "note": "めを とじます" },
+    { "id": "L31-V009", "kana": "あつまります", "kanji": "集まります", "en": "gather, come together", "pos": "verb1", "note": "Intransitive partner of あつめます." },
+    { "id": "L31-V010", "kana": "けいかく", "kanji": "計画", "en": "plan, project", "pos": "noun", "note": "Something you work out yourself; よてい is a fixed schedule." },
+    { "id": "L31-V011", "kana": "れんきゅう", "kanji": "連休", "en": "consecutive holidays, long weekend", "pos": "noun" },
+    { "id": "L31-V012", "kana": "ていきゅうび", "kanji": "定休日", "en": "regular closing day (of a shop)", "pos": "noun" },
+    { "id": "L31-V013", "kana": "さくぶん", "kanji": "作文", "en": "essay, composition", "pos": "noun" },
+    { "id": "L31-V014", "kana": "はっぴょう", "kanji": "発表", "en": "presentation, announcement", "pos": "noun" },
+    { "id": "L31-V015", "kana": "てんらんかい", "kanji": "展覧会", "en": "exhibition", "pos": "noun" },
+    { "id": "L31-V016", "kana": "けっこんしき", "kanji": "結婚式", "en": "wedding ceremony", "pos": "noun" },
+    { "id": "L31-V017", "kana": "おそうしき", "kanji": "お葬式", "en": "funeral", "pos": "noun" },
+    { "id": "L31-V018", "kana": "しき", "kanji": "式", "en": "ceremony", "pos": "noun" },
+    { "id": "L31-V019", "kana": "ほんしゃ", "kanji": "本社", "en": "head office", "pos": "noun" },
+    { "id": "L31-V020", "kana": "してん", "kanji": "支店", "en": "branch office", "pos": "noun" },
+    { "id": "L31-V021", "kana": "きょうかい", "kanji": "教会", "en": "church", "pos": "noun" },
+    { "id": "L31-V022", "kana": "だいがくいん", "kanji": "大学院", "en": "graduate school", "pos": "noun" },
+    { "id": "L31-V023", "kana": "どうぶつえん", "kanji": "動物園", "en": "zoo", "pos": "noun" },
+    { "id": "L31-V024", "kana": "おんせん", "kanji": "温泉", "en": "hot spring", "pos": "noun" },
+    { "id": "L31-V025", "kana": "えいがかん", "kanji": "映画館", "en": "movie theater", "pos": "noun" },
+    { "id": "L31-V026", "kana": "かえり", "kanji": "帰り", "en": "the way back, return", "pos": "noun" },
+    { "id": "L31-V027", "kana": "おこさん", "kanji": "お子さん", "en": "(someone else's) child", "pos": "noun", "note": "Polite. Don't use it for your own child." },
+    { "id": "L31-V028", "kana": "とかい", "kanji": "都会", "en": "city, urban area", "pos": "noun", "note": "Opposite of いなか." },
+    { "id": "L31-V029", "kana": "しぜん", "kanji": "自然", "en": "nature", "pos": "noun" },
+    { "id": "L31-V030", "kana": "せかいじゅう", "kanji": "世界中", "en": "all over the world", "pos": "noun" },
+    { "id": "L31-V031", "kana": "～ごう", "kanji": "～号", "en": "number ～ (train, typhoon)", "pos": "counter" },
+    { "id": "L31-V032", "kana": "つきに", "kanji": "月に", "en": "per month", "pos": "expression", "note": "つきに にかい = twice a month" },
+    { "id": "L31-V033", "kana": "いや", "kanji": "嫌", "en": "unpleasant, unwilling", "pos": "na-adj" },
+    { "id": "L31-V034", "kana": "うつくしい", "kanji": "美しい", "en": "beautiful", "pos": "i-adj" }
+  ],
+  "grammar": [
+    {
+      "id": "L31-G1",
+      "pattern": "Volitional form: V-(よ)う",
+      "meaning": "the plain form of ～ましょう: \"let's…\", \"I'll…\"",
+      "explanation": "Group I: change the い-row sound before ます to the お-row and add う (かきます → かこう, のみます → のもう, かいます → かおう). Group II: replace ます with よう (たべます → たべよう). Group III: します → しよう, きます → こよう. Watch out for group II verbs that look like group I: おきます → おきよう, かります → かりよう. The final sound is a long お, so don't cut it short.",
+      "examples": [
+        { "jp": "少し休もう。", "kana": "すこし やすもう。", "en": "Let's rest a little." },
+        { "jp": "明日は早く起きよう。", "kana": "あしたは はやく おきよう。", "en": "I'll get up early tomorrow." },
+        { "jp": "いっしょに日本語を勉強しよう。", "kana": "いっしょに にほんごを べんきょうしよう。", "en": "Let's study Japanese together." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "Make the volitional form: いきます → ＿＿", "en": "let's go", "answer": "いこう", "explain": "Group I: き → こ + う." },
+        { "type": "input", "prompt": "Make the volitional form: つづけます → ＿＿", "en": "let's continue", "answer": "つづけよう", "explain": "Group II: replace ます with よう." },
+        { "type": "input", "prompt": "Make the volitional form: まちます → ＿＿", "en": "let's wait", "answer": "まとう", "explain": "Group I: ち → と + う." },
+        { "type": "input", "prompt": "Make the volitional form: きゅうけいします → ＿＿", "en": "let's take a break", "answer": "きゅうけいしよう", "explain": "します → しよう." },
+        { "type": "input", "prompt": "Make the volitional form: もうしこみます → ＿＿", "en": "let's apply", "answer": "もうしこもう", "explain": "Group I: み → も + う." },
+        { "type": "input", "prompt": "Make the volitional form: かります → ＿＿", "en": "let's borrow", "answer": "かりよう", "explain": "かります is group II, so add よう to かり." },
+        { "type": "choice", "prompt": "かえります → ＿＿", "en": "let's go home", "choices": ["かえよう", "かえろう", "かえりよう"], "answer": 1, "explain": "かえります is group I: り → ろ + う." },
+        { "type": "choice", "prompt": "（ここへ）きます → ＿＿", "en": "let's come", "choices": ["きよう", "くよう", "こよう"], "answer": 2, "explain": "きます (come) is irregular: こよう." }
+      ]
+    },
+    {
+      "id": "L31-G2",
+      "pattern": "V(volitional)。／ V(volitional)か。",
+      "meaning": "let's… / shall we…? in casual speech",
+      "explanation": "Between friends and family, the volitional form replaces ～ましょう: いこう = いきましょう, いこうか = いきましょうか. In casual talk a question keeps か here (てつだおうか, \"Shall I help?\"), even though plain questions normally drop it. Accept a casual invitation with うん, plus the volitional form again. Don't use it with teachers, bosses or people you don't know well.",
+      "examples": [
+        { "jp": "ちょっと休憩しようか。うん、そうしよう。", "kana": "ちょっと きゅうけいしようか。うん、そう しよう。", "en": "Shall we take a short break? — Yeah, let's." },
+        { "jp": "連休に温泉へ行こう。", "kana": "れんきゅうに おんせんへ いこう。", "en": "Let's go to a hot spring over the long weekend." },
+        { "jp": "その荷物、持とうか。", "kana": "その にもつ、もとうか。", "en": "Shall I carry that bag?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "（ともだちに）いっしょに おひるを ＿＿。", "en": "(To a friend) Let's have lunch together.", "choices": ["たべよう", "たべろう", "たべおう"], "answer": 0, "explain": "たべます is group II: たべよう." },
+        { "type": "choice", "prompt": "（ともだちに）さむいね。まどを ＿＿。…うん、おねがい。", "en": "It's cold, isn't it? Shall I close the window? — Yes, please.", "choices": ["しめたか", "しめようか", "しめてか"], "answer": 1, "explain": "Volitional + か offers help, like ～ましょうか." },
+        { "type": "choice", "prompt": "（ぶちょうに）ぶちょう、そろそろ ＿＿。", "en": "(To your department manager) Shall we go soon?", "choices": ["いこう", "いこうか", "いきましょうか"], "answer": 2, "explain": "Use the polite ～ましょうか with your boss; the volitional form is for casual speech." },
+        { "type": "choice", "prompt": "えきまえで タクシーに ＿＿。…うん、そう しよう。", "en": "Let's take a taxi in front of the station. — Yeah, let's.", "choices": ["のりよう", "のろう", "のるう"], "answer": 1, "explain": "のります is group I: り → ろ + う." },
+        { "type": "input", "prompt": "あした どうぶつえんへ いきましょう。→ あした どうぶつえんへ ＿＿。（casual）", "en": "Let's go to the zoo tomorrow.", "answer": "いこう", "explain": "いきましょう becomes いこう in casual speech." },
+        { "type": "input", "prompt": "すこし やすみましょうか。→ すこし ＿＿か。（casual）", "en": "Shall we rest a little?", "answer": "やすもう", "explain": "やすみましょうか becomes やすもうか." }
+      ]
+    },
+    {
+      "id": "L31-G3",
+      "pattern": "V(volitional)と 思っています",
+      "meaning": "I'm thinking of doing…, I intend to…",
+      "explanation": "Use this to tell someone what you have been planning to do. ～と おもっています means the intention has been in your mind for some time, while ～と おもいます sounds like something you decided just now. With ～と おもっています you can also report a third person's intention, but ～(よ)うと おもいます is only for your own. Don't put the polite form before と: いきましょうと おもっています is wrong.",
+      "examples": [
+        { "jp": "大学院の試験を受けようと思っています。", "kana": "だいがくいんの しけんを うけようと おもっています。", "en": "I'm thinking of taking the graduate school entrance exam." },
+        { "jp": "将来、自分の店を持とうと思っています。", "kana": "しょうらい、じぶんの みせを もとうと おもっています。", "en": "I'm planning to have my own shop in the future." },
+        { "jp": "弟は東京で仕事を見つけようと思っています。", "kana": "おとうとは とうきょうで しごとを みつけようと おもっています。", "en": "My younger brother intends to find a job in Tokyo." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "らいねん にほんへ ＿＿と おもっています。", "en": "I'm thinking of studying in Japan next year.", "choices": ["りゅうがくしましょう", "りゅうがくしよう", "りゅうがくして"], "answer": 1, "explain": "Use the volitional form, not ～ましょう, before と おもっています." },
+        { "type": "choice", "prompt": "この しごとを ずっと つづけよう＿＿ おもっています。", "en": "I intend to continue this job for a long time.", "choices": ["と", "を", "に"], "answer": 0, "explain": "The content of the thought is marked with と." },
+        { "type": "choice", "prompt": "いもうとは くにへ かえろうと ＿＿。", "en": "My younger sister is thinking of going back to her country.", "choices": ["おもいます", "おもいましょう", "おもっています"], "answer": 2, "explain": "A third person's intention needs おもっています." },
+        { "type": "choice", "prompt": "れんきゅうに なにを しますか。…うみで ＿＿と おもっています。", "en": "What will you do over the long weekend? — I'm thinking of swimming in the sea.", "choices": ["およごう", "およごお", "およぎよう"], "answer": 0, "explain": "およぎます is group I: ぎ → ご + う." },
+        { "type": "input", "prompt": "あたらしい パソコンを ＿＿と おもっています。（かいます）", "en": "I'm thinking of buying a new computer.", "answer": "かおう", "explain": "Group I: い → お + う, so かおう." },
+        { "type": "input", "prompt": "こんばん さくぶんを ＿＿と おもっています。（かきます）", "en": "I'm planning to write my essay tonight.", "answer": "かこう", "explain": "Group I: き → こ + う." }
+      ]
+    },
+    {
+      "id": "L31-G4",
+      "pattern": "V-る ／ V-ない つもりです",
+      "meaning": "I intend to / intend not to do…",
+      "explanation": "つもり follows the dictionary form or the ない-form and expresses a firm intention. It is close to ～(よ)うと おもっています, but often sounds more definite and is the natural choice for \"I don't intend to…\": もう すわない つもりです. Asking ～つもりですか can sound like criticism, so avoid it with superiors. To answer a つもり question briefly, say はい、その つもりです, not はい、つもりです.",
+      "examples": [
+        { "jp": "国へ帰っても、日本語の勉強を続けるつもりです。", "kana": "くにへ かえっても、にほんごの べんきょうを つづける つもりです。", "en": "I intend to continue studying Japanese even after I go home." },
+        { "jp": "明日からお菓子を食べないつもりです。", "kana": "あしたから おかしを たべない つもりです。", "en": "I don't intend to eat sweets from tomorrow." },
+        { "jp": "結婚式は小さい教会でするつもりです。", "kana": "けっこんしきは ちいさい きょうかいで する つもりです。", "en": "We intend to have the wedding at a small church." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "らいねん だいがくいんに ＿＿ つもりです。", "en": "I intend to enter graduate school next year.", "choices": ["はいる", "はいろう", "はいって"], "answer": 0, "explain": "つもり follows the dictionary form, not the volitional." },
+        { "type": "choice", "prompt": "あしたから たばこを ＿＿ つもりです。", "en": "I intend not to smoke from tomorrow.", "choices": ["すいません", "すわなくて", "すわない"], "answer": 2, "explain": "\"Intend not to\" is the plain ない-form + つもりです." },
+        { "type": "choice", "prompt": "くにへ かえってからも にほんごを つづけますか。…はい、＿＿ つもりです。", "en": "Will you keep up Japanese after you return home? — Yes, I intend to.", "choices": ["それ", "その", "そう"], "answer": 1, "explain": "つもり is a noun, so \"that intention\" is その つもり." },
+        { "type": "choice", "prompt": "たいふうですから、きょうは どこも ＿＿ つもりです。", "en": "There's a typhoon, so I don't intend to go anywhere today.", "choices": ["いく", "いこう", "いかない"], "answer": 2, "explain": "どこも needs a negative, so いかない つもりです." },
+        { "type": "input", "prompt": "なつやすみに くるまの めんきょを ＿＿ つもりです。（とります）", "en": "I intend to get a driver's license in the summer vacation.", "answer": "とる", "explain": "Use the dictionary form of とります." },
+        { "type": "input", "prompt": "ことしは くにへ ＿＿ つもりです。（かえりません）", "en": "I don't intend to go back to my country this year.", "answer": "かえらない", "explain": "The ない-form of かえります (group I) is かえらない." }
+      ]
+    },
+    {
+      "id": "L31-G5",
+      "pattern": "V-る ／ N の 予定です",
+      "meaning": "be scheduled to…, the plan is to…",
+      "explanation": "よてい talks about a fixed schedule rather than a personal wish. Put the dictionary form directly before it, or a noun with の: あした しゅっぱつする よていです, かいぎは さんじまでの よていです. Compare つもり, which is only your own intention: if your company decided on the trip, よてい is the right word. Don't put の after a verb.",
+      "examples": [
+        { "jp": "来月、大阪の支店へ出張する予定です。", "kana": "らいげつ、おおさかの してんへ しゅっちょうする よていです。", "en": "I'm scheduled to go on a business trip to the Osaka branch next month." },
+        { "jp": "発表は二時からの予定です。", "kana": "はっぴょうは にじからの よていです。", "en": "The presentation is scheduled to start at two." },
+        { "jp": "旅行は四日間の予定です。", "kana": "りょこうは よっかかんの よていです。", "en": "The trip is planned to last four days." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ひこうきは くじに ＿＿ よていです。", "en": "The plane is scheduled to arrive at nine.", "choices": ["つきます", "つく", "つこう"], "answer": 1, "explain": "よてい follows the dictionary form." },
+        { "type": "choice", "prompt": "かいぎは すいようび＿＿ よていです。", "en": "The meeting is planned for Wednesday.", "choices": ["の", "な", "だ"], "answer": 0, "explain": "A noun connects to よてい with の." },
+        { "type": "choice", "prompt": "ぶちょうは あした ほんしゃへ ＿＿ よていです。", "en": "The manager is scheduled to go to the head office tomorrow.", "choices": ["いくの", "いって", "いく"], "answer": 2, "explain": "The dictionary form goes directly before よてい, without の." },
+        { "type": "choice", "prompt": "しゅっちょうは みっかかん＿＿ よていです。", "en": "The business trip is planned to last three days.", "choices": ["に", "の", "を"], "answer": 1, "explain": "みっかかん is a noun, so add の." },
+        { "type": "input", "prompt": "てんらんかいは じゅうがつに ＿＿ よていです。（はじまります）", "en": "The exhibition is scheduled to begin in October.", "answer": "はじまる", "explain": "Dictionary form of はじまります." },
+        { "type": "input", "prompt": "けっこんしきは ろくがつ＿＿ よていです。", "en": "The wedding is planned for June.", "answer": "の", "explain": "Noun + の + よていです." }
+      ]
+    },
+    {
+      "id": "L31-G6",
+      "pattern": "まだ V-て いません",
+      "meaning": "have not done… yet",
+      "explanation": "Use まだ ～て いません for something that hasn't happened yet but is still expected. It is the normal negative answer to もう ～ましたか. A common mistake is to answer with the past negative: まだ たべませんでした is wrong, because ～ませんでした treats the matter as finished. In casual speech い often drops: まだ たべてない.",
+      "examples": [
+        { "jp": "銀行はまだ開いていません。", "kana": "ぎんこうは まだ あいていません。", "en": "The bank isn't open yet." },
+        { "jp": "もう作文を書きましたか。いいえ、まだ書いていません。", "kana": "もう さくぶんを かきましたか。いいえ、まだ かいていません。", "en": "Have you written your essay yet? — No, not yet." },
+        { "jp": "連休の予定はまだ決めていません。", "kana": "れんきゅうの よていは まだ きめていません。", "en": "I haven't decided my plans for the long weekend yet." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "もう ひるごはんを たべましたか。…いいえ、まだ ＿＿。", "en": "Have you had lunch yet? — No, not yet.", "choices": ["たべませんでした", "たべていません", "たべました"], "answer": 1, "explain": "\"Not yet\" is まだ ～て いません, not ～ませんでした." },
+        { "type": "choice", "prompt": "はっぴょうの じゅんびは ＿＿ おわっていません。", "en": "The preparations for the presentation aren't finished yet.", "choices": ["まだ", "もう", "すぐ"], "answer": 0, "explain": "まだ + negative means \"not yet\"." },
+        { "type": "choice", "prompt": "キムさんは まだ ＿＿。もう すこし まちましょう。", "en": "Kim hasn't come yet. Let's wait a little longer.", "choices": ["きました", "きませんでした", "きていません"], "answer": 2, "explain": "Kim is still expected, so まだ きていません." },
+        { "type": "choice", "prompt": "レポートを だしましたか。…いいえ、まだ ＿＿いません。", "en": "Did you hand in the report? — No, I haven't yet.", "choices": ["だした", "だして", "だし"], "answer": 1, "explain": "The て-form comes before いません." },
+        { "type": "input", "prompt": "あの えいがは まだ ＿＿いません。（みます）", "en": "I haven't seen that movie yet.", "answer": "みて", "explain": "て-form of みます is みて." },
+        { "type": "input", "prompt": "この ほんは まだ ＿＿いません。（よみます）", "en": "I haven't read this book yet.", "answer": "よんで", "explain": "て-form of よみます is よんで." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "続", "meaning": "continue", "on": ["ゾク"], "kun": ["つづく", "つづける"], "words": [
+      { "word": "続ける", "kana": "つづける", "en": "to continue (something)" },
+      { "word": "続く", "kana": "つづく", "en": "to continue, to last" },
+      { "word": "手続き", "kana": "てつづき", "en": "procedure" }
+    ] },
+    { "char": "受", "meaning": "receive, take", "on": ["ジュ"], "kun": ["うける", "うかる"], "words": [
+      { "word": "受ける", "kana": "うける", "en": "to take (an exam)" },
+      { "word": "受付", "kana": "うけつけ", "en": "reception desk" },
+      { "word": "受験", "kana": "じゅけん", "en": "taking an entrance exam" }
+    ] },
+    { "char": "入", "meaning": "enter, put in", "on": ["ニュウ"], "kun": ["はいる", "いる", "いれる"], "words": [
+      { "word": "入る", "kana": "はいる", "en": "to enter" },
+      { "word": "入れる", "kana": "いれる", "en": "to put in" },
+      { "word": "入学", "kana": "にゅうがく", "en": "entering a school" }
+    ] },
+    { "char": "休", "meaning": "rest, day off", "on": ["キュウ"], "kun": ["やすむ", "やすみ"], "words": [
+      { "word": "休む", "kana": "やすむ", "en": "to rest, to take a day off" },
+      { "word": "連休", "kana": "れんきゅう", "en": "consecutive holidays" },
+      { "word": "休憩", "kana": "きゅうけい", "en": "break, rest" }
+    ] },
+    { "char": "定", "meaning": "fix, decide", "on": ["テイ", "ジョウ"], "kun": ["さだめる", "さだまる"], "words": [
+      { "word": "予定", "kana": "よてい", "en": "plan, schedule" },
+      { "word": "定休日", "kana": "ていきゅうび", "en": "regular closing day" },
+      { "word": "定食", "kana": "ていしょく", "en": "set meal" }
+    ] },
+    { "char": "院", "meaning": "institution", "on": ["イン"], "kun": [], "words": [
+      { "word": "大学院", "kana": "だいがくいん", "en": "graduate school" },
+      { "word": "病院", "kana": "びょういん", "en": "hospital" },
+      { "word": "入院", "kana": "にゅういん", "en": "hospitalization" }
+    ] }
+  ]
+}

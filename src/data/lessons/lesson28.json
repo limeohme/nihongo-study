@@ -1,0 +1,160 @@
+{
+  "lesson": 28,
+  "title": "Habits, Multitasking and Giving Reasons",
+  "vocab": [
+    { "id": "L28-V001", "kana": "かよいます", "kanji": "通います", "en": "go regularly, commute", "pos": "verb1", "note": "がっこうに かよいます" },
+    { "id": "L28-V002", "kana": "えらびます", "kanji": "選びます", "en": "choose", "pos": "verb1" },
+    { "id": "L28-V003", "kana": "おどります", "kanji": "踊ります", "en": "dance", "pos": "verb1" },
+    { "id": "L28-V004", "kana": "かみます", "en": "chew, bite", "pos": "verb1" },
+    { "id": "L28-V005", "kana": "うれます", "kanji": "売れます", "en": "sell, be sold", "pos": "verb2", "note": "intransitive: パンが うれます" },
+    { "id": "L28-V006", "kana": "メモします", "en": "take a memo, note down", "pos": "verb3" },
+    { "id": "L28-V007", "kana": "おしゃべりします", "en": "chat", "pos": "verb3" },
+    { "id": "L28-V008", "kana": "まじめ", "en": "serious, hard-working", "pos": "na-adj" },
+    { "id": "L28-V009", "kana": "ねっしん", "kanji": "熱心", "en": "enthusiastic, keen", "pos": "na-adj" },
+    { "id": "L28-V010", "kana": "やさしい", "kanji": "優しい", "en": "kind, gentle", "pos": "i-adj", "note": "same sound as 易しい (easy)" },
+    { "id": "L28-V011", "kana": "えらい", "kanji": "偉い", "en": "great, admirable", "pos": "i-adj" },
+    { "id": "L28-V012", "kana": "ちょうど いい", "en": "just right", "pos": "expression" },
+    { "id": "L28-V013", "kana": "けしき", "kanji": "景色", "en": "scenery, view", "pos": "noun" },
+    { "id": "L28-V014", "kana": "しゅうかん", "kanji": "習慣", "en": "habit, custom", "pos": "noun" },
+    { "id": "L28-V015", "kana": "けいけん", "kanji": "経験", "en": "experience", "pos": "noun", "note": "けいけんが あります／けいけんします" },
+    { "id": "L28-V016", "kana": "ちから", "kanji": "力", "en": "strength, power", "pos": "noun" },
+    { "id": "L28-V017", "kana": "こころ", "kanji": "心", "en": "heart, mind", "pos": "noun" },
+    { "id": "L28-V018", "kana": "にんき", "kanji": "人気", "en": "popularity", "pos": "noun", "note": "～に にんきが あります = be popular with ～" },
+    { "id": "L28-V019", "kana": "かたち", "kanji": "形", "en": "shape", "pos": "noun" },
+    { "id": "L28-V020", "kana": "いろ", "kanji": "色", "en": "color", "pos": "noun" },
+    { "id": "L28-V021", "kana": "あじ", "kanji": "味", "en": "taste, flavor", "pos": "noun" },
+    { "id": "L28-V022", "kana": "ガム", "en": "chewing gum", "pos": "noun" },
+    { "id": "L28-V023", "kana": "しなもの", "kanji": "品物", "en": "goods, article", "pos": "noun" },
+    { "id": "L28-V024", "kana": "ねだん", "kanji": "値段", "en": "price", "pos": "noun" },
+    { "id": "L28-V025", "kana": "きゅうりょう", "kanji": "給料", "en": "salary", "pos": "noun" },
+    { "id": "L28-V026", "kana": "ボーナス", "en": "bonus", "pos": "noun" },
+    { "id": "L28-V027", "kana": "ばんぐみ", "kanji": "番組", "en": "(TV, radio) program", "pos": "noun" },
+    { "id": "L28-V028", "kana": "ドラマ", "en": "drama, TV series", "pos": "noun" },
+    { "id": "L28-V029", "kana": "かしゅ", "kanji": "歌手", "en": "singer", "pos": "noun" },
+    { "id": "L28-V030", "kana": "しょうせつか", "kanji": "小説家", "en": "novelist", "pos": "noun", "note": "～か (家) = a person whose profession is ～" },
+    { "id": "L28-V031", "kana": "むすこ", "kanji": "息子", "en": "(my) son", "pos": "noun" },
+    { "id": "L28-V032", "kana": "むすこさん", "kanji": "息子さん", "en": "(someone else's) son", "pos": "noun" },
+    { "id": "L28-V033", "kana": "むすめ", "kanji": "娘", "en": "(my) daughter", "pos": "noun" },
+    { "id": "L28-V034", "kana": "むすめさん", "kanji": "娘さん", "en": "(someone else's) daughter", "pos": "noun" },
+    { "id": "L28-V035", "kana": "たいいくかん", "kanji": "体育館", "en": "gymnasium", "pos": "noun" },
+    { "id": "L28-V036", "kana": "ひにち", "kanji": "日にち", "en": "date", "pos": "noun" },
+    { "id": "L28-V037", "kana": "むりょう", "kanji": "無料", "en": "free of charge", "pos": "noun" },
+    { "id": "L28-V038", "kana": "イベント", "en": "event", "pos": "noun" },
+    { "id": "L28-V039", "kana": "しばらく", "en": "for a while, a little while", "pos": "adverb" },
+    { "id": "L28-V040", "kana": "たいてい", "en": "usually, mostly", "pos": "adverb" },
+    { "id": "L28-V041", "kana": "それに", "en": "besides, moreover", "pos": "conjunction" },
+    { "id": "L28-V042", "kana": "それで", "en": "so, and that's why", "pos": "conjunction" }
+  ],
+  "grammar": [
+    {
+      "id": "L28-G1",
+      "pattern": "V1 ます-stem ＋ ながら V2",
+      "meaning": "do V2 while doing V1",
+      "explanation": "Take the ます-form, drop ます and add ながら: ききます → ききながら. The same person must do both actions, and V2 at the end is the main one: おんがくを ききながら べんきょうします (studying is the main thing). It can also describe a longer period: はたらきながら だいがくに かよって います. If two different people are doing things, use あいだ or とき instead, not ながら.",
+      "examples": [
+        { "jp": "ガムをかみながら話さないでください。", "kana": "ガムを かみながら はなさないで ください。", "en": "Please don't talk while chewing gum." },
+        { "jp": "説明を聞きながらメモしました。", "kana": "せつめいを ききながら メモしました。", "en": "I took notes while listening to the explanation." },
+        { "jp": "姉は働きながら小説を書いています。", "kana": "あねは はたらきながら しょうせつを かいて います。", "en": "My older sister is writing a novel while working." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "おんがくを ＿＿ながら りょうりします。", "en": "I cook while listening to music.", "choices": ["きいて", "きき", "きく"], "answer": 1, "explain": "ながら follows the ます-stem: きき." },
+        { "type": "choice", "prompt": "けしきを ＿＿、おべんとうを たべましょう。", "en": "Let's eat our lunch while looking at the view.", "choices": ["みながら", "みるながら", "みてながら"], "answer": 0, "explain": "みます → み + ながら." },
+        { "type": "choice", "prompt": "うたいながら ＿＿。（main action: dancing）", "en": "I dance while singing.", "choices": ["おどりながら", "おどって", "おどります"], "answer": 2, "explain": "The main action comes last, as a normal sentence ending." },
+        { "type": "choice", "prompt": "あるき＿＿ ケータイを みないで ください。あぶないですよ。", "en": "Don't look at your phone while walking. It's dangerous.", "choices": ["たら", "ながら", "まえに"], "answer": 1, "explain": "The ます-stem あるき + ながら means \"while walking\"." },
+        { "type": "input", "prompt": "おちゃを ＿＿ながら おしゃべりしました。（のみます）", "en": "We chatted while drinking tea.", "answer": "のみ", "explain": "Drop ます: のみながら." },
+        { "type": "input", "prompt": "むすこは アルバイトを ＿＿ だいがくに かよって います。（します＋ながら）", "en": "My son goes to university while working part-time.", "answer": "しながら", "explain": "します → し + ながら." }
+      ]
+    },
+    {
+      "id": "L28-G2",
+      "pattern": "V-て います（habit）",
+      "meaning": "do V regularly, be in the habit of V",
+      "explanation": "V-て います can describe an action repeated over a period, often with まいにち, まいあさ, いつも or たいてい: まいあさ はしって います. V-ます can also state a habit, but V-て います stresses that you keep it up these days. For a past habit, use V-て いました: こどもの とき、ピアノを ならって いました. Look for a frequency word to tell it apart from \"is doing right now\".",
+      "examples": [
+        { "jp": "毎朝、犬と公園を散歩しています。", "kana": "まいあさ、いぬと こうえんを さんぽして います。", "en": "I walk in the park with my dog every morning." },
+        { "jp": "娘は週に二回ダンス教室に通っています。", "kana": "むすめは しゅうに にかい ダンスきょうしつに かよって います。", "en": "My daughter goes to dance classes twice a week." },
+        { "jp": "学生のとき、毎晩ラジオを聞いていました。", "kana": "がくせいの とき、まいばん ラジオを きいて いました。", "en": "When I was a student, I used to listen to the radio every night." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "まいにち にほんごで にっきを ＿＿ います。", "en": "I keep a diary in Japanese every day.", "choices": ["かいて", "かき", "かく"], "answer": 0, "explain": "Habits use the て-form + います." },
+        { "type": "choice", "prompt": "こどもの とき、まいにち ここで ＿＿。", "en": "When I was a child, I used to play here every day.", "choices": ["あそんで います", "あそびましょう", "あそんで いました"], "answer": 2, "explain": "A past habit is V-て いました." },
+        { "type": "choice", "prompt": "やすみの ひは ＿＿ なにを して いますか。", "en": "What do you usually do on your days off?", "choices": ["たいてい", "もう", "ちょうど"], "answer": 0, "explain": "たいてい (usually) goes with habitual actions." },
+        { "type": "choice", "prompt": "ちちは でんしゃで かいしゃ＿＿ かよって います。", "en": "My father commutes to work by train.", "choices": ["を", "に", "が"], "answer": 1, "explain": "The place you go to regularly takes に with かよいます." },
+        { "type": "input", "prompt": "いつも えきの まえの みせで パンを ＿＿ います。（かいます）", "en": "I always buy bread at the shop in front of the station.", "answer": "かって", "explain": "かいます (buy) → かって." },
+        { "type": "input", "prompt": "さいきん まいあさ こうえんを ＿＿ います。（はしります）", "en": "These days I run in the park every morning.", "answer": "はしって", "explain": "はしります is Group I: はしって." }
+      ]
+    },
+    {
+      "id": "L28-G3",
+      "pattern": "plain form ＋ し、～し、～",
+      "meaning": "and… and (what's more)…; listing reasons",
+      "explanation": "し joins statements of the same kind, adding \"and what's more\": あの みせは やすいし、おいしいです. It is also used to list reasons: ちかいし、しずかだし、ここに すみたいです. し follows the plain form; な-adjectives and nouns need だ (しずかだし, やすみだし). Using just one し hints that there are other reasons too. Good points and bad points don't mix, so use が when you switch between them.",
+      "examples": [
+        { "jp": "木村さんはまじめだし、優しいし、みんなに人気があります。", "kana": "きむらさんは まじめだし、やさしいし、みんなに にんきが あります。", "en": "Mr./Ms. Kimura is hard-working and kind, and is popular with everybody." },
+        { "jp": "雨も降っているし、今日はうちにいます。", "kana": "あめも ふって いるし、きょうは うちに います。", "en": "It's raining, for one thing, so I'm staying home today." },
+        { "jp": "この店は値段も安いし、品物も多いし、いつもここで買っています。", "kana": "この みせは ねだんも やすいし、しなものも おおいし、いつも ここで かって います。", "en": "This shop is cheap and has a lot of goods, so I always buy things here." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この へやは ひろい＿＿、あかるいし、とても いいです。", "en": "This room is spacious and bright, so it's very nice.", "choices": ["だし", "し", "なし"], "answer": 1, "explain": "い-adjectives attach directly to し." },
+        { "type": "choice", "prompt": "きょうは ＿＿し、てんきも いいし、でかけましょう。", "en": "It's a day off and the weather's nice, so let's go out.", "choices": ["やすみだ", "やすみな", "やすみ"], "answer": 0, "explain": "Nouns need だ before し." },
+        { "type": "choice", "prompt": "えいごも ＿＿し、けいけんも あるし、キムさんが いいと おもいます。", "en": "Kim can speak English and has experience, so I think Kim is a good choice.", "choices": ["はなせます", "はなせて", "はなせる"], "answer": 2, "explain": "Use the plain form はなせる before し." },
+        { "type": "choice", "prompt": "どうして この かいしゃを えらんだんですか。きゅうりょうも ＿＿、うちからも ちかいし……。", "en": "Why did you choose this company? — The pay is good, and it's close to home, too…", "choices": ["いいし", "いいだし", "いくし"], "answer": 0, "explain": "いい is an い-adjective, so it is いいし." },
+        { "type": "input", "prompt": "この まちは ＿＿し、きれいだし、だいすきです。（しずか）", "en": "This town is quiet and clean, and I love it.", "answer": "しずかだ", "explain": "な-adjectives take だ before し." },
+        { "type": "input", "prompt": "ねつも ＿＿し、あたまも いたいし、きょうは やすみます。（あります）", "en": "I have a fever and a headache, so I'm taking today off.", "answer": "ある", "explain": "The plain form of あります is ある." }
+      ]
+    },
+    {
+      "id": "L28-G4",
+      "pattern": "それに、～ ／ それで、～",
+      "meaning": "besides, … / so, that's why …",
+      "explanation": "それに adds one more point of the same kind to what was just said: この アパートは ひろいです。それに、えきから ちかいです. それで introduces a result that follows naturally from what was just said: でんしゃが とまりました。それで、おくれました. それで states what happened as a result, so it isn't normally followed by a request or command; use ですから for those. A handy test: それに means \"plus\", while それで means \"so\".",
+      "examples": [
+        { "jp": "この歌手は歌が上手です。それに、ダンスもすばらしいです。", "kana": "この かしゅは うたが じょうずです。それに、ダンスも すばらしいです。", "en": "This singer sings well. What's more, their dancing is wonderful, too." },
+        { "jp": "この色はきれいだし、それに形もいいですね。", "kana": "この いろは きれいだし、それに かたちも いいですね。", "en": "This color is pretty, and the shape is nice, too." },
+        { "jp": "先月ボーナスをもらいました。それで、新しいパソコンを買いました。", "kana": "せんげつ ボーナスを もらいました。それで、あたらしい パソコンを かいました。", "en": "I got a bonus last month. So I bought a new computer." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この みせの パンは おいしいです。＿＿、やすいです。", "en": "The bread at this shop is delicious. Besides, it's cheap.", "choices": ["それに", "でも", "たとえば"], "answer": 0, "explain": "それに adds another good point." },
+        { "type": "choice", "prompt": "きのう ねつが ありました。＿＿、イベントに いけませんでした。", "en": "I had a fever yesterday. That's why I couldn't go to the event.", "choices": ["それに", "たとえば", "それで"], "answer": 2, "explain": "The second sentence is the result, so use それで." },
+        { "type": "choice", "prompt": "たいいくかんは ちかいです。それに、＿＿。", "en": "The gym is nearby. What's more, it's free.", "choices": ["とても とおいです", "むりょうです", "いきませんでした"], "answer": 1, "explain": "それに needs another point of the same kind: being free is one more plus." },
+        { "type": "choice", "prompt": "むすめは うたが だいすきです。＿＿、おんがくの がっこうを えらびました。", "en": "My daughter loves singing. So she chose a music school.", "choices": ["それで", "でも", "たとえば"], "answer": 0, "explain": "Choosing the school is the result of loving singing." },
+        { "type": "input", "prompt": "あの せんせいは ねっしんです。＿＿、やさしいです。（besides）", "en": "That teacher is enthusiastic. Besides, they're kind.", "answer": "それに", "explain": "\"Besides\" is それに." },
+        { "type": "input", "prompt": "バスが きませんでした。＿＿、タクシーで きました。（so）", "en": "The bus didn't come. So I came by taxi.", "answer": "それで", "explain": "それで introduces the natural result." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "通", "meaning": "pass through, commute", "on": ["ツウ"], "kun": ["とおる", "とおす", "かよう"], "words": [
+      { "word": "通う", "kana": "かよう", "en": "to go regularly, to commute" },
+      { "word": "通る", "kana": "とおる", "en": "to pass through" },
+      { "word": "交通", "kana": "こうつう", "en": "traffic, transport" }
+    ] },
+    { "char": "番", "meaning": "number, turn", "on": ["バン"], "kun": [], "words": [
+      { "word": "番組", "kana": "ばんぐみ", "en": "TV or radio program" },
+      { "word": "番号", "kana": "ばんごう", "en": "number" },
+      { "word": "一番", "kana": "いちばん", "en": "number one, most" }
+    ] },
+    { "char": "組", "meaning": "group, put together", "on": ["ソ"], "kun": ["くむ", "くみ"], "words": [
+      { "word": "番組", "kana": "ばんぐみ", "en": "TV or radio program" },
+      { "word": "組", "kana": "くみ", "en": "class, group" }
+    ] },
+    { "char": "力", "meaning": "power, strength", "on": ["リョク", "リキ"], "kun": ["ちから"], "words": [
+      { "word": "力", "kana": "ちから", "en": "strength, power" },
+      { "word": "協力", "kana": "きょうりょく", "en": "cooperation" }
+    ] },
+    { "char": "心", "meaning": "heart, mind", "on": ["シン"], "kun": ["こころ"], "words": [
+      { "word": "心", "kana": "こころ", "en": "heart, mind" },
+      { "word": "熱心", "kana": "ねっしん", "en": "enthusiastic" },
+      { "word": "心配", "kana": "しんぱい", "en": "worry" }
+    ] },
+    { "char": "選", "meaning": "choose", "on": ["セン"], "kun": ["えらぶ"], "words": [
+      { "word": "選ぶ", "kana": "えらぶ", "en": "to choose" },
+      { "word": "選手", "kana": "せんしゅ", "en": "athlete, player" }
+    ] },
+    { "char": "色", "meaning": "color", "on": ["ショク", "シキ"], "kun": ["いろ"], "words": [
+      { "word": "色", "kana": "いろ", "en": "color" },
+      { "word": "景色", "kana": "けしき", "en": "scenery, view" },
+      { "word": "茶色", "kana": "ちゃいろ", "en": "brown" }
+    ] }
+  ]
+}

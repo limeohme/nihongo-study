@@ -1,0 +1,191 @@
+{
+  "lesson": 37,
+  "title": "Passive Sentences",
+  "vocab": [
+    { "id": "L37-V001", "kana": "さそいます", "kanji": "誘います", "en": "invite, ask (someone) to join", "pos": "verb1", "note": "ともだちを えいがに さそいます" },
+    { "id": "L37-V002", "kana": "しょうたいします", "kanji": "招待します", "en": "invite (formally, as a guest)", "pos": "verb3", "note": "パーティーに しょうたいします" },
+    { "id": "L37-V003", "kana": "たのみます", "kanji": "頼みます", "en": "ask (a favor), request", "pos": "verb1", "note": "ひとに しごとを たのみます" },
+    { "id": "L37-V004", "kana": "ぬすみます", "kanji": "盗みます", "en": "steal", "pos": "verb1" },
+    { "id": "L37-V005", "kana": "ふみます", "kanji": "踏みます", "en": "step on", "pos": "verb1" },
+    { "id": "L37-V006", "kana": "ひっぱります", "kanji": "引っ張ります", "en": "pull, tug", "pos": "verb1" },
+    { "id": "L37-V007", "kana": "よごします", "kanji": "汚します", "en": "make dirty", "pos": "verb1", "note": "transitive" },
+    { "id": "L37-V008", "kana": "たたきます", "en": "hit, knock", "pos": "verb1" },
+    { "id": "L37-V009", "kana": "おこないます", "kanji": "行います", "en": "hold, carry out", "pos": "verb1", "note": "more formal than します" },
+    { "id": "L37-V010", "kana": "ゆしゅつします", "kanji": "輸出します", "en": "export", "pos": "verb3" },
+    { "id": "L37-V011", "kana": "ゆにゅうします", "kanji": "輸入します", "en": "import", "pos": "verb3" },
+    { "id": "L37-V012", "kana": "ほんやくします", "kanji": "翻訳します", "en": "translate (writing)", "pos": "verb3" },
+    { "id": "L37-V013", "kana": "はつめいします", "kanji": "発明します", "en": "invent", "pos": "verb3" },
+    { "id": "L37-V014", "kana": "はっけんします", "kanji": "発見します", "en": "discover", "pos": "verb3" },
+    { "id": "L37-V015", "kana": "せっけいします", "kanji": "設計します", "en": "design, draw up plans", "pos": "verb3" },
+    { "id": "L37-V016", "kana": "こめ", "kanji": "米", "en": "rice (uncooked)", "pos": "noun" },
+    { "id": "L37-V017", "kana": "むぎ", "kanji": "麦", "en": "barley, wheat", "pos": "noun" },
+    { "id": "L37-V018", "kana": "せきゆ", "kanji": "石油", "en": "petroleum, oil", "pos": "noun" },
+    { "id": "L37-V019", "kana": "いし", "kanji": "石", "en": "stone", "pos": "noun" },
+    { "id": "L37-V020", "kana": "げんりょう", "kanji": "原料", "en": "raw material", "pos": "noun" },
+    { "id": "L37-V021", "kana": "ガソリン", "en": "gasoline", "pos": "noun" },
+    { "id": "L37-V022", "kana": "～せいき", "kanji": "～世紀", "en": "-th century", "pos": "counter" },
+    { "id": "L37-V023", "kana": "いせき", "kanji": "遺跡", "en": "ruins, archaeological site", "pos": "noun" },
+    { "id": "L37-V024", "kana": "どろぼう", "kanji": "泥棒", "en": "thief", "pos": "noun" },
+    { "id": "L37-V025", "kana": "けいかん", "kanji": "警官", "en": "police officer", "pos": "noun" },
+    { "id": "L37-V026", "kana": "かがくしゃ", "kanji": "科学者", "en": "scientist", "pos": "noun" },
+    { "id": "L37-V027", "kana": "けんちくか", "kanji": "建築家", "en": "architect", "pos": "noun" },
+    { "id": "L37-V028", "kana": "はつおん", "kanji": "発音", "en": "pronunciation", "pos": "noun" },
+    { "id": "L37-V029", "kana": "ぎじゅつ", "kanji": "技術", "en": "technology, technique", "pos": "noun" },
+    { "id": "L37-V030", "kana": "とち", "kanji": "土地", "en": "land", "pos": "noun" },
+    { "id": "L37-V031", "kana": "そうおん", "kanji": "騒音", "en": "noise (unpleasant)", "pos": "noun" },
+    { "id": "L37-V032", "kana": "ごうか", "kanji": "豪華", "en": "gorgeous, luxurious", "pos": "na-adj" },
+    { "id": "L37-V033", "kana": "きちょう", "kanji": "貴重", "en": "precious, valuable", "pos": "na-adj" },
+    { "id": "L37-V034", "kana": "～に よって", "en": "by (creator, discoverer)", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L37-G1",
+      "pattern": "Passive verb forms: ～れます / ～られます",
+      "meaning": "how to make “is done / gets done” forms",
+      "explanation": "Group I: change the い-row sound before ます to the あ-row and add れます (かきます → かかれます, よみます → よまれます). Verbs in ～います use わ: いいます → いわれます. Group II: replace ます with られます (ほめます → ほめられます). Group III: します → されます, きます → こられます. Every passive verb then conjugates as Group II (かかれる, かかれない, かかれて). In Group II and for きます the passive looks the same as the potential, so context decides.",
+      "examples": [
+        { "jp": "よく人に道を聞かれます。", "kana": "よく ひとに みちを きかれます。", "en": "I'm often asked for directions." },
+        { "jp": "この歌は今でも歌われています。", "kana": "この うたは いまでも うたわれて います。", "en": "This song is still sung even now." },
+        { "jp": "大切な会議が明日行われます。", "kana": "たいせつな かいぎが あした おこなわれます。", "en": "An important meeting will be held tomorrow." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "Make the passive form: かきます →", "en": "write → be written", "answer": "かかれます", "accepted": ["かかれる"], "explain": "Group I: き → か + れます." },
+        { "type": "input", "prompt": "Make the passive form: いいます →", "en": "say → be told", "answer": "いわれます", "accepted": ["いわれる"], "explain": "Verbs in ～います change い to わ, not あ." },
+        { "type": "input", "prompt": "Make the passive form: ほめます →", "en": "praise → be praised", "answer": "ほめられます", "accepted": ["ほめられる"], "explain": "Group II: drop ます and add られます." },
+        { "type": "input", "prompt": "Make the passive form: しょうたいします →", "en": "invite → be invited", "answer": "しょうたいされます", "accepted": ["しょうたいされる"], "explain": "Group III: します → されます." },
+        { "type": "input", "prompt": "Make the passive form: よびます →", "en": "call → be called", "answer": "よばれます", "accepted": ["よばれる"], "explain": "Group I: び → ば + れます." },
+        { "type": "choice", "prompt": "The passive form of きます（来ます） is ＿＿。", "en": "come → (someone) comes, affecting me", "choices": ["きられます", "こられます", "これます"], "answer": 1, "explain": "来ます is irregular: こられます." },
+        { "type": "choice", "prompt": "The passive form of ふみます is ＿＿。", "en": "step on → be stepped on", "choices": ["ふめます", "ふみられます", "ふまれます"], "answer": 2, "explain": "Group I: み → ま + れます. ふめます is the potential." },
+        { "type": "choice", "prompt": "The て-form of ぬすまれます is ＿＿。", "en": "being stolen (て-form)", "choices": ["ぬすまれて", "ぬすまれって", "ぬすまれんで"], "answer": 0, "explain": "Passive verbs conjugate as Group II, so just replace ます with て." }
+      ]
+    },
+    {
+      "id": "L37-G2",
+      "pattern": "N1（person）は N2（person）に V passive",
+      "meaning": "N1 is V-ed by N2",
+      "explanation": "Use this when someone does something directly to a person and you tell it from the receiver's side. せんせいが わたしを ほめました becomes わたしは せんせいに ほめられました: the receiver takes は and the doer takes に. The doer can also be an animal. わたしは is usually left out. Japanese prefers this viewpoint when the thing happened to you, where English often uses an active sentence.",
+      "examples": [
+        { "jp": "わたしは部長に会議室へ呼ばれました。", "kana": "わたしは ぶちょうに かいぎしつへ よばれました。", "en": "I was called to the meeting room by the department manager." },
+        { "jp": "妹は先生に発音を褒められました。", "kana": "いもうとは せんせいに はつおんを ほめられました。", "en": "My little sister was praised by her teacher for her pronunciation." },
+        { "jp": "木村さんにテニスに誘われました。", "kana": "きむらさんに テニスに さそわれました。", "en": "I was invited to play tennis by Kimura." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは かちょう＿＿ しかられました。", "en": "I was scolded by the section manager.", "choices": ["が", "に", "を"], "answer": 1, "explain": "In a passive sentence the doer is marked with に." },
+        { "type": "choice", "prompt": "わたしは リーさんの けっこんしきに ＿＿。", "en": "I was invited to Lee's wedding.", "choices": ["しょうたいされました", "しょうたいしました", "しょうたいして あげました"], "answer": 0, "explain": "I received the invitation, so the passive されました is needed." },
+        { "type": "choice", "prompt": "おとうとは いぬに ＿＿。", "en": "My little brother was bitten by a dog.", "choices": ["かみました", "かめました", "かまれました"], "answer": 2, "explain": "かみます → かまれます; the dog is the doer." },
+        { "type": "choice", "prompt": "わたしは キムさんに パーティーに ＿＿。", "en": "I was asked to a party by Kim.", "choices": ["さそわれました", "さそあれました", "さそいられました"], "answer": 0, "explain": "さそいます ends in います, so い becomes わ." },
+        { "type": "input", "prompt": "わたしは ははに かいものを ＿＿。（たのみます → past）", "en": "I was asked by my mother to do the shopping.", "answer": "たのまれました", "accepted": ["たのまれた"], "explain": "たのみます → たのまれます; past たのまれました." },
+        { "type": "input", "prompt": "こどもの とき、よく そふ＿＿ ほめられました。", "en": "As a child I was often praised by my grandfather.", "answer": "に", "explain": "The person who praised me takes に." }
+      ]
+    },
+    {
+      "id": "L37-G3",
+      "pattern": "N1（person）は N2 に N3 を V passive",
+      "meaning": "N1 has N3 V-ed by N2 (and is bothered by it)",
+      "explanation": "When someone does something to your belongings or part of your body, the person affected is the topic, not the object: わたしは だれかに かさを とられました. わたしの かさは とられました sounds unnatural here, because the focus is on how you suffered. The thing keeps を. This pattern normally carries a feeling of annoyance, so for welcome actions use ～て もらいました instead.",
+      "examples": [
+        { "jp": "わたしは子どもに眼鏡を壊されました。", "kana": "わたしは こどもに めがねを こわされました。", "en": "My child broke my glasses." },
+        { "jp": "兄は泥棒にカメラを盗まれました。", "kana": "あには どろぼうに カメラを ぬすまれました。", "en": "My older brother had his camera stolen by a thief." },
+        { "jp": "わたしは妹に日記を読まれました。", "kana": "わたしは いもうとに にっきを よまれました。", "en": "My little sister read my diary (and I didn't like it)." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは いぬに くつ＿＿ よごされました。", "en": "The dog got my shoes dirty.", "choices": ["に", "が", "を"], "answer": 2, "explain": "The affected belonging keeps を." },
+        { "type": "choice", "prompt": "わたしは でんしゃで だれかに あしを ＿＿。", "en": "Someone stepped on my foot on the train.", "choices": ["ふまれました", "ふみました", "ふんで もらいました"], "answer": 0, "explain": "It happened to me and bothered me, so use the passive." },
+        { "type": "choice", "prompt": "たなかさんに しごとを ＿＿。とても うれしかったです。", "en": "Tanaka helped me with my work. I was very happy.", "choices": ["てつだわれました", "てつだって もらいました", "てつだって あげました"], "answer": 1, "explain": "For a welcome action, use ～て もらいました, not the passive." },
+        { "type": "choice", "prompt": "わたしは ともだち＿＿ パソコンを こわされました。", "en": "A friend broke my computer.", "choices": ["を", "は", "へ", "に"], "answer": 3, "explain": "The person who did it is marked with に." },
+        { "type": "input", "prompt": "わたしは どろぼうに さいふを ＿＿。（とります → past）", "en": "I had my wallet taken by a thief.", "answer": "とられました", "accepted": ["とられた"], "explain": "とります → とられます; past とられました." },
+        { "type": "input", "prompt": "わたしは おとうとに ケーキを ＿＿。（たべます → past）", "en": "My little brother ate my cake.", "answer": "たべられました", "accepted": ["たべられた"], "explain": "たべます is Group II: たべられます; past たべられました." }
+      ]
+    },
+    {
+      "id": "L37-G4",
+      "pattern": "N（thing）が / は V passive",
+      "meaning": "N is V-ed (the doer isn't important)",
+      "explanation": "When you state a fact about a thing or event and the doer is unknown, obvious or unimportant, make the thing the subject of a passive verb. There is no feeling of annoyance here. It is common in news, history and descriptions: かいぎが おこなわれます. For a state that is generally true now, use ～れて います: この ほんは よく よまれて います.",
+      "examples": [
+        { "jp": "この寺は八百年前に建てられました。", "kana": "この てらは はっぴゃくねんまえに たてられました。", "en": "This temple was built 800 years ago." },
+        { "jp": "英語は世界中で話されています。", "kana": "えいごは せかいじゅうで はなされて います。", "en": "English is spoken all over the world." },
+        { "jp": "来週、新しいソフトが発表されます。", "kana": "らいしゅう、あたらしい ソフトが はっぴょうされます。", "en": "New software will be announced next week." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この くるまは いろいろな くにへ ＿＿ います。", "en": "This car is exported to many countries.", "choices": ["ゆしゅつして", "ゆしゅつされて", "ゆしゅつできて"], "answer": 1, "explain": "The car doesn't export anything; it is exported, so use the passive." },
+        { "type": "choice", "prompt": "マラソンの たいかいは まいとし １１がつに ＿＿。", "en": "The marathon is held every November.", "choices": ["おこないます", "おこなえます", "おこなわれます"], "answer": 2, "explain": "An event as subject takes the passive おこなわれます." },
+        { "type": "choice", "prompt": "この しょうせつは たくさんの ことばに ＿＿ います。", "en": "This novel has been translated into many languages.", "choices": ["ほんやくされて", "ほんやくして", "ほんやくさせて"], "answer": 0, "explain": "The novel receives the action: ほんやくされて います." },
+        { "type": "choice", "prompt": "らいねん、ここに あたらしい びょういん＿＿ たてられます。", "en": "A new hospital will be built here next year.", "choices": ["を", "が", "で"], "answer": 1, "explain": "The thing being built is the subject, so it takes が." },
+        { "type": "input", "prompt": "この ざっしは よく ＿＿ います。（よみます）", "en": "This magazine is widely read.", "answer": "よまれて", "explain": "よみます → よまれます → よまれて います." },
+        { "type": "input", "prompt": "この きょうかいは １００ねんまえに ＿＿。（たてます → past）", "en": "This church was built 100 years ago.", "answer": "たてられました", "accepted": ["たてられた"], "explain": "たてます is Group II: たてられます; past たてられました." }
+      ]
+    },
+    {
+      "id": "L37-G5",
+      "pattern": "N1 は N2（creator）に よって V passive",
+      "meaning": "N1 was created / discovered / designed by N2",
+      "explanation": "With verbs that bring something into the world or to light, such as かきます, つくります, はつめいします, はっけんします and せっけいします, the doer is marked with に よって instead of に. Plain に would be confusing, because に with these verbs can mean the receiver: ともだちに かきました is \"wrote to a friend\". The pattern is somewhat formal and suits facts about works and inventions.",
+      "examples": [
+        { "jp": "この美術館は有名な建築家によって設計されました。", "kana": "この びじゅつかんは ゆうめいな けんちくかに よって せっけいされました。", "en": "This art museum was designed by a famous architect." },
+        { "jp": "「坊っちゃん」は夏目漱石によって書かれました。", "kana": "ぼっちゃんは なつめ そうせきに よって かかれました。", "en": "\"Botchan\" was written by Natsume Soseki." },
+        { "jp": "この星は若い科学者によって発見されました。", "kana": "この ほしは わかい かがくしゃに よって はっけんされました。", "en": "This star was discovered by a young scientist." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "でんわは ベル＿＿ はつめいされました。", "en": "The telephone was invented by Bell.", "choices": ["に よって", "に ついて", "を"], "answer": 0, "explain": "With はつめいします the inventor takes に よって." },
+        { "type": "choice", "prompt": "この おんがくは モーツァルトに よって ＿＿。", "en": "This music was composed by Mozart.", "choices": ["つくりました", "つくれました", "つくられました"], "answer": 2, "explain": "The music is the topic, so the verb must be passive." },
+        { "type": "choice", "prompt": "この いせきは １９せいきに イギリスじん＿＿ はっけんされました。", "en": "These ruins were discovered by a British person in the 19th century.", "choices": ["が", "に よって", "から"], "answer": 1, "explain": "The discoverer is marked with に よって." },
+        { "type": "choice", "prompt": "わたしは ちち＿＿ しかられました。", "en": "I was scolded by my father.", "choices": ["に", "を", "が"], "answer": 0, "explain": "Nothing is created here, so the ordinary に marks the doer." },
+        { "type": "input", "prompt": "この ビルは わかい けんちくかに よって ＿＿。（せっけいします → past）", "en": "This building was designed by a young architect.", "answer": "せっけいされました", "accepted": ["せっけいされた"], "explain": "せっけいします → せっけいされます; past されました." },
+        { "type": "input", "prompt": "この えは ピカソに よって ＿＿。（かきます → past）", "en": "This picture was painted by Picasso.", "answer": "かかれました", "accepted": ["かかれた"], "explain": "かきます → かかれます; past かかれました." }
+      ]
+    },
+    {
+      "id": "L37-G6",
+      "pattern": "N から / N で つくられます",
+      "meaning": "be made from / be made of N",
+      "explanation": "Both name what something is made of. Use から when the raw material has changed and you can't see it in the product: ワインは ぶどうから つくられます. Use で when the material is still recognizable: この いすは きで つくられて います. The same choice applies in active sentences with つくります.",
+      "examples": [
+        { "jp": "日本のお酒は米から造られます。", "kana": "にほんの おさけは こめから つくられます。", "en": "Japanese sake is made from rice." },
+        { "jp": "この橋は石で造られています。", "kana": "この はしは いしで つくられて います。", "en": "This bridge is made of stone." },
+        { "jp": "チーズは牛乳から作られます。", "kana": "チーズは ぎゅうにゅうから つくられます。", "en": "Cheese is made from milk." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ビールは むぎ＿＿ つくられます。", "en": "Beer is made from barley.", "choices": ["で", "から", "に"], "answer": 1, "explain": "You can't see the barley in beer, so use から." },
+        { "type": "choice", "prompt": "この はこは かみ＿＿ つくられて います。", "en": "This box is made of paper.", "choices": ["で", "から", "を"], "answer": 0, "explain": "You can still see that it is paper, so use で." },
+        { "type": "choice", "prompt": "ガソリンは せきゆから ＿＿。", "en": "Gasoline is made from petroleum.", "choices": ["つくります", "つくれます", "つくられます"], "answer": 2, "explain": "Gasoline is the thing made, so the verb is passive." },
+        { "type": "choice", "prompt": "むかしの うちは き＿＿ つくられて いました。", "en": "Houses in the past were made of wood.", "choices": ["に", "まで", "で"], "answer": 2, "explain": "Wood is visible in the finished house, so use で." },
+        { "type": "input", "prompt": "パンは こむぎ＿＿ つくられます。（こむぎ = wheat）", "en": "Bread is made from wheat.", "answer": "から", "explain": "Wheat changes completely when it becomes bread, so use から." },
+        { "type": "input", "prompt": "この テーブルは いし＿＿ つくられて います。", "en": "This table is made of stone.", "answer": "で", "explain": "The stone is still recognizable, so use で." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "発", "meaning": "emit, start, reveal", "on": ["ハツ", "ホツ"], "kun": [], "words": [
+      { "word": "発明", "kana": "はつめい", "en": "invention" },
+      { "word": "発見", "kana": "はっけん", "en": "discovery" },
+      { "word": "発音", "kana": "はつおん", "en": "pronunciation" }
+    ] },
+    { "char": "招", "meaning": "invite, beckon", "on": ["ショウ"], "kun": ["まねく"], "words": [
+      { "word": "招待", "kana": "しょうたい", "en": "invitation" },
+      { "word": "招く", "kana": "まねく", "en": "to invite, to beckon" }
+    ] },
+    { "char": "輸", "meaning": "transport", "on": ["ユ"], "kun": [], "words": [
+      { "word": "輸出", "kana": "ゆしゅつ", "en": "export" },
+      { "word": "輸入", "kana": "ゆにゅう", "en": "import" }
+    ] },
+    { "char": "米", "meaning": "rice; America", "on": ["ベイ", "マイ"], "kun": ["こめ"], "words": [
+      { "word": "米", "kana": "こめ", "en": "rice (uncooked)" },
+      { "word": "新米", "kana": "しんまい", "en": "new rice; beginner" },
+      { "word": "米国", "kana": "べいこく", "en": "the United States" }
+    ] },
+    { "char": "石", "meaning": "stone", "on": ["セキ", "シャク"], "kun": ["いし"], "words": [
+      { "word": "石", "kana": "いし", "en": "stone" },
+      { "word": "石油", "kana": "せきゆ", "en": "petroleum" }
+    ] },
+    { "char": "世", "meaning": "world, generation", "on": ["セ", "セイ"], "kun": ["よ"], "words": [
+      { "word": "世界", "kana": "せかい", "en": "world" },
+      { "word": "世紀", "kana": "せいき", "en": "century" },
+      { "word": "世話", "kana": "せわ", "en": "care, looking after" }
+    ] },
+    { "char": "界", "meaning": "world, boundary", "on": ["カイ"], "kun": [], "words": [
+      { "word": "世界", "kana": "せかい", "en": "world" },
+      { "word": "世界中", "kana": "せかいじゅう", "en": "all over the world" }
+    ] }
+  ]
+}

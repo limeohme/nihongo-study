@@ -1,0 +1,209 @@
+{
+  "lesson": 21,
+  "title": "Opinions and Quoting",
+  "vocab": [
+    { "id": "L21-V001", "kana": "おもいます", "kanji": "思います", "en": "think", "pos": "verb1" },
+    { "id": "L21-V002", "kana": "いいます", "kanji": "言います", "en": "say", "pos": "verb1" },
+    { "id": "L21-V003", "kana": "かちます", "kanji": "勝ちます", "en": "win", "pos": "verb1" },
+    { "id": "L21-V004", "kana": "まけます", "kanji": "負けます", "en": "lose (a match)", "pos": "verb2" },
+    { "id": "L21-V005", "kana": "あります", "en": "(an event) take place, be held", "pos": "verb1", "note": "おまつりが あります — events use で for the place" },
+    { "id": "L21-V006", "kana": "やくに たちます", "kanji": "役に 立ちます", "en": "be useful", "pos": "verb1" },
+    { "id": "L21-V007", "kana": "うごきます", "kanji": "動きます", "en": "move; (machine) work", "pos": "verb1" },
+    { "id": "L21-V008", "kana": "やめます", "kanji": "辞めます", "en": "quit (a job, school)", "pos": "verb2" },
+    { "id": "L21-V009", "kana": "きを つけます", "kanji": "気を つけます", "en": "be careful, pay attention", "pos": "verb2" },
+    { "id": "L21-V010", "kana": "りゅうがくします", "kanji": "留学します", "en": "study abroad", "pos": "verb3" },
+    { "id": "L21-V011", "kana": "むだ", "kanji": "無駄", "en": "wasteful, useless", "pos": "na-adj" },
+    { "id": "L21-V012", "kana": "ふべん", "kanji": "不便", "en": "inconvenient", "pos": "na-adj" },
+    { "id": "L21-V013", "kana": "すごい", "en": "amazing, awesome", "pos": "i-adj" },
+    { "id": "L21-V014", "kana": "ほんとう", "kanji": "本当", "en": "truth, true", "pos": "noun" },
+    { "id": "L21-V015", "kana": "うそ", "en": "lie", "pos": "noun" },
+    { "id": "L21-V016", "kana": "じどうしゃ", "kanji": "自動車", "en": "car, automobile", "pos": "noun" },
+    { "id": "L21-V017", "kana": "こうつう", "kanji": "交通", "en": "traffic, transport", "pos": "noun" },
+    { "id": "L21-V018", "kana": "ぶっか", "kanji": "物価", "en": "(consumer) prices", "pos": "noun" },
+    { "id": "L21-V019", "kana": "ほうそう", "kanji": "放送", "en": "broadcast", "pos": "noun" },
+    { "id": "L21-V020", "kana": "ニュース", "en": "news", "pos": "noun" },
+    { "id": "L21-V021", "kana": "アニメ", "en": "anime, animation", "pos": "noun" },
+    { "id": "L21-V022", "kana": "マンガ", "en": "manga, comics", "pos": "noun" },
+    { "id": "L21-V023", "kana": "デザイン", "en": "design", "pos": "noun" },
+    { "id": "L21-V024", "kana": "ゆめ", "kanji": "夢", "en": "dream", "pos": "noun" },
+    { "id": "L21-V025", "kana": "てんさい", "kanji": "天才", "en": "genius", "pos": "noun" },
+    { "id": "L21-V026", "kana": "しあい", "kanji": "試合", "en": "match, game", "pos": "noun" },
+    { "id": "L21-V027", "kana": "いけん", "kanji": "意見", "en": "opinion", "pos": "noun" },
+    { "id": "L21-V028", "kana": "はなし", "kanji": "話", "en": "talk, speech, story", "pos": "noun" },
+    { "id": "L21-V029", "kana": "ちきゅう", "kanji": "地球", "en": "the earth", "pos": "noun" },
+    { "id": "L21-V030", "kana": "つき", "kanji": "月", "en": "the moon", "pos": "noun" },
+    { "id": "L21-V031", "kana": "おまつり", "kanji": "お祭り", "en": "festival", "pos": "noun" },
+    { "id": "L21-V032", "kana": "さいきん", "kanji": "最近", "en": "recently, these days", "pos": "adverb" },
+    { "id": "L21-V033", "kana": "たぶん", "kanji": "多分", "en": "probably, maybe", "pos": "adverb" },
+    { "id": "L21-V034", "kana": "きっと", "en": "surely, certainly", "pos": "adverb" },
+    { "id": "L21-V035", "kana": "ほんとうに", "kanji": "本当に", "en": "really", "pos": "adverb" },
+    { "id": "L21-V036", "kana": "そんなに", "en": "(not) that much", "pos": "adverb", "note": "used with a negative" },
+    { "id": "L21-V037", "kana": "もちろん", "en": "of course", "pos": "adverb" },
+    { "id": "L21-V038", "kana": "～に ついて", "en": "about, concerning ～", "pos": "expression" },
+    { "id": "L21-V039", "kana": "しかたが ありません", "kanji": "仕方が ありません", "en": "it can't be helped", "pos": "expression" },
+    { "id": "L21-V040", "kana": "しばらくですね", "en": "long time no see", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L21-G1",
+      "pattern": "plain form と おもいます",
+      "meaning": "I think (that) ～ — giving an opinion or a guess",
+      "explanation": "Put a plain-form sentence before と おもいます to say what you think or guess. Verbs and い-adjectives go in plain form as they are (ふる, ふらない, ふった, おいしい). Nouns and な-adjectives need だ: せんせいだと おもいます, しずかだと おもいます. A common mistake is putting です or ます before と — it must be plain form. To say you think something is NOT so, usually negate the clause: いかないと おもいます.",
+      "examples": [
+        { "jp": "あしたは雨が降ると思います。", "kana": "あしたは あめが ふると おもいます。", "en": "I think it will rain tomorrow." },
+        { "jp": "山田さんはもう家へ帰ったと思います。", "kana": "やまださんは もう うちへ かえったと おもいます。", "en": "I think Mr. Yamada has already gone home." },
+        { "jp": "このマンガはあまりおもしろくないと思います。", "kana": "この マンガは あまり おもしろくないと おもいます。", "en": "I don't think this manga is very interesting." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "あの ひとは せんせい＿＿と おもいます。", "en": "I think that person is a teacher.", "choices": ["だ", "です", "の", "な"], "answer": 0, "explain": "Nouns take だ before と おもいます; です is not allowed here." },
+        { "type": "choice", "prompt": "あの こうえんは しずか＿＿と おもいます。", "en": "I think that park is quiet.", "choices": ["な", "だ", "の"], "answer": 1, "explain": "な-adjectives also take だ in the plain form: しずかだ." },
+        { "type": "choice", "prompt": "ミラーさんは もう かえった＿＿ おもいます。", "en": "I think Mr. Miller has already gone home.", "choices": ["を", "に", "と"], "answer": 2, "explain": "The content of what you think is marked with と." },
+        { "type": "choice", "prompt": "あしたは たぶん ゆきが ＿＿と おもいます。", "en": "I think it will probably snow tomorrow.", "choices": ["ふります", "ふって", "ふる"], "answer": 2, "explain": "Use the plain dictionary form ふる, not the ます-form." },
+        { "type": "input", "prompt": "かれは パーティーに ＿＿と おもいます。（いきません）", "en": "I don't think he will go to the party.", "answer": "いかない", "explain": "The plain negative of いきます is いかない." },
+        { "type": "input", "prompt": "この ケーキは ＿＿と おもいます。（おいしいです）", "en": "I think this cake is tasty.", "answer": "おいしい", "explain": "い-adjectives drop です and go straight before と." }
+      ]
+    },
+    {
+      "id": "L21-G2",
+      "pattern": "N に ついて どう おもいますか",
+      "meaning": "What do you think about N?",
+      "explanation": "～に ついて means \"about\" or \"concerning\". Ask for someone's opinion with N に ついて どう おもいますか — the question word is どう (how), not なに. Answer with a plain form + と おもいます. To agree, say わたしも そう おもいます; to disagree, わたしは そう おもいません.",
+      "examples": [
+        { "jp": "日本のアニメについてどう思いますか。", "kana": "にほんの アニメに ついて どう おもいますか。", "en": "What do you think about Japanese anime?" },
+        { "jp": "新しい駅についてどう思いますか。とても便利だと思います。", "kana": "あたらしい えきに ついて どう おもいますか。とても べんりだと おもいます。", "en": "What do you think about the new station? — I think it's very convenient." },
+        { "jp": "わたしはそう思いません。", "kana": "わたしは そう おもいません。", "en": "I don't think so." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "さいきんの ニュースに ＿＿ どう おもいますか。", "en": "What do you think about recent news?", "choices": ["とって", "ついて", "つけて"], "answer": 1, "explain": "\"About N\" is N に ついて." },
+        { "type": "choice", "prompt": "その いけんに ついて ＿＿ おもいますか。", "en": "What do you think about that opinion?", "choices": ["なに", "どれ", "どう"], "answer": 2, "explain": "Asking for an opinion uses どう おもいますか, not なにを おもいますか." },
+        { "type": "choice", "prompt": "とても きれいな まちだと おもいます。わたしも ＿＿ おもいます。", "en": "I think it's a very pretty town. — I think so too.", "choices": ["そう", "それ", "あれ"], "answer": 0, "explain": "\"I think so\" is そう おもいます." },
+        { "type": "choice", "prompt": "しけんに ついて どう おもいますか。ちょっと ＿＿と おもいます。", "en": "What do you think about the exam? — I think it's a bit difficult.", "choices": ["むずかしくて", "むずかしいだ", "むずかしいです", "むずかしい"], "answer": 3, "explain": "い-adjectives go before と in plain form with no だ or です." },
+        { "type": "input", "prompt": "にほんの こうつうに ついて ＿＿ おもいますか。", "en": "What do you think about transport in Japan?", "answer": "どう", "explain": "The opinion question word is どう." },
+        { "type": "input", "prompt": "この いけんに ついて どう おもいますか。わたしは ＿＿ おもいません。", "en": "What do you think of this opinion? — I don't think so.", "answer": "そう", "explain": "そう おもいません means \"I don't think so\"." }
+      ]
+    },
+    {
+      "id": "L21-G3",
+      "pattern": "「quote」と いいます ／ plain form と いいます",
+      "meaning": "say ～ (direct and indirect quotation)",
+      "explanation": "To report words exactly, put them in 「 」 and add と いいます. To report the content in your own words (indirect speech), use a plain-form sentence + と いいます, with no brackets. The speaker is marked with は or が and the listener with に. Use the past いいました when reporting what someone said.",
+      "examples": [
+        { "jp": "寝る前に「おやすみなさい」と言います。", "kana": "ねる まえに おやすみなさいと いいます。", "en": "Before going to bed, we say \"Good night\"." },
+        { "jp": "田中さんはあした休むと言いました。", "kana": "たなかさんは あした やすむと いいました。", "en": "Ms. Tanaka said she will take tomorrow off." },
+        { "jp": "先生は来週テストがあると言いました。", "kana": "せんせいは らいしゅう テストが あると いいました。", "en": "The teacher said there will be a test next week." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ごはんを たべる まえに 「いただきます」＿＿ いいます。", "en": "Before eating we say \"itadakimasu\".", "choices": ["を", "と", "に"], "answer": 1, "explain": "A quotation is marked with と." },
+        { "type": "choice", "prompt": "やまださんは あした こない＿＿ いいました。", "en": "Mr. Yamada said he won't come tomorrow.", "choices": ["と", "が", "で"], "answer": 0, "explain": "Indirect speech: plain form + と いいました." },
+        { "type": "choice", "prompt": "ミラーさんは わたし＿＿ 「ありがとう」と いいました。", "en": "Mr. Miller said \"Thank you\" to me.", "choices": ["を", "で", "に"], "answer": 2, "explain": "The person spoken to is marked with に." },
+        { "type": "choice", "prompt": "\"Thank you\" は にほんごで ＿＿ いいますか。", "en": "How do you say \"Thank you\" in Japanese?", "choices": ["なにが", "なんと", "どこで"], "answer": 1, "explain": "\"What do you call / say\" is なんと いいますか." },
+        { "type": "input", "prompt": "たなかさんは ＿＿と いいました。（つかれました）", "en": "Ms. Tanaka said she was tired.", "answer": "つかれた", "explain": "Indirect speech uses the plain past つかれた." },
+        { "type": "input", "prompt": "かいしゃの ひとは あしたは やすみ＿＿と いいました。", "en": "The person from the company said tomorrow is a day off.", "answer": "だ", "explain": "A noun in indirect speech needs だ before と." }
+      ]
+    },
+    {
+      "id": "L21-G4",
+      "pattern": "plain form ＋ でしょう？",
+      "meaning": "～, right? — checking that the listener agrees",
+      "explanation": "Say a plain-form sentence and add でしょう？ with a rising tone to mean \"…, right?\" or \"…, don't you think?\". You expect the listener to agree. Verbs and い-adjectives stay as they are (いくでしょう？, おいしいでしょう？). Nouns and な-adjectives drop だ: がくせいでしょう？, しずかでしょう？ — never だでしょう.",
+      "examples": [
+        { "jp": "あしたのパーティーに行くでしょう？", "kana": "あしたの パーティーに いくでしょう？", "en": "You're going to tomorrow's party, right?" },
+        { "jp": "この店のラーメン、おいしいでしょう？", "kana": "この みせの ラーメン、おいしいでしょう？", "en": "This shop's ramen is good, isn't it?" },
+        { "jp": "京都は暑かったでしょう？", "kana": "きょうとは あつかったでしょう？", "en": "Kyoto was hot, wasn't it?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この こうえん、しずか＿＿？", "en": "This park is quiet, isn't it?", "choices": ["だでしょう", "なでしょう", "でしょう"], "answer": 2, "explain": "な-adjectives drop だ before でしょう." },
+        { "type": "choice", "prompt": "カリナさんは がくせい＿＿？", "en": "Karina is a student, right?", "choices": ["でしょう", "だでしょう", "のでしょう"], "answer": 0, "explain": "Nouns also attach でしょう directly without だ." },
+        { "type": "choice", "prompt": "きのうの しあい、＿＿でしょう？", "en": "Yesterday's match was amazing, wasn't it?", "choices": ["すごい", "すごかった", "すごくて"], "answer": 1, "explain": "It was yesterday, so use the plain past すごかった." },
+        { "type": "choice", "prompt": "あなたも あした ＿＿でしょう？", "en": "You're going tomorrow too, right?", "choices": ["いって", "いきます", "いく"], "answer": 2, "explain": "でしょう follows the plain dictionary form." },
+        { "type": "input", "prompt": "この りょうり、＿＿でしょう？（からいです）", "en": "This dish is spicy, isn't it?", "answer": "からい", "explain": "い-adjectives drop です before でしょう." },
+        { "type": "input", "prompt": "あの ひと、ゆうめいな かしゅ＿＿？", "en": "That person is a famous singer, right?", "answer": "でしょう", "explain": "Noun + でしょう？ seeks agreement." }
+      ]
+    },
+    {
+      "id": "L21-G5",
+      "pattern": "N1（place）で N2（event）が あります",
+      "meaning": "an event takes place at N1",
+      "explanation": "あります can also mean that an event such as a party, match or festival \"takes place\". With this meaning the place is marked with で, not に. Compare: こうえんに いけが あります (there is a pond in the park — existence) vs こうえんで おまつりが あります (a festival is held in the park — event). The event itself is marked with が.",
+      "examples": [
+        { "jp": "土曜日に公園でお祭りがあります。", "kana": "どようびに こうえんで おまつりが あります。", "en": "There's a festival in the park on Saturday." },
+        { "jp": "来週大学でサッカーの試合があります。", "kana": "らいしゅう だいがくで サッカーの しあいが あります。", "en": "There's a soccer match at the university next week." },
+        { "jp": "会議はどこでありますか。", "kana": "かいぎは どこで ありますか。", "en": "Where is the meeting being held?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "たいいくかんで バスケットボールの しあい＿＿ あります。", "en": "There is a basketball game in the gym.", "choices": ["を", "が", "に"], "answer": 1, "explain": "The event is the subject of あります, marked with が." },
+        { "type": "choice", "prompt": "ホテル＿＿ パーティーが あります。", "en": "There is a party at the hotel.", "choices": ["に", "を", "で"], "answer": 2, "explain": "An event's location takes で." },
+        { "type": "choice", "prompt": "こうえん＿＿ いけが あります。", "en": "There is a pond in the park.", "choices": ["に", "で", "を"], "answer": 0, "explain": "A pond is a thing that exists, not an event, so the place takes に." },
+        { "type": "choice", "prompt": "あした どこで かいぎが ＿＿か。", "en": "Where is the meeting tomorrow?", "choices": ["します", "います", "あります"], "answer": 2, "explain": "With が, an event \"takes place\" with あります." },
+        { "type": "input", "prompt": "とうきょう＿＿ オリンピックが ありました。", "en": "The Olympics were held in Tokyo.", "answer": "で", "explain": "Events take place で a location." },
+        { "type": "input", "prompt": "こんばん たいしかんで パーティー＿＿ あります。", "en": "There's a party at the embassy tonight.", "answer": "が", "explain": "The event is marked with が." }
+      ]
+    },
+    {
+      "id": "L21-G6",
+      "pattern": "N でも V（ませんか／ましょう）",
+      "meaning": "V N or something — a soft, casual suggestion",
+      "explanation": "Adding でも after a noun in an invitation softens it: \"How about some tea or something?\". It shows the noun is just one example and the listener is free to choose. でも replaces が or を (おちゃを → おちゃでも). It is used with ～ませんか, ～ましょう and ～ましょうか.",
+      "examples": [
+        { "jp": "ちょっとコーヒーでも飲みませんか。", "kana": "ちょっと コーヒーでも のみませんか。", "en": "Shall we grab a coffee or something?" },
+        { "jp": "日曜日、映画でも見に行きませんか。", "kana": "にちようび、えいがでも みに いきませんか。", "en": "How about going to see a movie or something on Sunday?" },
+        { "jp": "疲れましたね。お茶でも飲みましょう。", "kana": "つかれましたね。おちゃでも のみましょう。", "en": "We're tired, aren't we? Let's have some tea or something." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ひまですね。テレビ＿＿ みましょうか。", "en": "We're bored, huh. Shall we watch TV or something?", "choices": ["だけ", "でも", "にも"], "answer": 1, "explain": "でも makes a soft suggestion, replacing を." },
+        { "type": "choice", "prompt": "あついですね。アイスクリームでも ＿＿。", "en": "It's hot, isn't it? How about some ice cream or something?", "choices": ["たべませんか", "たべません", "たべました"], "answer": 0, "explain": "でも is used with invitations such as ～ませんか." },
+        { "type": "choice", "prompt": "ごはんの あとで、さんぽ＿＿ しませんか。", "en": "After the meal, shall we take a walk or something?", "choices": ["が", "に", "でも"], "answer": 2, "explain": "でも replaces を in さんぽを します to soften the invitation." },
+        { "type": "choice", "prompt": "しばらくですね。ビールでも ＿＿。", "en": "Long time no see! Let's have a beer or something.", "choices": ["のみます", "のみましょう", "のんで います"], "answer": 1, "explain": "でも goes with suggestion forms like ～ましょう." },
+        { "type": "input", "prompt": "つかれましたね。おちゃ＿＿ のみませんか。", "en": "We're tired. Shall we have some tea or something?", "answer": "でも", "explain": "N でも ～ませんか is a light invitation." },
+        { "type": "input", "prompt": "あめですから、うちで えいが＿＿ みましょう。", "en": "It's raining, so let's watch a movie or something at home.", "answer": "でも", "explain": "でも replaces を to make the suggestion casual." }
+      ]
+    },
+    {
+      "id": "L21-G7",
+      "pattern": "V-ないと。",
+      "meaning": "I have to V (casual, sentence trails off)",
+      "explanation": "In casual speech, V-ないと at the end of a sentence means \"I've got to V\". It is a shortened form of V-なければ なりません／いけません from Lesson 17, with the ending left out. Make it from the ない-form: いく → いかない → いかないと. Use it with friends or when talking to yourself, not in formal situations.",
+      "examples": [
+        { "jp": "もう9時だ。そろそろ帰らないと。", "kana": "もう くじだ。そろそろ かえらないと。", "en": "It's already nine. I need to head home soon." },
+        { "jp": "あしたは試験だから、勉強しないと。", "kana": "あしたは しけんだから、べんきょうしないと。", "en": "There's an exam tomorrow, so I've got to study." },
+        { "jp": "かぜをひいたから、薬を飲まないと。", "kana": "かぜを ひいたから、くすりを のまないと。", "en": "I caught a cold, so I'd better take some medicine." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "もう おそいから、＿＿ないと。", "en": "It's late, so I have to go to bed.", "choices": ["ねら", "ねな", "ね"], "answer": 2, "explain": "ねる is a group II verb: ね + ない → ねないと." },
+        { "type": "choice", "prompt": "あ、でんしゃが くる。＿＿ないと。", "en": "Oh, the train's coming. I have to hurry.", "choices": ["いそが", "いそぎ", "いそげ"], "answer": 0, "explain": "Group I いそぐ → いそがない." },
+        { "type": "choice", "prompt": "レポート、あしたまでに ＿＿ないと。", "en": "I have to hand in the report by tomorrow.", "choices": ["だす", "ださ", "だし"], "answer": 1, "explain": "だす → ださない → ださないと." },
+        { "type": "choice", "prompt": "はやく いか＿＿。", "en": "I have to go quickly.", "choices": ["なくても いい", "ないと", "ません"], "answer": 1, "explain": "V-ないと expresses obligation casually." },
+        { "type": "input", "prompt": "あしたは テストだから、べんきょう＿＿。（I must study）", "en": "There's a test tomorrow, so I must study.", "answer": "しないと", "explain": "します → しない → しないと." },
+        { "type": "input", "prompt": "あたまが いたいから、くすりを ＿＿と。（のみます）", "en": "My head hurts, so I have to take medicine.", "answer": "のまない", "explain": "のむ → のまない; add と for casual \"must\"." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "思", "meaning": "think", "on": ["シ"], "kun": ["おも(う)"], "words": [
+      { "word": "思う", "kana": "おもう", "en": "to think" },
+      { "word": "思い出", "kana": "おもいで", "en": "memory" }
+    ] },
+    { "char": "言", "meaning": "say, word", "on": ["ゲン", "ゴン"], "kun": ["い(う)", "こと"], "words": [
+      { "word": "言う", "kana": "いう", "en": "to say" },
+      { "word": "言葉", "kana": "ことば", "en": "word, language" },
+      { "word": "伝言", "kana": "でんごん", "en": "message" }
+    ] },
+    { "char": "勝", "meaning": "win", "on": ["ショウ"], "kun": ["か(つ)"], "words": [
+      { "word": "勝つ", "kana": "かつ", "en": "to win" },
+      { "word": "勝負", "kana": "しょうぶ", "en": "contest, match" }
+    ] },
+    { "char": "負", "meaning": "lose, bear", "on": ["フ"], "kun": ["ま(ける)", "お(う)"], "words": [
+      { "word": "負ける", "kana": "まける", "en": "to lose" },
+      { "word": "勝負", "kana": "しょうぶ", "en": "contest, match" }
+    ] },
+    { "char": "動", "meaning": "move", "on": ["ドウ"], "kun": ["うご(く)"], "words": [
+      { "word": "動く", "kana": "うごく", "en": "to move, to work" },
+      { "word": "自動車", "kana": "じどうしゃ", "en": "car" },
+      { "word": "運動", "kana": "うんどう", "en": "exercise" }
+    ] },
+    { "char": "試", "meaning": "test, try", "on": ["シ"], "kun": ["ため(す)", "こころ(みる)"], "words": [
+      { "word": "試合", "kana": "しあい", "en": "match, game" },
+      { "word": "試験", "kana": "しけん", "en": "exam" }
+    ] }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "lesson": 40,
+  "title": "Finding Out and Trying",
+  "vocab": [
+    { "id": "L40-V001", "kana": "かぞえます", "kanji": "数えます", "en": "count", "pos": "verb2" },
+    { "id": "L40-V002", "kana": "はかります", "kanji": "測ります", "en": "measure", "pos": "verb1", "note": "for weight: 量ります" },
+    { "id": "L40-V003", "kana": "たしかめます", "kanji": "確かめます", "en": "check, make sure", "pos": "verb2" },
+    { "id": "L40-V004", "kana": "あいます", "kanji": "合います", "en": "fit, match", "pos": "verb1", "note": "サイズが あいます; different from 会います (meet)" },
+    { "id": "L40-V005", "kana": "しゅっぱつします", "kanji": "出発します", "en": "depart", "pos": "verb3" },
+    { "id": "L40-V006", "kana": "とうちゃくします", "kanji": "到着します", "en": "arrive", "pos": "verb3", "note": "more formal than つきます" },
+    { "id": "L40-V007", "kana": "よいます", "kanji": "酔います", "en": "get drunk; get motion sick", "pos": "verb1" },
+    { "id": "L40-V008", "kana": "うまく いきます", "en": "go well", "pos": "verb1" },
+    { "id": "L40-V009", "kana": "くらべます", "kanji": "比べます", "en": "compare", "pos": "verb2" },
+    { "id": "L40-V010", "kana": "ひつよう", "kanji": "必要", "en": "necessary", "pos": "na-adj" },
+    { "id": "L40-V011", "kana": "へん", "kanji": "変", "en": "strange, odd", "pos": "na-adj" },
+    { "id": "L40-V012", "kana": "しあわせ", "kanji": "幸せ", "en": "happy, fortunate", "pos": "na-adj" },
+    { "id": "L40-V013", "kana": "うちゅう", "kanji": "宇宙", "en": "space, universe", "pos": "noun" },
+    { "id": "L40-V014", "kana": "うちゅうひこうし", "kanji": "宇宙飛行士", "en": "astronaut", "pos": "noun" },
+    { "id": "L40-V015", "kana": "ロケット", "en": "rocket", "pos": "noun" },
+    { "id": "L40-V016", "kana": "きょり", "kanji": "距離", "en": "distance", "pos": "noun" },
+    { "id": "L40-V017", "kana": "にんずう", "kanji": "人数", "en": "number of people", "pos": "noun" },
+    { "id": "L40-V018", "kana": "すうじ", "kanji": "数字", "en": "numeral, figure", "pos": "noun" },
+    { "id": "L40-V019", "kana": "けっか", "kanji": "結果", "en": "result", "pos": "noun" },
+    { "id": "L40-V020", "kana": "はば", "kanji": "幅", "en": "width", "pos": "noun" },
+    { "id": "L40-V021", "kana": "ようす", "kanji": "様子", "en": "state, how someone is doing", "pos": "noun" },
+    { "id": "L40-V022", "kana": "じけん", "kanji": "事件", "en": "incident, case", "pos": "noun" },
+    { "id": "L40-V023", "kana": "きず", "kanji": "傷", "en": "scratch, wound, flaw", "pos": "noun" },
+    { "id": "L40-V024", "kana": "おもて", "kanji": "表", "en": "front side", "pos": "noun" },
+    { "id": "L40-V025", "kana": "うら", "kanji": "裏", "en": "back side, reverse", "pos": "noun" },
+    { "id": "L40-V026", "kana": "まちがい", "en": "mistake", "pos": "noun" },
+    { "id": "L40-V027", "kana": "マラソン", "en": "marathon", "pos": "noun" },
+    { "id": "L40-V028", "kana": "コンテスト", "en": "contest", "pos": "noun" },
+    { "id": "L40-V029", "kana": "ぼうねんかい", "kanji": "忘年会", "en": "year-end party", "pos": "noun" },
+    { "id": "L40-V030", "kana": "にじかい", "kanji": "二次会", "en": "after-party", "pos": "noun" },
+    { "id": "L40-V031", "kana": "～びん", "kanji": "～便", "en": "flight -", "pos": "counter" },
+    { "id": "L40-V032", "kana": "～センチ", "en": "- centimeters", "pos": "counter" },
+    { "id": "L40-V033", "kana": "じっけん", "kanji": "実験", "en": "experiment", "pos": "noun" },
+    { "id": "L40-V034", "kana": "どうしても", "en": "no matter what, at any cost", "pos": "adverb" }
+  ],
+  "grammar": [
+    {
+      "id": "L40-G1",
+      "pattern": "question word + plain form か、～",
+      "meaning": "(know, ask, check) who / what / when ...",
+      "explanation": "To put a question containing a question word inside a longer sentence, change it to the plain form and add か: いつ しゅっぱつしますか → いつ しゅっぱつするか、しりません. After nouns and な-adjectives, drop だ: どこが でぐちか, なにが ひつようか. The main verb is typically しりません, わかりません, おしえて ください, しらべます or わすれました. Don't keep ます or です before the か.",
+      "examples": [
+        { "jp": "飛行機が何時に到着するか、調べてください。", "kana": "ひこうきが なんじに とうちゃくするか、しらべて ください。", "en": "Please find out what time the plane arrives." },
+        { "jp": "鍵をどこに置いたか、思い出せません。", "kana": "かぎを どこに おいたか、おもいだせません。", "en": "I can't remember where I put the key." },
+        { "jp": "だれがいちばん上手か、みんなで決めます。", "kana": "だれが いちばん じょうずか、みんなで きめます。", "en": "We'll all decide who is the best." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "かいぎが なんじに ＿＿、しって いますか。", "en": "Do you know what time the meeting ends?", "choices": ["おわりますが", "おわるか", "おわるのか どうか"], "answer": 1, "explain": "With a question word, use plain form + か. どうか isn't added." },
+        { "type": "choice", "prompt": "にんずうが なんにん＿＿、かぞえて ください。", "en": "Please count how many people there are.", "choices": ["か", "だか", "なか"], "answer": 0, "explain": "After a noun, drop だ and add か directly." },
+        { "type": "choice", "prompt": "きのう だれが ＿＿ か、おぼえて いません。", "en": "I don't remember who came yesterday.", "choices": ["きて", "きました", "きた"], "answer": 2, "explain": "Use the plain past きた before か." },
+        { "type": "choice", "prompt": "パーティーに なにが ＿＿、おしえて ください。", "en": "Please tell me what is needed for the party.", "choices": ["ひつようだか", "ひつようか", "ひつようなか"], "answer": 1, "explain": "な-adjectives attach to か with neither だ nor な." },
+        { "type": "input", "prompt": "どこで きっぷを ＿＿か、わかりません。（かいます）", "en": "I don't know where to buy a ticket.", "answer": "かう", "explain": "The plain form of かいます is かう." },
+        { "type": "input", "prompt": "せんせいが なんと ＿＿か、わすれました。（いいました）", "en": "I've forgotten what the teacher said.", "answer": "いった", "explain": "The plain past of いいました is いった." }
+      ]
+    },
+    {
+      "id": "L40-G2",
+      "pattern": "plain form か どうか、～",
+      "meaning": "whether or not ...",
+      "explanation": "When the question inside the sentence is a yes/no question with no question word, add か どうか to the plain form: うまく いくか どうか、わかりません. Nouns and な-adjectives again drop だ: ほんとうか どうか. Speakers often phrase checks in the negative: まちがいが ないか どうか、しらべます means checking in the hope that there are none. Never combine どうか with いつ, だれ, どこ and so on.",
+      "examples": [
+        { "jp": "田中さんが忘年会に来るかどうか、聞いてください。", "kana": "たなかさんが ぼうねんかいに くるか どうか、きいて ください。", "en": "Please ask whether Tanaka is coming to the year-end party." },
+        { "jp": "その話が本当かどうか、わかりません。", "kana": "その はなしが ほんとうか どうか、わかりません。", "en": "I don't know whether that story is true." },
+        { "jp": "荷物に傷がないかどうか、確かめました。", "kana": "にもつに きずが ないか どうか、たしかめました。", "en": "I checked that there were no scratches on the luggage." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "あした はれる＿＿、わかりません。", "en": "I don't know whether it will be sunny tomorrow.", "choices": ["ように", "ときか", "か どうか"], "answer": 2, "explain": "A yes/no question inside a sentence takes か どうか." },
+        { "type": "choice", "prompt": "コンテストが いつ ＿＿、しりません。", "en": "I don't know when the contest is.", "choices": ["あるか", "あるか どうか", "ありますか どうか"], "answer": 0, "explain": "いつ is a question word, so just か, without どうか." },
+        { "type": "choice", "prompt": "かれが ＿＿ か どうか、しって いますか。", "en": "Do you know whether he is single?", "choices": ["どくしんだ", "どくしん", "どくしんな"], "answer": 1, "explain": "A noun goes straight before か どうか." },
+        { "type": "choice", "prompt": "サイズが ＿＿ か どうか、はいて みて ください。", "en": "Please try them on to see whether the size fits.", "choices": ["あって", "あいます", "あう"], "answer": 2, "explain": "Use the plain form あう before か どうか." },
+        { "type": "input", "prompt": "まちがいが ＿＿か どうか、たしかめて ください。（ありません）", "en": "Please check that there are no mistakes.", "answer": "ない", "explain": "The plain form of ありません is ない." },
+        { "type": "input", "prompt": "へんじが ＿＿か どうか、しらべます。（きました）", "en": "I'll check whether a reply has come.", "answer": "きた", "explain": "The plain past of きました is きた." }
+      ]
+    },
+    {
+      "id": "L40-G3",
+      "pattern": "V て みます",
+      "meaning": "try V-ing (and see what it's like)",
+      "explanation": "Use the て-form + みます when you do something to find out the result or how it is: たべて みます, きて みます. みます is written in hiragana here and conjugates normally: ～て みて ください, ～て みたいです, ～て みました. It means actually doing the action, not making an effort toward something you may fail at. So \"I tried to open it, but it wouldn't open\" is not simply あけて みました on its own.",
+      "examples": [
+        { "jp": "この靴をはいてみてもいいですか。", "kana": "この くつを はいて みても いいですか。", "en": "May I try on these shoes?" },
+        { "jp": "いつか宇宙へ行ってみたいです。", "kana": "いつか うちゅうへ いって みたいです。", "en": "I'd like to go to space someday." },
+        { "jp": "部屋の長さを測ってみました。", "kana": "へやの ながさを はかって みました。", "en": "I measured the length of the room to see." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "おいしいか どうか、＿＿ みます。", "en": "I'll taste it to see if it's good.", "choices": ["たべ", "たべて", "たべた"], "answer": 1, "explain": "みます attaches to the て-form." },
+        { "type": "choice", "prompt": "わからないので、せんせいに そうだんして ＿＿。", "en": "I don't know, so I'll try asking my teacher for advice.", "choices": ["みます", "あります", "なります"], "answer": 0, "explain": "Doing something to see the result is ～て みます." },
+        { "type": "choice", "prompt": "どうしても ふじさんに ＿＿ です。", "en": "I really want to try climbing Mt. Fuji, no matter what.", "choices": ["のぼりて みたい", "のぼって みる", "のぼって みたい"], "answer": 2, "explain": "て-form のぼって + みたいです (want to try)." },
+        { "type": "choice", "prompt": "この ふくを ＿＿ みても いいですか。", "en": "May I try on these clothes?", "choices": ["きて", "きって", "きいて"], "answer": 0, "explain": "きます (wear) is Group II, so its て-form is きて." },
+        { "type": "input", "prompt": "もう いちど ＿＿ みて ください。（かぞえます）", "en": "Please try counting once more.", "answer": "かぞえて", "explain": "かぞえます is Group II: かぞえて." },
+        { "type": "input", "prompt": "あたらしい みせへ ＿＿ みました。（いきます）", "en": "I went to the new shop to see what it was like.", "answer": "いって", "explain": "いきます has the irregular て-form いって." }
+      ]
+    },
+    {
+      "id": "L40-G4",
+      "pattern": "い-adj（い → さ） / な-adj + さ",
+      "meaning": "-ness: turning an adjective into a measurable noun",
+      "explanation": "Replace the final い of an い-adjective with さ to name a degree or amount: ながい → ながさ (length), おもい → おもさ (weight). With な-adjectives add さ directly: べんりさ, たいせつさ. いい becomes よさ. The result is an ordinary noun, so it takes の, を, は and so on. For size, use the \"big\" adjective: たかさ is height whether the thing is tall or short.",
+      "examples": [
+        { "jp": "この橋の長さは二百メートルです。", "kana": "この はしの ながさは にひゃくメートルです。", "en": "The length of this bridge is 200 meters." },
+        { "jp": "荷物の重さを量ってください。", "kana": "にもつの おもさを はかって ください。", "en": "Please weigh the luggage." },
+        { "jp": "病気になって、健康の大切さがわかりました。", "kana": "びょうきに なって、けんこうの たいせつさが わかりました。", "en": "When I got ill, I understood the importance of health." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ふじさんの ＿＿ は ３，７７６メートルです。", "en": "The height of Mt. Fuji is 3,776 meters.", "choices": ["たかいさ", "たかくさ", "たかさ"], "answer": 2, "explain": "Drop い and add さ: たかさ." },
+        { "type": "choice", "prompt": "この まちの ＿＿ を みんなに つたえたいです。", "en": "I want to tell everyone about the good points of this town.", "choices": ["よさ", "いさ", "いいさ"], "answer": 0, "explain": "いい is irregular and becomes よさ." },
+        { "type": "choice", "prompt": "はこの ＿＿ を はかりました。", "en": "I measured the size of the box.", "choices": ["おおきい", "おおきさ", "おおきく"], "answer": 1, "explain": "を needs a noun, so おおきい → おおきさ." },
+        { "type": "choice", "prompt": "いなかに すんで、でんしゃの ＿＿ が わかりました。", "en": "Living in the country, I realized how convenient trains are.", "choices": ["べんりなさ", "べんりさ", "べんりいさ"], "answer": 1, "explain": "な-adjectives add さ directly, without な." },
+        { "type": "input", "prompt": "Make the noun with さ: ひろい →", "en": "wide → width, area", "answer": "ひろさ", "explain": "ひろい drops い and adds さ." },
+        { "type": "input", "prompt": "Make the noun with さ: おもい →", "en": "heavy → weight", "answer": "おもさ", "explain": "おもい drops い and adds さ." }
+      ]
+    },
+    {
+      "id": "L40-G5",
+      "pattern": "plain form でしょうか",
+      "meaning": "I wonder ... / could you tell me ...? (soft question)",
+      "explanation": "でしょうか makes a question gentler than ですか or ますか, because it leaves room for the listener not to know the answer. It suits questions to superiors, strangers and staff, and can also voice your own wondering. It follows the plain form; nouns and な-adjectives drop だ: でぐちは どちらでしょうか. Don't confuse it with でしょう (falling tone), which is your own prediction.",
+      "examples": [
+        { "jp": "すみません。受付はどちらでしょうか。", "kana": "すみません。うけつけは どちらでしょうか。", "en": "Excuse me. Could you tell me where the reception desk is?" },
+        { "jp": "試験の結果はいつわかるでしょうか。", "kana": "しけんの けっかは いつ わかるでしょうか。", "en": "When will we know the exam results, I wonder?" },
+        { "jp": "この書き方で大丈夫でしょうか。", "kana": "この かきかたで だいじょうぶでしょうか。", "en": "Would this way of writing it be all right?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "せんせい、むすこの ようすは どう＿＿。", "en": "Doctor, how is my son doing?", "choices": ["ましょうか", "でしょうか", "だでしょうか"], "answer": 1, "explain": "どう attaches directly to でしょうか for a soft question." },
+        { "type": "choice", "prompt": "ロケットの じっけんは うまく ＿＿ でしょうか。（じっけん = experiment）", "en": "Will the rocket experiment go well, I wonder?", "choices": ["いく", "いって", "いき"], "answer": 0, "explain": "でしょうか follows the plain form いく." },
+        { "type": "choice", "prompt": "よやくは ＿＿ でしょうか。", "en": "Would a reservation be necessary?", "choices": ["ひつような", "ひつようだ", "ひつよう"], "answer": 2, "explain": "な-adjectives drop だ/な before でしょうか." },
+        { "type": "choice", "prompt": "つぎの びんは もう ＿＿ でしょうか。", "en": "Has the next flight already departed, I wonder?", "choices": ["しゅっぱつした", "しゅっぱつしました", "しゅっぱつして"], "answer": 0, "explain": "The plain past goes before でしょうか." },
+        { "type": "input", "prompt": "あしたの マラソンの とき、あめが ＿＿でしょうか。（ふります）", "en": "Will it rain during tomorrow's marathon, I wonder?", "answer": "ふる", "explain": "The plain form of ふります is ふる." },
+        { "type": "input", "prompt": "すみません。この かさは どなたの＿＿か。（soft question）", "en": "Excuse me. Whose umbrella might this be?", "answer": "でしょう", "explain": "でしょうか softens the question ですか." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "数", "meaning": "number, count", "on": ["スウ"], "kun": ["かず", "かぞえる"], "words": [
+      { "word": "数える", "kana": "かぞえる", "en": "to count" },
+      { "word": "数字", "kana": "すうじ", "en": "numeral, figure" },
+      { "word": "人数", "kana": "にんずう", "en": "number of people" }
+    ] },
+    { "char": "測", "meaning": "measure", "on": ["ソク"], "kun": ["はかる"], "words": [
+      { "word": "測る", "kana": "はかる", "en": "to measure" },
+      { "word": "測定", "kana": "そくてい", "en": "measurement" }
+    ] },
+    { "char": "確", "meaning": "certain, confirm", "on": ["カク"], "kun": ["たしか", "たしかめる"], "words": [
+      { "word": "確かめる", "kana": "たしかめる", "en": "to check, to make sure" },
+      { "word": "確認", "kana": "かくにん", "en": "confirmation" }
+    ] },
+    { "char": "出", "meaning": "go out, put out", "on": ["シュツ"], "kun": ["でる", "だす"], "words": [
+      { "word": "出発", "kana": "しゅっぱつ", "en": "departure" },
+      { "word": "出口", "kana": "でぐち", "en": "exit" },
+      { "word": "出す", "kana": "だす", "en": "to take out, to hand in" }
+    ] },
+    { "char": "到", "meaning": "arrive, reach", "on": ["トウ"], "kun": [], "words": [
+      { "word": "到着", "kana": "とうちゃく", "en": "arrival" },
+      { "word": "到着時刻", "kana": "とうちゃくじこく", "en": "arrival time" }
+    ] },
+    { "char": "宇", "meaning": "universe, eaves", "on": ["ウ"], "kun": [], "words": [
+      { "word": "宇宙", "kana": "うちゅう", "en": "space, universe" },
+      { "word": "宇宙飛行士", "kana": "うちゅうひこうし", "en": "astronaut" }
+    ] },
+    { "char": "宙", "meaning": "space, midair", "on": ["チュウ"], "kun": [], "words": [
+      { "word": "宇宙", "kana": "うちゅう", "en": "space, universe" },
+      { "word": "宇宙人", "kana": "うちゅうじん", "en": "alien" }
+    ] }
+  ]
+}

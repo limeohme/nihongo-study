@@ -1,0 +1,199 @@
+{
+  "lesson": 11,
+  "title": "Counting things",
+  "vocab": [
+    { "id": "L11-V001", "kana": "います", "en": "have (a child, sibling); stay (in a place)", "pos": "verb2", "note": "きょうだいが います／日本に 1年 います" },
+    { "id": "L11-V002", "kana": "かかります", "en": "take (time), cost (money)", "pos": "verb1" },
+    { "id": "L11-V003", "kana": "やすみます", "kanji": "休みます", "en": "take time off (work, school)", "pos": "verb1", "note": "会社を 休みます" },
+    { "id": "L11-V004", "kana": "ひとつ", "kanji": "一つ", "en": "one (thing)", "pos": "counter" },
+    { "id": "L11-V005", "kana": "ふたつ", "kanji": "二つ", "en": "two (things)", "pos": "counter" },
+    { "id": "L11-V006", "kana": "みっつ", "kanji": "三つ", "en": "three (things)", "pos": "counter" },
+    { "id": "L11-V007", "kana": "よっつ", "kanji": "四つ", "en": "four (things)", "pos": "counter" },
+    { "id": "L11-V008", "kana": "いつつ", "kanji": "五つ", "en": "five (things)", "pos": "counter" },
+    { "id": "L11-V009", "kana": "むっつ", "kanji": "六つ", "en": "six (things)", "pos": "counter" },
+    { "id": "L11-V010", "kana": "ななつ", "kanji": "七つ", "en": "seven (things)", "pos": "counter" },
+    { "id": "L11-V011", "kana": "やっつ", "kanji": "八つ", "en": "eight (things)", "pos": "counter" },
+    { "id": "L11-V012", "kana": "ここのつ", "kanji": "九つ", "en": "nine (things)", "pos": "counter" },
+    { "id": "L11-V013", "kana": "とお", "kanji": "十", "en": "ten (things)", "pos": "counter" },
+    { "id": "L11-V014", "kana": "いくつ", "en": "how many (things)", "pos": "noun" },
+    { "id": "L11-V015", "kana": "ひとり", "kanji": "一人", "en": "one person; alone", "pos": "counter" },
+    { "id": "L11-V016", "kana": "ふたり", "kanji": "二人", "en": "two people", "pos": "counter" },
+    { "id": "L11-V017", "kana": "～にん", "kanji": "～人", "en": "counter for people (3 and up)", "pos": "counter", "note": "4 people = よにん" },
+    { "id": "L11-V018", "kana": "～だい", "kanji": "～台", "en": "counter for machines and vehicles", "pos": "counter" },
+    { "id": "L11-V019", "kana": "～まい", "kanji": "～枚", "en": "counter for flat things (paper, stamps, shirts)", "pos": "counter" },
+    { "id": "L11-V020", "kana": "～かい", "kanji": "～回", "en": "～ times", "pos": "counter", "note": "いっかい, ろっかい, はっかい, じゅっかい" },
+    { "id": "L11-V021", "kana": "～ほん", "kanji": "～本", "en": "counter for long thin things (pens, bottles, umbrellas)", "pos": "counter", "note": "いっぽん, さんぼん, ろっぽん, はっぽん, じゅっぽん" },
+    { "id": "L11-V022", "kana": "～さつ", "kanji": "～冊", "en": "counter for books, notebooks", "pos": "counter", "note": "いっさつ, はっさつ, じゅっさつ" },
+    { "id": "L11-V023", "kana": "～こ", "kanji": "～個", "en": "counter for small objects", "pos": "counter", "note": "いっこ, ろっこ, はっこ, じゅっこ" },
+    { "id": "L11-V024", "kana": "りんご", "en": "apple", "pos": "noun" },
+    { "id": "L11-V025", "kana": "みかん", "en": "mandarin orange", "pos": "noun" },
+    { "id": "L11-V026", "kana": "きって", "kanji": "切手", "en": "postage stamp", "pos": "noun" },
+    { "id": "L11-V027", "kana": "はがき", "en": "postcard", "pos": "noun" },
+    { "id": "L11-V028", "kana": "ふうとう", "kanji": "封筒", "en": "envelope", "pos": "noun" },
+    { "id": "L11-V029", "kana": "りょうしん", "kanji": "両親", "en": "parents", "pos": "noun" },
+    { "id": "L11-V030", "kana": "きょうだい", "kanji": "兄弟", "en": "siblings, brothers and sisters", "pos": "noun" },
+    { "id": "L11-V031", "kana": "あに", "kanji": "兄", "en": "(my) older brother", "pos": "noun" },
+    { "id": "L11-V032", "kana": "おにいさん", "kanji": "お兄さん", "en": "(someone else's) older brother", "pos": "noun" },
+    { "id": "L11-V033", "kana": "あね", "kanji": "姉", "en": "(my) older sister", "pos": "noun" },
+    { "id": "L11-V034", "kana": "おねえさん", "kanji": "お姉さん", "en": "(someone else's) older sister", "pos": "noun" },
+    { "id": "L11-V035", "kana": "おとうと", "kanji": "弟", "en": "(my) younger brother", "pos": "noun", "note": "someone else's: おとうとさん" },
+    { "id": "L11-V036", "kana": "いもうと", "kanji": "妹", "en": "(my) younger sister", "pos": "noun", "note": "someone else's: いもうとさん" },
+    { "id": "L11-V037", "kana": "がいこく", "kanji": "外国", "en": "foreign country", "pos": "noun" },
+    { "id": "L11-V038", "kana": "～じかん", "kanji": "～時間", "en": "～ hour(s)", "pos": "counter", "note": "よじかん, くじかん" },
+    { "id": "L11-V039", "kana": "～しゅうかん", "kanji": "～週間", "en": "～ week(s)", "pos": "counter", "note": "いっしゅうかん, はっしゅうかん, じゅっしゅうかん" },
+    { "id": "L11-V040", "kana": "～かげつ", "kanji": "～か月", "en": "～ month(s)", "pos": "counter", "note": "いっかげつ, ろっかげつ, じゅっかげつ" },
+    { "id": "L11-V041", "kana": "～ねん", "kanji": "～年", "en": "～ year(s)", "pos": "counter", "note": "よねん" },
+    { "id": "L11-V042", "kana": "～ぐらい", "en": "about ～ (amount)", "pos": "particle" },
+    { "id": "L11-V043", "kana": "どのくらい", "en": "how long, how much", "pos": "other" },
+    { "id": "L11-V044", "kana": "ぜんぶで", "kanji": "全部で", "en": "in total", "pos": "adverb" },
+    { "id": "L11-V045", "kana": "～だけ", "en": "only ～", "pos": "particle" }
+  ],
+  "grammar": [
+    {
+      "id": "L11-G1",
+      "pattern": "number + counter (ひとつ…とお, ～まい, ～だい, ～さつ, ～にん, ～ほん, ～こ, ～かい)",
+      "meaning": "Japanese counts things with a counter that depends on the kind of object.",
+      "explanation": "For general objects use the native series ひとつ, ふたつ, みっつ, よっつ, いつつ, むっつ, ななつ, やっつ, ここのつ, とお (from 11 on, just say じゅういち, じゅうに…). People are ひとり, ふたり, then さんにん, よにん, ごにん…; flat things take ～まい, machines and vehicles ～だい, books ～さつ, small objects ～こ, times ～かい and long thin things ～ほん. Watch the sound changes: with 1, 6, 8 and 10 the consonant often doubles (いっさつ, ろっこ, はっかい, じゅっこ). ～ほん is the trickiest: いっぽん, ろっぽん, はっぽん, じゅっぽん, but さんぼん and なんぼん. A common mistake is saying いちにん or ににん — use ひとり and ふたり.",
+      "examples": [
+        { "jp": "切手を 五枚 ください。", "kana": "きってを ごまい ください。", "en": "Five stamps, please." },
+        { "jp": "うちに 車が 二台 あります。", "kana": "うちに くるまが にだい あります。", "en": "We have two cars at home." },
+        { "jp": "かばんの 中に 傘が 三本 あります。", "kana": "かばんの なかに かさが さんぼん あります。", "en": "There are three umbrellas in the bag." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "えんぴつが ＿＿ あります。", "en": "There are three pencils.", "choices": ["さんほん", "さんぼん", "さんぽん"], "answer": 1, "explain": "After さん, ～ほん changes to ～ぼん." },
+        { "type": "choice", "prompt": "ほんを ＿＿ かいました。", "en": "I bought one book.", "choices": ["いちさつ", "ひとさつ", "いっさつ"], "answer": 2, "explain": "1 + さつ becomes いっさつ with a doubled consonant." },
+        { "type": "choice", "prompt": "わたしは きょうだいが ＿＿ います。", "en": "I have two siblings.", "choices": ["ふたり", "ににん", "ふたつ"], "answer": 0, "explain": "Two people is ふたり; ににん is wrong and ふたつ is for things." },
+        { "type": "choice", "prompt": "シャツを ＿＿ かいました。", "en": "I bought two shirts.", "choices": ["にだい", "にまい", "にほん", "にこ"], "answer": 1, "explain": "Shirts are flat, so they are counted with ～まい." },
+        { "type": "input", "prompt": "たまごを ＿＿ かいました。（10・～こ）", "en": "I bought ten eggs.", "answer": "じゅっこ", "accepted": ["じっこ"], "explain": "10 + こ becomes じゅっこ." },
+        { "type": "input", "prompt": "ビールが ＿＿ あります。（6・～ほん）", "en": "There are six bottles of beer.", "answer": "ろっぽん", "explain": "6 + ほん becomes ろっぽん." }
+      ]
+    },
+    {
+      "id": "L11-G2",
+      "pattern": "N を／が ＋ quantity ＋ V",
+      "meaning": "The quantity goes right before the verb, with no particle after it.",
+      "explanation": "In Japanese the number usually comes after the noun and its particle, directly in front of the verb: りんごを みっつ かいました. The quantity itself takes no particle, so do not say みっつを or ふたりが. The same order works with あります／います: こどもが ふたり います. Beginners often copy English order and put the number first; keep it next to the verb instead.",
+      "examples": [
+        { "jp": "りんごを 三つ 買いました。", "kana": "りんごを みっつ かいました。", "en": "I bought three apples." },
+        { "jp": "教室に 学生が 十人 います。", "kana": "きょうしつに がくせいが じゅうにん います。", "en": "There are ten students in the classroom." },
+        { "jp": "80円の 切手を 2枚 ください。", "kana": "はちじゅうえんの きってを にまい ください。", "en": "Two 80-yen stamps, please." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "みかん＿＿ よっつ ください。", "en": "Four mandarins, please.", "choices": ["を", "が", "に"], "answer": 0, "explain": "The thing you ask for takes を; the number follows it." },
+        { "type": "choice", "prompt": "わたしは ＿＿。", "en": "I have two older sisters.", "choices": ["あねが ふたり います", "ふたりが あね います", "あねを ふたり います"], "answer": 0, "explain": "Noun + が, then the quantity with no particle, then います." },
+        { "type": "choice", "prompt": "コーヒーを ＿＿ ください。", "en": "Two coffees, please.", "choices": ["ふたり", "ふたつ", "にまい"], "answer": 1, "explain": "When ordering drinks or general items, ふたつ is natural." },
+        { "type": "choice", "prompt": "クラスに がいこくじんが ＿＿ います。", "en": "There are three foreigners in the class.", "choices": ["みっつ", "さんまい", "さんにん"], "answer": 2, "explain": "People are counted with ～にん from three upward." },
+        { "type": "input", "prompt": "はがきを ＿＿ ください。（2・～まい）", "en": "Two postcards, please.", "answer": "にまい", "explain": "Postcards are flat, so 2 + まい = にまい." },
+        { "type": "input", "prompt": "けさ サンドイッチを ＿＿ たべました。（2・～つ）", "en": "I ate two sandwiches this morning.", "answer": "ふたつ", "explain": "The native counter for two things is ふたつ." }
+      ]
+    },
+    {
+      "id": "L11-G3",
+      "pattern": "いくつ／なん＋counter（なんにん・なんまい・なんだい・なんぼん・なんさつ…）",
+      "meaning": "Asking 'how many'.",
+      "explanation": "Use いくつ for things counted with ひとつ, ふたつ…, and なん + the matching counter for everything else: なんまい, なんだい, なんさつ, なんにん, なんかい. Remember the sound change なんぼん for long thin things. The question word sits in the same place as the number would in the answer, right before the verb. Do not use いくつ for people; say なんにん.",
+      "examples": [
+        { "jp": "みかんを いくつ 買いましたか。…八つ 買いました。", "kana": "みかんを いくつ かいましたか。やっつ かいました。", "en": "How many mandarins did you buy? — I bought eight." },
+        { "jp": "会社に 外国人が 何人 いますか。", "kana": "かいしゃに がいこくじんが なんにん いますか。", "en": "How many foreigners are there at your company?" },
+        { "jp": "傘は 何本 ありますか。", "kana": "かさは なんぼん ありますか。", "en": "How many umbrellas are there?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "きってを ＿＿ かいましたか。", "en": "How many stamps did you buy?", "choices": ["なんにん", "なんまい", "なんだい"], "answer": 1, "explain": "Stamps are flat, so ask with なんまい." },
+        { "type": "choice", "prompt": "ごかぞくは ＿＿ ですか。", "en": "How many people are in your family?", "choices": ["なんにん", "いくつ", "なんさつ"], "answer": 0, "explain": "For people the question is なんにん." },
+        { "type": "choice", "prompt": "りんごを ＿＿ たべましたか。…ふたつ たべました。", "en": "How many apples did you eat? — Two.", "choices": ["なんぼん", "なんだい", "いくつ"], "answer": 2, "explain": "The answer uses ふたつ, so the question is いくつ." },
+        { "type": "choice", "prompt": "パソコンは ＿＿ ありますか。", "en": "How many computers are there?", "choices": ["なんだい", "なんまい", "なんさつ", "なんにん"], "answer": 0, "explain": "Machines are counted with ～だい." },
+        { "type": "input", "prompt": "としょかんで ほんを ＿＿ かりましたか。（～さつ）", "en": "How many books did you borrow at the library?", "answer": "なんさつ", "explain": "Books: なん + さつ." },
+        { "type": "input", "prompt": "ビールを ＿＿ のみましたか。（～ほん）", "en": "How many bottles of beer did you drink?", "answer": "なんぼん", "explain": "After なん, ～ほん becomes ～ぼん." }
+      ]
+    },
+    {
+      "id": "L11-G4",
+      "pattern": "period に ～かい V",
+      "meaning": "How often: '～ times per (day/week/month/year)'.",
+      "explanation": "Put the time period, then に, then the number of times: いっしゅうかんに にかい (twice a week). The に here means 'per'. Note the sound changes いっかい, ろっかい, はっかい, じゅっかい. A common mistake is using で instead of に after the period.",
+      "examples": [
+        { "jp": "一週間に 二回 テニスを します。", "kana": "いっしゅうかんに にかい テニスを します。", "en": "I play tennis twice a week." },
+        { "jp": "一か月に 一回 映画を 見ます。", "kana": "いっかげつに いっかい えいがを みます。", "en": "I see a movie once a month." },
+        { "jp": "一年に 三回ぐらい 国へ 帰ります。", "kana": "いちねんに さんかいぐらい くにへ かえります。", "en": "I go back to my country about three times a year." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "いっしゅうかん＿＿ さんかい にほんごを べんきょうします。", "en": "I study Japanese three times a week.", "choices": ["で", "に", "を"], "answer": 1, "explain": "Period + に + number of times means 'per'." },
+        { "type": "choice", "prompt": "いちにちに ＿＿ コーヒーを のみます。", "en": "I drink coffee three times a day.", "choices": ["さんかい", "さんにん", "さんまい"], "answer": 0, "explain": "Number of times uses ～かい." },
+        { "type": "choice", "prompt": "いっかげつに ＿＿ りょうしんに でんわします。", "en": "I call my parents once a month.", "choices": ["いちかい", "いっかい", "ひとかい"], "answer": 1, "explain": "1 + かい becomes いっかい." },
+        { "type": "choice", "prompt": "A：よく えいがを みますか。 B：ええ、＿＿ にかい みます。", "en": "Do you often watch movies? — Yes, twice a month.", "choices": ["いっかげつで", "いっかげつを", "いっかげつに"], "answer": 2, "explain": "The period is followed by に." },
+        { "type": "input", "prompt": "いっしゅうかんに ＿＿ プールへ いきます。（6・～かい）", "en": "I go to the pool six times a week.", "answer": "ろっかい", "explain": "6 + かい becomes ろっかい." },
+        { "type": "input", "prompt": "いちねんに ＿＿ しゅっちょうします。（8・～かい）", "en": "I go on business trips eight times a year.", "answer": "はっかい", "accepted": ["はちかい"], "explain": "8 + かい is usually はっかい." }
+      ]
+    },
+    {
+      "id": "L11-G5",
+      "pattern": "N／quantity ＋ だけ",
+      "meaning": "'Only ～'.",
+      "explanation": "だけ attaches directly after a noun or a quantity to mean 'only': ひとりだけ, にちようびだけ. It often replaces が or を (パンだけ たべました), and the verb stays affirmative. Do not confuse it with しか, which means the same but needs a negative verb; you will learn that later. Put だけ right after the word it limits.",
+      "examples": [
+        { "jp": "休みは 日曜日だけです。", "kana": "やすみは にちようびだけです。", "en": "My only day off is Sunday." },
+        { "jp": "昨日は 二時間だけ 寝ました。", "kana": "きのうは にじかんだけ ねました。", "en": "Yesterday I slept only two hours." },
+        { "jp": "この 会社に 外国人は 一人だけ います。", "kana": "この かいしゃに がいこくじんは ひとりだけ います。", "en": "There is only one foreigner at this company." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ひらがな＿＿ わかります。カタカナは わかりません。", "en": "I understand only hiragana. I don't understand katakana.", "choices": ["しか", "だけ", "で"], "answer": 1, "explain": "With an affirmative verb, 'only' is だけ." },
+        { "type": "choice", "prompt": "きょうは ＿＿ べんきょうしました。", "en": "Today I studied only one hour.", "choices": ["いちじかんだけ", "いちじかんだけを", "だけ いちじかん"], "answer": 0, "explain": "だけ comes right after the quantity, with no particle." },
+        { "type": "choice", "prompt": "クラスに にほんじんは ＿＿ います。", "en": "There is only one Japanese person in the class.", "choices": ["ひとつだけ", "ひとりだけ", "いちにんだけ"], "answer": 1, "explain": "One person is ひとり, plus だけ." },
+        { "type": "choice", "prompt": "A：なにを かいましたか。 B：パン＿＿ かいました。", "en": "What did you buy? — I bought only bread.", "choices": ["だけ", "しか", "ごろ"], "answer": 0, "explain": "しか needs a negative verb; ごろ is for times." },
+        { "type": "input", "prompt": "ビールを いっぽん＿＿ のみました。", "en": "I drank only one bottle of beer.", "answer": "だけ", "explain": "だけ follows the quantity directly." },
+        { "type": "input", "prompt": "あにが ＿＿ います。（1 person・only）", "en": "I have only one older brother.", "answer": "ひとりだけ", "explain": "ひとり + だけ = only one person." }
+      ]
+    },
+    {
+      "id": "L11-G6",
+      "pattern": "～じかん／～しゅうかん／～かげつ／～ねん（ぐらい）; どのくらい",
+      "meaning": "Expressing and asking about lengths of time.",
+      "explanation": "Lengths of time use ～じかん (hours), ～ふん (minutes), ～にち (days), ～しゅうかん (weeks), ～かげつ (months) and ～ねん (years). Like other quantities they go right before the verb with no particle: にほんに さんねん いました. Ask with どのくらい, and add ぐらい for 'about'. Use ぐらい for amounts and ごろ for points in time (さんじごろ = around three o'clock). Readings to watch: よじかん, くじかん, いっしゅうかん, ろっかげつ, よねん.",
+      "examples": [
+        { "jp": "うちから 駅まで 歩いて 十五分 かかります。", "kana": "うちから えきまで あるいて じゅうごふん かかります。", "en": "It takes fifteen minutes on foot from my house to the station." },
+        { "jp": "日本で 三年 日本語を 勉強しました。", "kana": "にほんで さんねん にほんごを べんきょうしました。", "en": "I studied Japanese in Japan for three years." },
+        { "jp": "東京から 大阪まで 新幹線で どのくらい かかりますか。…二時間半ぐらいです。", "kana": "とうきょうから おおさかまで しんかんせんで どのくらい かかりますか。にじかんはんぐらいです。", "en": "How long does it take from Tokyo to Osaka by shinkansen? — About two and a half hours." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "きょうとまで しんかんせんで ＿＿ かかりますか。", "en": "How long does it take to Kyoto by shinkansen?", "choices": ["いくつ", "どのくらい", "なんかい"], "answer": 1, "explain": "どのくらい asks how long or how much." },
+        { "type": "choice", "prompt": "だいがくで にほんごを ＿＿ べんきょうしました。", "en": "I studied Japanese for one year at university.", "choices": ["いっかい", "ひとねん", "いちねん"], "answer": 2, "explain": "One year is いちねん." },
+        { "type": "choice", "prompt": "なつやすみに とうきょうに ＿＿ いました。", "en": "During summer vacation I stayed in Tokyo for two weeks.", "choices": ["にしゅうかん", "にしゅう", "にしゅうかんに"], "answer": 0, "explain": "Weeks of duration use ～しゅうかん with no particle." },
+        { "type": "choice", "prompt": "うちから かいしゃまで ＿＿ かかります。", "en": "It takes about an hour from home to the office.", "choices": ["いちじかんごろ", "いちじかんぐらい", "いちじごろ"], "answer": 1, "explain": "ぐらい is for amounts; ごろ is for points in time." },
+        { "type": "input", "prompt": "にほんに ＿＿ いました。（6・～かげつ）", "en": "I was in Japan for six months.", "answer": "ろっかげつ", "explain": "6 + かげつ becomes ろっかげつ." },
+        { "type": "input", "prompt": "まいにち ＿＿ べんきょうします。（4・～じかん）", "en": "I study four hours every day.", "answer": "よじかん", "explain": "Four hours is read よじかん." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "兄", "meaning": "older brother", "on": ["キョウ", "ケイ"], "kun": ["あに"], "words": [
+      { "word": "兄", "kana": "あに", "en": "(my) older brother" },
+      { "word": "お兄さん", "kana": "おにいさん", "en": "(someone's) older brother" },
+      { "word": "兄弟", "kana": "きょうだい", "en": "siblings" }
+    ] },
+    { "char": "姉", "meaning": "older sister", "on": ["シ"], "kun": ["あね"], "words": [
+      { "word": "姉", "kana": "あね", "en": "(my) older sister" },
+      { "word": "お姉さん", "kana": "おねえさん", "en": "(someone's) older sister" },
+      { "word": "姉妹", "kana": "しまい", "en": "sisters" }
+    ] },
+    { "char": "弟", "meaning": "younger brother", "on": ["ダイ", "テイ", "デ"], "kun": ["おとうと"], "words": [
+      { "word": "弟", "kana": "おとうと", "en": "(my) younger brother" },
+      { "word": "弟さん", "kana": "おとうとさん", "en": "(someone's) younger brother" },
+      { "word": "兄弟", "kana": "きょうだい", "en": "siblings" }
+    ] },
+    { "char": "妹", "meaning": "younger sister", "on": ["マイ"], "kun": ["いもうと"], "words": [
+      { "word": "妹", "kana": "いもうと", "en": "(my) younger sister" },
+      { "word": "妹さん", "kana": "いもうとさん", "en": "(someone's) younger sister" },
+      { "word": "姉妹", "kana": "しまい", "en": "sisters" }
+    ] },
+    { "char": "回", "meaning": "times; turn around", "on": ["カイ"], "kun": ["まわる", "まわす"], "words": [
+      { "word": "一回", "kana": "いっかい", "en": "once" },
+      { "word": "何回", "kana": "なんかい", "en": "how many times" },
+      { "word": "今回", "kana": "こんかい", "en": "this time" }
+    ] },
+    { "char": "週", "meaning": "week", "on": ["シュウ"], "kun": [], "words": [
+      { "word": "一週間", "kana": "いっしゅうかん", "en": "one week" },
+      { "word": "今週", "kana": "こんしゅう", "en": "this week" },
+      { "word": "毎週", "kana": "まいしゅう", "en": "every week" }
+    ] }
+  ]
+}

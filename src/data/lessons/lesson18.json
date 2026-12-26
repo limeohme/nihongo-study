@@ -1,0 +1,187 @@
+{
+  "lesson": 18,
+  "title": "Dictionary Form: Abilities & Hobbies",
+  "vocab": [
+    { "id": "L18-V001", "kana": "できます", "en": "to be able to, can", "pos": "verb2" },
+    { "id": "L18-V002", "kana": "あらいます", "kanji": "洗います", "en": "to wash", "pos": "verb1" },
+    { "id": "L18-V003", "kana": "ひきます", "kanji": "弾きます", "en": "to play (a string/keyboard instrument)", "pos": "verb1" },
+    { "id": "L18-V004", "kana": "うたいます", "kanji": "歌います", "en": "to sing", "pos": "verb1" },
+    { "id": "L18-V005", "kana": "あつめます", "kanji": "集めます", "en": "to collect, to gather", "pos": "verb2" },
+    { "id": "L18-V006", "kana": "すてます", "kanji": "捨てます", "en": "to throw away", "pos": "verb2" },
+    { "id": "L18-V007", "kana": "かえます", "kanji": "換えます", "en": "to exchange, to change", "pos": "verb2" },
+    { "id": "L18-V008", "kana": "うんてんします", "kanji": "運転します", "en": "to drive", "pos": "verb3" },
+    { "id": "L18-V009", "kana": "よやくします", "kanji": "予約します", "en": "to reserve, to book", "pos": "verb3" },
+    { "id": "L18-V010", "kana": "けんがくします", "kanji": "見学します", "en": "to visit (to learn), to tour", "pos": "verb3" },
+    { "id": "L18-V011", "kana": "ピアノ", "en": "piano", "pos": "noun" },
+    { "id": "L18-V012", "kana": "～メートル", "en": "～ meters", "pos": "counter" },
+    { "id": "L18-V013", "kana": "げんきん", "kanji": "現金", "en": "cash", "pos": "noun" },
+    { "id": "L18-V014", "kana": "しゅみ", "kanji": "趣味", "en": "hobby", "pos": "noun" },
+    { "id": "L18-V015", "kana": "にっき", "kanji": "日記", "en": "diary", "pos": "noun" },
+    { "id": "L18-V016", "kana": "おいのり", "kanji": "お祈り", "en": "prayer", "pos": "noun" },
+    { "id": "L18-V017", "kana": "かちょう", "kanji": "課長", "en": "section chief", "pos": "noun" },
+    { "id": "L18-V018", "kana": "ぶちょう", "kanji": "部長", "en": "department head", "pos": "noun" },
+    { "id": "L18-V019", "kana": "しゃちょう", "kanji": "社長", "en": "company president", "pos": "noun" },
+    { "id": "L18-V020", "kana": "どうぶつ", "kanji": "動物", "en": "animal", "pos": "noun" },
+    { "id": "L18-V021", "kana": "うま", "kanji": "馬", "en": "horse", "pos": "noun" },
+    { "id": "L18-V022", "kana": "インターネット", "en": "the internet", "pos": "noun" },
+    { "id": "L18-V023", "kana": "とくに", "kanji": "特に", "en": "especially", "pos": "adverb" },
+    { "id": "L18-V024", "kana": "へえ", "en": "Wow! Really? (surprise)", "pos": "expression" },
+    { "id": "L18-V025", "kana": "それは おもしろいですね", "en": "That's interesting.", "pos": "expression" },
+    { "id": "L18-V026", "kana": "なかなか", "en": "not easily (+ negative)", "pos": "adverb" },
+    { "id": "L18-V027", "kana": "ほんとうですか", "en": "Really?", "pos": "expression" },
+    { "id": "L18-V028", "kana": "ぜひ", "en": "by all means, definitely", "pos": "adverb" },
+    { "id": "L18-V029", "kana": "ふるさと", "en": "hometown", "pos": "noun" },
+    { "id": "L18-V030", "kana": "ぼくじょう", "kanji": "牧場", "en": "ranch, farm (livestock)", "pos": "noun" },
+    { "id": "L18-V031", "kana": "まえに", "kanji": "前に", "en": "before ～", "pos": "other" },
+    { "id": "L18-V032", "kana": "ねるまえに", "kanji": "寝る前に", "en": "before going to bed", "pos": "expression" },
+    { "id": "L18-V033", "kana": "うた", "kanji": "歌", "en": "song", "pos": "noun" },
+    { "id": "L18-V034", "kana": "ギター", "en": "guitar", "pos": "noun" },
+    { "id": "L18-V035", "kana": "スキー", "en": "skiing", "pos": "noun" }
+  ],
+  "grammar": [
+    {
+      "id": "L18-G1",
+      "pattern": "V-dictionary form",
+      "meaning": "The basic (plain non-past) form of verbs",
+      "explanation": "Group I: change the i-sound before ます to the u-sound (かきます → かく, かいます → かう, まちます → まつ, のみます → のむ, かえります → かえる). Group II: drop ます and add る (たべます → たべる, みます → みる). Group III: します → する, きます → くる. This is the form you find in dictionaries, and it is used in many patterns. Watch out: some group I verbs end in る too (かえる, はいる, しる), so learn the ます-form to know the group.",
+      "examples": [
+        { "jp": "毎朝 新聞を 読む。", "kana": "まいあさ しんぶんを よむ。", "en": "I read the newspaper every morning." },
+        { "jp": "母は 毎日 日記を 書く。", "kana": "ははは まいにち にっきを かく。", "en": "My mother writes in her diary every day." },
+        { "jp": "あした 友達が うちへ 来る。", "kana": "あした ともだちが うちへ くる。", "en": "A friend is coming to my house tomorrow." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "Make the dictionary form: のみます", "en": "drink", "answer": "のむ", "explain": "Group I: み → む." },
+        { "type": "input", "prompt": "Make the dictionary form: うたいます", "en": "sing", "answer": "うたう", "explain": "Group I: い → う." },
+        { "type": "input", "prompt": "Make the dictionary form: すてます", "en": "throw away", "answer": "すてる", "explain": "Group II: drop ます, add る." },
+        { "type": "input", "prompt": "Make the dictionary form: きます (come)", "en": "come", "answer": "くる", "explain": "Irregular: きます → くる." },
+        { "type": "input", "prompt": "Make the dictionary form: うんてんします", "en": "drive", "answer": "うんてんする", "explain": "～します → ～する." },
+        { "type": "input", "prompt": "Make the dictionary form: まちます", "en": "wait", "answer": "まつ", "explain": "Group I: ち → つ." },
+        { "type": "choice", "prompt": "Which is the dictionary form of あびます?", "en": "take (a shower)", "choices": ["あぶ", "あびる", "あびす", "あびう"], "answer": 1, "explain": "あびます is group II, so it becomes あびる." },
+        { "type": "choice", "prompt": "Which is the dictionary form of いそぎます?", "en": "hurry", "choices": ["いそぎる", "いそく", "いそぐ", "いそげる"], "answer": 2, "explain": "Group I: ぎ → ぐ." }
+      ]
+    },
+    {
+      "id": "L18-G2",
+      "pattern": "N ／ V-dict こと が できます",
+      "meaning": "Can do N / V (ability or possibility)",
+      "explanation": "Put a noun or a dictionary-form verb + こと before が できます to say someone can do something, or that something is possible in a place. こと turns the verb into a noun. Nouns used this way are activity nouns like ピアノ, うんてん, にほんご. The object is marked with が before できます, not を. Remember the verb before こと must be in dictionary form, not ます-form.",
+      "examples": [
+        { "jp": "わたしは 車を 運転する ことが できます。", "kana": "わたしは くるまを うんてんする ことが できます。", "en": "I can drive a car." },
+        { "jp": "ミラーさんは 漢字を 読む ことが できます。", "kana": "ミラーさんは かんじを よむ ことが できます。", "en": "Mr. Miller can read kanji." },
+        { "jp": "この 店で 現金で 払う ことが できません。", "kana": "この みせで げんきんで はらう ことが できません。", "en": "You can't pay in cash at this shop." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "わたしは ピアノを ＿＿ ことが できます。(ひきます)", "en": "I can play the piano.", "answer": "ひく", "explain": "ひきます → ひく before こと." },
+        { "type": "choice", "prompt": "マリアさんは にほんご＿＿ できます。", "en": "Maria can speak Japanese.", "choices": ["を", "が", "に", "で"], "answer": 1, "explain": "With できます, the thing you can do is marked with が." },
+        { "type": "choice", "prompt": "インターネットで ホテルを ＿＿ ことが できます。", "en": "You can book a hotel on the internet.", "choices": ["よやくします", "よやくして", "よやくする", "よやくし"], "answer": 2, "explain": "こと needs the dictionary form: よやくする." },
+        { "type": "input", "prompt": "ここで おかねを ＿＿ ことが できます。(かえます)", "en": "You can exchange money here.", "answer": "かえる", "explain": "かえます (exchange) is group II → かえる." },
+        { "type": "choice", "prompt": "わたしは 100メートル ＿＿ ことが できます。", "en": "I can swim 100 meters.", "choices": ["およぐ", "およぎ", "およいで", "およぎます"], "answer": 0, "explain": "およぎます → およぐ (dictionary form)." },
+        { "type": "input", "prompt": "ワンさんは うたを ＿＿ ことが できません。(うたいます)", "en": "Mr. Wang can't sing songs.", "answer": "うたう", "explain": "うたいます → うたう." }
+      ]
+    },
+    {
+      "id": "L18-G3",
+      "pattern": "わたしの しゅみは N ／ V-dict こと です",
+      "meaning": "My hobby is N / doing V",
+      "explanation": "Use this to talk about hobbies. You can put just a noun (しゅみは スキーです), or a dictionary-form verb + こと to be more specific (しゅみは しゃしんを とる ことです). V-dict こと works like the English \"-ing\" noun. Don't put a bare verb directly before です; you need こと.",
+      "examples": [
+        { "jp": "わたしの 趣味は 音楽です。", "kana": "わたしの しゅみは おんがくです。", "en": "My hobby is music." },
+        { "jp": "わたしの 趣味は ギターを 弾く ことです。", "kana": "わたしの しゅみは ギターを ひく ことです。", "en": "My hobby is playing the guitar." },
+        { "jp": "父の 趣味は 古い カメラを 集める ことです。", "kana": "ちちの しゅみは ふるい カメラを あつめる ことです。", "en": "My father's hobby is collecting old cameras." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "わたしの しゅみは えを ＿＿ ことです。(かきます)", "en": "My hobby is drawing pictures.", "answer": "かく", "explain": "かきます → かく." },
+        { "type": "choice", "prompt": "わたしの しゅみは きってを ＿＿ ことです。", "en": "My hobby is collecting stamps.", "choices": ["あつめます", "あつめる", "あつめて", "あつまる"], "answer": 1, "explain": "あつめます is group II → あつめる." },
+        { "type": "choice", "prompt": "しゅみは なんですか。…ほんを よむ＿＿です。", "en": "What is your hobby? …Reading books.", "choices": ["の", "こと", "もの", "と"], "answer": 1, "explain": "In this lesson's pattern, V-dict + こと makes the verb a noun." },
+        { "type": "input", "prompt": "わたしの しゅみは うたを ＿＿ ことです。(うたいます)", "en": "My hobby is singing songs.", "answer": "うたう", "explain": "うたいます → うたう." },
+        { "type": "choice", "prompt": "あにの しゅみは ＿＿です。", "en": "My older brother's hobby is skiing.", "choices": ["スキー", "スキーする", "スキーを", "スキーに"], "answer": 0, "explain": "A noun can go directly before です." },
+        { "type": "input", "prompt": "わたしの しゅみは えいがを ＿＿ ことです。(みます)", "en": "My hobby is watching movies.", "answer": "みる", "explain": "みます is group II → みる." }
+      ]
+    },
+    {
+      "id": "L18-G4",
+      "pattern": "V1-dict ／ N の ／ quantity まえに、V2",
+      "meaning": "Before V1 / before N / (amount of time) ago",
+      "explanation": "V2 happens before V1. The verb before まえに is always in dictionary form, even if the sentence is past: ねる まえに (not ねた まえに). With nouns, add の: しょくじの まえに. With a length of time (3ねん, 2じかん), no の is used and the meaning is \"… ago\": 3ねん まえに にほんへ きました.",
+      "examples": [
+        { "jp": "寝る 前に、歯を 磨きます。", "kana": "ねる まえに、はを みがきます。", "en": "I brush my teeth before going to bed." },
+        { "jp": "食事の 前に、手を 洗って ください。", "kana": "しょくじの まえに、てを あらって ください。", "en": "Please wash your hands before the meal." },
+        { "jp": "3年 前に、日本へ 来ました。", "kana": "さんねん まえに、にほんへ きました。", "en": "I came to Japan three years ago." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "にほんへ ＿＿ まえに、にほんごを べんきょうしました。(きます)", "en": "I studied Japanese before coming to Japan.", "answer": "くる", "explain": "Before まえに, always use the dictionary form: くる." },
+        { "type": "choice", "prompt": "かいぎ＿＿ まえに、しりょうを コピーします。", "en": "I copy the materials before the meeting.", "choices": ["の", "が", "を", "に"], "answer": 0, "explain": "Noun + の + まえに." },
+        { "type": "choice", "prompt": "1じかん ＿＿、うちを でました。", "en": "I left home an hour ago.", "choices": ["のまえに", "まえに", "まえで", "まえの"], "answer": 1, "explain": "With a time amount, no の: 1じかん まえに." },
+        { "type": "choice", "prompt": "ねる まえに、シャワーを ＿＿。", "en": "I take a shower before going to bed.", "choices": ["あびて", "あびる", "あびます", "あびない"], "answer": 2, "explain": "The tense and politeness are shown by the main verb at the end." },
+        { "type": "input", "prompt": "ごはんを ＿＿ まえに、てを あらいます。(たべます)", "en": "I wash my hands before eating.", "answer": "たべる", "explain": "たべます → たべる." },
+        { "type": "choice", "prompt": "きのう ＿＿ まえに、にっきを かきました。", "en": "Yesterday I wrote in my diary before going to bed.", "choices": ["ねた", "ねる", "ねます", "ねて"], "answer": 1, "explain": "Even in a past sentence, the verb before まえに is dictionary form." }
+      ]
+    },
+    {
+      "id": "L18-G5",
+      "pattern": "なかなか ＋ V（negative）",
+      "meaning": "Not easily, not readily (despite expectations)",
+      "explanation": "なかなか with a negative verb means something doesn't happen as easily or quickly as hoped: バスが なかなか きません (the bus just won't come). It is often used with できません or ～ことが できません. Note that with a positive adjective, なかなか means \"quite\" (なかなか おいしい), so the meaning depends on whether a negative follows.",
+      "examples": [
+        { "jp": "日本では なかなか 馬を 見る ことが できません。", "kana": "にほんでは なかなか うまを みる ことが できません。", "en": "In Japan you don't often get to see horses." },
+        { "jp": "バスが なかなか 来ません。", "kana": "バスが なかなか きません。", "en": "The bus just isn't coming." },
+        { "jp": "夜 なかなか 寝る ことが できません。", "kana": "よる なかなか ねる ことが できません。", "en": "At night I just can't fall asleep." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "しごとが ＿＿ おわりません。", "en": "The work just won't finish.", "choices": ["なかなか", "ぜひ", "とくに", "ぜんぜん"], "answer": 0, "explain": "なかなか + negative = not easily, despite wanting it to." },
+        { "type": "choice", "prompt": "とうきょうでは なかなか ほしを みる ことが ＿＿。", "en": "In Tokyo you can rarely see the stars.", "choices": ["できます", "できません", "できる", "できて"], "answer": 1, "explain": "なかなか in this meaning needs a negative." },
+        { "type": "choice", "prompt": "この カレーは ＿＿ おいしいですね。", "en": "This curry is quite good, isn't it?", "choices": ["なかなか", "なかなかない", "ぜひ", "まだ"], "answer": 0, "explain": "With a positive adjective, なかなか means \"quite\"." },
+        { "type": "input", "prompt": "でんしゃが ＿＿ きません。(not easily)", "en": "The train just won't come.", "answer": "なかなか", "explain": "なかなか + negative." },
+        { "type": "choice", "prompt": "ふるさとへ なかなか ＿＿。", "en": "I rarely get the chance to go back to my hometown.", "choices": ["かえります", "かえりません", "かえって", "かえる"], "answer": 1, "explain": "なかなか needs a negative ending here." },
+        { "type": "choice", "prompt": "にほんの まちで うまを みる ことは ＿＿ できません。", "en": "You can't easily see horses in Japanese towns.", "choices": ["ぜひ", "とくに", "なかなか", "もう"], "answer": 2, "explain": "なかなか + できません = can't easily." }
+      ]
+    },
+    {
+      "id": "L18-G6",
+      "pattern": "ぜひ ＋ V-たいです ／ V-て ください",
+      "meaning": "By all means, definitely (strong wish or invitation)",
+      "explanation": "ぜひ strengthens a wish or request: ぜひ いきたいです (I really want to go), ぜひ きて ください (please do come). It is used with ～たい, ～て ください and similar wishes. It is not used with negative sentences or simple statements of fact; for \"definitely will happen\" use かならず instead.",
+      "examples": [
+        { "jp": "ぜひ 北海道の 牧場へ 行きたいです。", "kana": "ぜひ ほっかいどうの ぼくじょうへ いきたいです。", "en": "I'd really love to visit a ranch in Hokkaido." },
+        { "jp": "わたしの ふるさとへ ぜひ 来て ください。", "kana": "わたしの ふるさとへ ぜひ きて ください。", "en": "Please do come to my hometown." },
+        { "jp": "その 映画を ぜひ 見たいです。", "kana": "その えいがを ぜひ みたいです。", "en": "I definitely want to see that movie." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "らいねん ＿＿ にほんへ いきたいです。", "en": "Next year I'd really like to go to Japan.", "choices": ["なかなか", "ぜひ", "ぜんぜん", "あまり"], "answer": 1, "explain": "ぜひ strengthens a wish with ～たい." },
+        { "type": "choice", "prompt": "ぜひ うちへ あそびに ＿＿。", "en": "Please do come and visit my home.", "choices": ["きません", "きて ください", "こないで ください", "きました"], "answer": 1, "explain": "ぜひ goes with requests and wishes, not negatives or past facts." },
+        { "type": "input", "prompt": "＿＿ いっしょに いきたいです。(by all means)", "en": "I'd love to go together.", "answer": "ぜひ", "explain": "ぜひ + ～たいです." },
+        { "type": "choice", "prompt": "ぜひ その ピアノを ＿＿。", "en": "I'd really like to play that piano.", "choices": ["ひきたいです", "ひきません", "ひきました", "ひかないで"], "answer": 0, "explain": "ぜひ pairs with a wish (～たい)." },
+        { "type": "choice", "prompt": "ふじさんに ＿＿ のぼりたいです。", "en": "I definitely want to climb Mt. Fuji.", "choices": ["なかなか", "ぜひ", "まだ", "もう"], "answer": 1, "explain": "ぜひ expresses a strong wish." },
+        { "type": "input", "prompt": "ぜひ この ほんを ＿＿ ください。(よみます)", "en": "Please be sure to read this book.", "answer": "よんで", "explain": "よみます → よんで (て-form) + ください." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "歌", "meaning": "song, sing", "on": ["カ"], "kun": ["うた"], "words": [
+      { "word": "歌", "kana": "うた", "en": "song" },
+      { "word": "歌います", "kana": "うたいます", "en": "to sing" },
+      { "word": "歌手", "kana": "かしゅ", "en": "singer" }
+    ] },
+    { "char": "洗", "meaning": "wash", "on": ["セン"], "kun": ["あら"], "words": [
+      { "word": "洗います", "kana": "あらいます", "en": "to wash" },
+      { "word": "洗濯", "kana": "せんたく", "en": "laundry" }
+    ] },
+    { "char": "運", "meaning": "carry, luck", "on": ["ウン"], "kun": ["はこ"], "words": [
+      { "word": "運転します", "kana": "うんてんします", "en": "to drive" },
+      { "word": "運びます", "kana": "はこびます", "en": "to carry" }
+    ] },
+    { "char": "転", "meaning": "turn, roll", "on": ["テン"], "kun": ["ころ"], "words": [
+      { "word": "運転", "kana": "うんてん", "en": "driving" },
+      { "word": "自転車", "kana": "じてんしゃ", "en": "bicycle" }
+    ] },
+    { "char": "動", "meaning": "move", "on": ["ドウ"], "kun": ["うご"], "words": [
+      { "word": "動物", "kana": "どうぶつ", "en": "animal" },
+      { "word": "動きます", "kana": "うごきます", "en": "to move, to work (machine)" }
+    ] },
+    { "char": "物", "meaning": "thing", "on": ["ブツ", "モツ"], "kun": ["もの"], "words": [
+      { "word": "動物", "kana": "どうぶつ", "en": "animal" },
+      { "word": "荷物", "kana": "にもつ", "en": "luggage" },
+      { "word": "買い物", "kana": "かいもの", "en": "shopping" }
+    ] }
+  ]
+}

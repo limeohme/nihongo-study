@@ -1,0 +1,167 @@
+{
+  "lesson": 44,
+  "title": "Too Much, Easy to, and Making Changes",
+  "vocab": [
+    { "id": "L44-V001", "kana": "なきます", "kanji": "泣きます", "en": "cry", "pos": "verb1" },
+    { "id": "L44-V002", "kana": "わらいます", "kanji": "笑います", "en": "laugh, smile", "pos": "verb1" },
+    { "id": "L44-V003", "kana": "ねむります", "kanji": "眠ります", "en": "sleep", "pos": "verb1", "note": "The act of sleeping; ねます also means go to bed" },
+    { "id": "L44-V004", "kana": "かわきます", "kanji": "乾きます", "en": "(something) dries", "pos": "verb1", "note": "シャツが かわきます; のどが かわきます uses a different kanji (渇)" },
+    { "id": "L44-V005", "kana": "かわかします", "kanji": "乾かします", "en": "dry (something)", "pos": "verb1", "note": "かみを かわかします" },
+    { "id": "L44-V006", "kana": "ぬれます", "en": "get wet", "pos": "verb2" },
+    { "id": "L44-V007", "kana": "すべります", "kanji": "滑ります", "en": "slip, slide", "pos": "verb1" },
+    { "id": "L44-V008", "kana": "ちょうせつします", "kanji": "調節します", "en": "adjust", "pos": "verb3" },
+    { "id": "L44-V009", "kana": "はんぶんに します", "kanji": "半分に します", "en": "halve, cut in half", "pos": "verb3" },
+    { "id": "L44-V010", "kana": "ていねい", "kanji": "丁寧", "en": "polite, careful", "pos": "na-adj" },
+    { "id": "L44-V011", "kana": "こい", "kanji": "濃い", "en": "strong (taste), dark (color)", "pos": "i-adj" },
+    { "id": "L44-V012", "kana": "うすい", "kanji": "薄い", "en": "thin; weak (taste), pale", "pos": "i-adj" },
+    { "id": "L44-V013", "kana": "あつい", "kanji": "厚い", "en": "thick (flat things)", "pos": "i-adj", "note": "Different kanji from 暑い (hot weather)" },
+    { "id": "L44-V014", "kana": "ふとい", "kanji": "太い", "en": "thick, fat (long round things)", "pos": "i-adj" },
+    { "id": "L44-V015", "kana": "ほそい", "kanji": "細い", "en": "thin, slender", "pos": "i-adj" },
+    { "id": "L44-V016", "kana": "くうき", "kanji": "空気", "en": "air", "pos": "noun" },
+    { "id": "L44-V017", "kana": "なみだ", "kanji": "涙", "en": "tear, tears", "pos": "noun" },
+    { "id": "L44-V018", "kana": "わしょく", "kanji": "和食", "en": "Japanese food", "pos": "noun" },
+    { "id": "L44-V019", "kana": "ようしょく", "kanji": "洋食", "en": "Western food", "pos": "noun" },
+    { "id": "L44-V020", "kana": "おかず", "en": "side dish (eaten with rice)", "pos": "noun" },
+    { "id": "L44-V021", "kana": "りょう", "kanji": "量", "en": "amount, quantity", "pos": "noun" },
+    { "id": "L44-V022", "kana": "～ばい", "kanji": "～倍", "en": "～ times (as much)", "pos": "counter", "note": "2ばい = double" },
+    { "id": "L44-V023", "kana": "シングル", "en": "single room", "pos": "noun" },
+    { "id": "L44-V024", "kana": "ツイン", "en": "twin room", "pos": "noun" },
+    { "id": "L44-V025", "kana": "せんたくもの", "kanji": "洗濯物", "en": "laundry", "pos": "noun" },
+    { "id": "L44-V026", "kana": "シャンプー", "en": "shampoo", "pos": "noun" },
+    { "id": "L44-V027", "kana": "まえがみ", "kanji": "前髪", "en": "bangs, fringe", "pos": "noun" },
+    { "id": "L44-V028", "kana": "びよういん", "kanji": "美容院", "en": "hair salon", "pos": "noun", "note": "Don't confuse with びょういん (hospital)" },
+    { "id": "L44-V029", "kana": "ひょうげん", "kanji": "表現", "en": "expression", "pos": "noun" },
+    { "id": "L44-V030", "kana": "デザート", "en": "dessert", "pos": "noun" },
+    { "id": "L44-V031", "kana": "どう なさいますか", "en": "What would you like to do? (respectful)", "pos": "expression", "note": "Often asked by shop or salon staff" }
+  ],
+  "grammar": [
+    {
+      "id": "L44-G1",
+      "pattern": "V ます-stem ／ adj-stem すぎます",
+      "meaning": "do V too much; too ～",
+      "explanation": "Add すぎます to a verb's ます-stem (のみすぎます), to an い-adjective without い (おおきすぎます), or to a な-adjective without な (しずかすぎます). It always means more than is good, unlike とても, which just means \"very\". Two exceptions: いい → よすぎます and ない → なさすぎます. すぎます itself is a group II verb, so you get すぎて, すぎた and すぎない.",
+      "examples": [
+        { "jp": "昨日お酒を飲みすぎて、頭が痛いです。", "kana": "きのう おさけを のみすぎて、あたまが いたいです。", "en": "I drank too much yesterday, and my head hurts." },
+        { "jp": "このセーターはわたしには大きすぎます。", "kana": "この セーターは わたしには おおきすぎます。", "en": "This sweater is too big for me." },
+        { "jp": "この説明は複雑すぎて、わかりません。", "kana": "この せつめいは ふくざつすぎて、わかりません。", "en": "This explanation is too complicated to understand." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ケーキを ＿＿すぎて、おなかが いたいです。", "en": "I ate too much cake and my stomach hurts.", "choices": ["たべて", "たべる", "たべ"], "answer": 2, "explain": "すぎます attaches to the ます-stem." },
+        { "type": "choice", "prompt": "この コーヒーは ＿＿すぎます。", "en": "This coffee is too strong.", "choices": ["こ", "こい", "こく"], "answer": 0, "explain": "Drop the い: こい → こすぎます." },
+        { "type": "choice", "prompt": "この もんだいは ＿＿すぎます。", "en": "This problem is too complicated.", "choices": ["ふくざつな", "ふくざつ", "ふくざつに"], "answer": 1, "explain": "A な-adjective takes すぎます without な." },
+        { "type": "choice", "prompt": "この へやは せますぎて、ベッドが ＿＿。", "en": "This room is too small to fit a bed.", "choices": ["おけます", "おきます", "おけません"], "answer": 2, "explain": "すぎます points to a problem: the room is so small that a bed can't be put in." },
+        { "type": "input", "prompt": "わらい＿＿て、なみだが でました。（too much）", "en": "I laughed so much that I cried.", "answer": "すぎ", "explain": "The て-form of すぎます is すぎて." },
+        { "type": "input", "prompt": "この くつは わたしには ＿＿すぎます。（ちいさい）", "en": "These shoes are too small for me.", "answer": "ちいさ", "explain": "ちいさい drops い: ちいさすぎます." }
+      ]
+    },
+    {
+      "id": "L44-G2",
+      "pattern": "V ます-stem やすいです・にくいです",
+      "meaning": "easy to V; hard to V",
+      "explanation": "Add やすい or にくい to the ます-stem to say how easy or hard something is to do: この ペンは かきやすいです. With non-intentional verbs they mean \"tends to\" or \"doesn't easily\": この コップは われやすいです (this glass breaks easily). Both conjugate like い-adjectives (かきやすくて, かきにくくない). The thing described is normally marked with は or が, not を.",
+      "examples": [
+        { "jp": "この辞書は字が大きくて、使いやすいです。", "kana": "この じしょは じが おおきくて、つかいやすいです。", "en": "This dictionary has large print and is easy to use." },
+        { "jp": "厚いステーキは切りにくいです。", "kana": "あつい ステーキは きりにくいです。", "en": "A thick steak is hard to cut." },
+        { "jp": "雨の日は道が滑りやすいですから、気をつけてください。", "kana": "あめの ひは みちが すべりやすいですから、きを つけて ください。", "en": "Roads get slippery on rainy days, so please be careful." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この くすりは にがくて、＿＿にくいです。", "en": "This medicine is bitter and hard to swallow.", "choices": ["のみ", "のむ", "のんで"], "answer": 0, "explain": "にくい attaches to the ます-stem." },
+        { "type": "choice", "prompt": "せんせいの せつめいは とても わかり＿＿。よく わかりました。", "en": "The teacher's explanation was very easy to understand. I understood it well.", "choices": ["にくかったです", "すぎました", "やすかったです"], "answer": 2, "explain": "It was understood well, so it was easy to understand." },
+        { "type": "choice", "prompt": "うすい シャツは ＿＿やすいです。", "en": "Thin shirts dry easily.", "choices": ["かわいて", "かわき", "かわく"], "answer": 1, "explain": "かわきます → かわきやすい." },
+        { "type": "choice", "prompt": "この くつは ＿＿、いちにち あるいても つかれません。", "en": "These shoes are easy to walk in, so I don't get tired even if I walk all day.", "choices": ["あるきやすいで", "あるきやすくて", "あるきやすくで"], "answer": 1, "explain": "やすい conjugates like an い-adjective: やすくて." },
+        { "type": "input", "prompt": "この ペンは ほそすぎて、かき＿＿です。（hard to）", "en": "This pen is too thin and hard to write with.", "answer": "にくい", "accepted": ["づらい"], "explain": "\"Hard to V\" is ます-stem + にくい." },
+        { "type": "input", "prompt": "この まちは ＿＿やすいです。（すみます）", "en": "This town is easy to live in.", "answer": "すみ", "explain": "すみます → すみやすい." }
+      ]
+    },
+    {
+      "id": "L44-G3",
+      "pattern": "N を い-adj（～く）／ な-adj に ／ N に します",
+      "meaning": "make N ～; change N into ～",
+      "explanation": "Change い to く, or add に to a な-adjective or noun, and then します: みじかく します, しずかに します, はんぶんに します. Someone causes the change on purpose, so the thing takes を. Compare なります, which describes the change itself: へやが あかるく なりました (the room got brighter) and へやを あかるく しました (I made the room brighter). For いい, use よく します.",
+      "examples": [
+        { "jp": "テレビの音を小さくしてください。", "kana": "テレビの おとを ちいさく して ください。", "en": "Please turn down the TV." },
+        { "jp": "お客さんが来るので、部屋をきれいにしました。", "kana": "おきゃくさんが くるので、へやを きれいに しました。", "en": "I tidied the room because guests were coming." },
+        { "jp": "砂糖の量を半分にしました。", "kana": "さとうの りょうを はんぶんに しました。", "en": "I halved the amount of sugar." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "まえがみを もう すこし ＿＿ して ください。", "en": "Please make my bangs a little shorter.", "choices": ["みじかいに", "みじかく", "みじかくに"], "answer": 1, "explain": "い-adjective: みじかい → みじかく します." },
+        { "type": "choice", "prompt": "こどもが ねて いるので、＿＿ して ください。", "en": "The child is asleep, so please be quiet.", "choices": ["しずかに", "しずかく", "しずかな"], "answer": 0, "explain": "な-adjective + に します." },
+        { "type": "choice", "prompt": "へや＿＿ あかるく しました。", "en": "I made the room brighter.", "choices": ["が", "に", "を"], "answer": 2, "explain": "します is transitive, so the thing changed takes を." },
+        { "type": "choice", "prompt": "くすりを のんだら、げんきに ＿＿。", "en": "After taking the medicine, I got better.", "choices": ["しました", "なりました", "やりました"], "answer": 1, "explain": "The change happens to me, so なりました." },
+        { "type": "input", "prompt": "スープの あじを ＿＿ して ください。（うすい）", "en": "Please make the soup's flavor lighter.", "answer": "うすく", "explain": "うすい → うすく します." },
+        { "type": "input", "prompt": "りょうを 2ばい＿＿ します。", "en": "I'll double the amount.", "answer": "に", "explain": "Noun or quantity + に します." }
+      ]
+    },
+    {
+      "id": "L44-G4",
+      "pattern": "N に します ／ い-adj（～い）の に します",
+      "meaning": "decide on N, choose N",
+      "explanation": "N に します is also how you announce a choice, for example when ordering or shopping: わたしは わしょくに します. The noun takes に, not を. To choose \"the big one\", put の after the adjective: おおきいのに します, しずかなのに します. The question is なにに しますか or どれに しますか. Unlike N が いいです, which only gives a preference, に します is your decision.",
+      "examples": [
+        { "jp": "デザートは何にしますか。アイスクリームにします。", "kana": "デザートは なにに しますか。アイスクリームに します。", "en": "What will you have for dessert? — I'll have ice cream." },
+        { "jp": "部屋はシングルにしますか、ツインにしますか。", "kana": "へやは シングルに しますか、ツインに しますか。", "en": "Would you like a single room or a twin?" },
+        { "jp": "会議は来週の水曜日にしましょう。", "kana": "かいぎは らいしゅうの すいようびに しましょう。", "en": "Let's have the meeting next Wednesday." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "のみものは こうちゃ＿＿ します。", "en": "I'll have tea to drink.", "choices": ["が", "に", "で"], "answer": 1, "explain": "The thing you choose takes に します." },
+        { "type": "choice", "prompt": "わたしは ＿＿ に します。", "en": "I'll take the red one.", "choices": ["あかくて", "あかく", "あかいの"], "answer": 2, "explain": "Adjective + の stands for \"the ～ one\"." },
+        { "type": "choice", "prompt": "おかずは ＿＿ しますか。…てんぷらに します。", "en": "What will you have as a side dish? — I'll have tempura.", "choices": ["なにに", "なにを", "なにが"], "answer": 0, "explain": "The answer is てんぷらに, so the question is なにに." },
+        { "type": "choice", "prompt": "どれに しますか。…この ほそいの＿＿ します。", "en": "Which one will you take? — I'll take this thin one.", "choices": ["が", "に", "へ"], "answer": 1, "explain": "ほそいの (the thin one) + に します." },
+        { "type": "input", "prompt": "へやは ツイン＿＿ します。", "en": "I'll take a twin room.", "answer": "に", "explain": "N に します announces a choice." },
+        { "type": "input", "prompt": "ばんごはんは ようしょくに ＿＿。（します → let's）", "en": "Let's have Western food for dinner.", "answer": "しましょう", "accepted": ["しよう"], "explain": "\"Let's decide on ～\" is ～に しましょう." }
+      ]
+    },
+    {
+      "id": "L44-G5",
+      "pattern": "い-adj（～く）／ な-adj に V",
+      "meaning": "V in a ～ way (adjectives as adverbs)",
+      "explanation": "To describe how an action is done, turn the adjective into an adverb: い → く (はやく おきます), な → に (ていねいに かきます). The adverb goes before the verb. Sometimes it describes the result instead: おおきく かいて ください (write it so that it is big). For いい the adverb is よく. Don't use the noun-modifying form here: ていねいな かきます is wrong.",
+      "examples": [
+        { "jp": "名前をもっと大きく書いてください。", "kana": "なまえを もっと おおきく かいて ください。", "en": "Please write your name bigger." },
+        { "jp": "野菜を細く切ります。", "kana": "やさいを ほそく きります。", "en": "I cut the vegetables into thin strips." },
+        { "jp": "店の人が使い方を丁寧に説明してくれました。", "kana": "みせの ひとが つかいかたを ていねいに せつめいして くれました。", "en": "The shop assistant carefully explained how to use it." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "パンを ＿＿ きって ください。", "en": "Please cut the bread thickly.", "choices": ["あつく", "あついに", "あつい"], "answer": 0, "explain": "い-adjective as an adverb: あつい → あつく." },
+        { "type": "choice", "prompt": "じを ＿＿ かいて ください。", "en": "Please write the letters neatly.", "choices": ["きれいな", "きれく", "きれいに"], "answer": 2, "explain": "きれい is a な-adjective, so きれいに." },
+        { "type": "choice", "prompt": "みんなで ＿＿ わらいました。", "en": "We all laughed merrily.", "choices": ["たのしいに", "たのしく", "たのしいで"], "answer": 1, "explain": "たのしい → たのしく." },
+        { "type": "choice", "prompt": "パソコンを ＿＿ つかって います。", "en": "I make good use of my computer.", "choices": ["じょうずに", "じょうずな", "じょうずく"], "answer": 0, "explain": "じょうず is a な-adjective, so じょうずに." },
+        { "type": "input", "prompt": "けさは いつもより ＿＿ おきました。（はやい）", "en": "I got up earlier than usual this morning.", "answer": "はやく", "explain": "はやい → はやく." },
+        { "type": "input", "prompt": "せんせいに ＿＿ はなします。（ていねいな）", "en": "I speak politely to my teacher.", "answer": "ていねいに", "explain": "な-adjective + に." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "泣", "meaning": "cry", "on": ["キュウ"], "kun": ["なく"], "words": [
+      { "word": "泣きます", "kana": "なきます", "en": "cry" },
+      { "word": "泣き声", "kana": "なきごえ", "en": "sound of crying" }
+    ] },
+    { "char": "笑", "meaning": "laugh, smile", "on": ["ショウ"], "kun": ["わらう", "えむ"], "words": [
+      { "word": "笑います", "kana": "わらいます", "en": "laugh, smile" },
+      { "word": "笑顔", "kana": "えがお", "en": "smiling face" }
+    ] },
+    { "char": "眠", "meaning": "sleep", "on": ["ミン"], "kun": ["ねむる", "ねむい"], "words": [
+      { "word": "眠ります", "kana": "ねむります", "en": "sleep" },
+      { "word": "眠い", "kana": "ねむい", "en": "sleepy" },
+      { "word": "睡眠", "kana": "すいみん", "en": "sleep (noun)" }
+    ] },
+    { "char": "乾", "meaning": "dry", "on": ["カン"], "kun": ["かわく", "かわかす"], "words": [
+      { "word": "乾きます", "kana": "かわきます", "en": "(something) dries" },
+      { "word": "乾電池", "kana": "かんでんち", "en": "dry-cell battery" },
+      { "word": "乾杯", "kana": "かんぱい", "en": "Cheers!" }
+    ] },
+    { "char": "厚", "meaning": "thick", "on": ["コウ"], "kun": ["あつい"], "words": [
+      { "word": "厚い", "kana": "あつい", "en": "thick" },
+      { "word": "厚着", "kana": "あつぎ", "en": "wearing many layers" }
+    ] },
+    { "char": "太", "meaning": "thick, fat", "on": ["タイ", "タ"], "kun": ["ふとい", "ふとる"], "words": [
+      { "word": "太い", "kana": "ふとい", "en": "thick, fat" },
+      { "word": "太ります", "kana": "ふとります", "en": "gain weight" },
+      { "word": "太陽", "kana": "たいよう", "en": "the sun" }
+    ] },
+    { "char": "細", "meaning": "thin, fine", "on": ["サイ"], "kun": ["ほそい", "こまかい"], "words": [
+      { "word": "細い", "kana": "ほそい", "en": "thin, slender" },
+      { "word": "細かい", "kana": "こまかい", "en": "fine, detailed" }
+    ] }
+  ]
+}

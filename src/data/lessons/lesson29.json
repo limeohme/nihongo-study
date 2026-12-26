@@ -1,0 +1,174 @@
+{
+  "lesson": 29,
+  "title": "Broken, Open, Lost: Describing States",
+  "vocab": [
+    { "id": "L29-V001", "kana": "あきます", "kanji": "開きます", "en": "(a door, shop) open", "pos": "verb1", "note": "intransitive: ドアが あきます. Partner of 開けます" },
+    { "id": "L29-V002", "kana": "しまります", "kanji": "閉まります", "en": "(a door, shop) close", "pos": "verb1", "note": "intransitive partner of 閉めます" },
+    { "id": "L29-V003", "kana": "つきます", "en": "(a light) come on; (a thing) be attached", "pos": "verb1", "note": "でんきが つきます; ポケットが ついて います" },
+    { "id": "L29-V004", "kana": "きえます", "kanji": "消えます", "en": "(a light) go off; disappear", "pos": "verb2", "note": "intransitive partner of 消します" },
+    { "id": "L29-V005", "kana": "こわれます", "kanji": "壊れます", "en": "(a machine, chair) break", "pos": "verb2" },
+    { "id": "L29-V006", "kana": "こわします", "kanji": "壊します", "en": "break (a machine, building)", "pos": "verb1", "note": "transitive partner of 壊れます" },
+    { "id": "L29-V007", "kana": "われます", "kanji": "割れます", "en": "(a glass, plate) break, crack", "pos": "verb2" },
+    { "id": "L29-V008", "kana": "わります", "kanji": "割ります", "en": "break, smash (a glass, plate)", "pos": "verb1", "note": "transitive partner of 割れます" },
+    { "id": "L29-V009", "kana": "おれます", "kanji": "折れます", "en": "(a branch, stick) break, snap", "pos": "verb2" },
+    { "id": "L29-V010", "kana": "やぶれます", "kanji": "破れます", "en": "(paper, cloth) tear", "pos": "verb2" },
+    { "id": "L29-V011", "kana": "よごれます", "kanji": "汚れます", "en": "get dirty", "pos": "verb2" },
+    { "id": "L29-V012", "kana": "はずれます", "kanji": "外れます", "en": "(a button) come undone, come off", "pos": "verb2" },
+    { "id": "L29-V013", "kana": "とまります", "kanji": "止まります", "en": "(a car, elevator) stop", "pos": "verb1", "note": "same sound as 泊まります (stay overnight)" },
+    { "id": "L29-V014", "cue": "かぎが ～", "kana": "かかります", "en": "(a lock) be locked", "pos": "verb1", "note": "new meaning: かぎが かかって います = it is locked" },
+    { "id": "L29-V015", "kana": "おちます", "kanji": "落ちます", "en": "fall, drop", "pos": "verb2", "note": "Group II exception: おちて" },
+    { "id": "L29-V016", "kana": "おとします", "kanji": "落とします", "en": "drop, lose", "pos": "verb1", "note": "transitive partner of 落ちます" },
+    { "id": "L29-V017", "kana": "もえます", "kanji": "燃えます", "en": "burn", "pos": "verb2", "note": "もえる ごみ = burnable rubbish" },
+    { "id": "L29-V018", "kana": "まちがえます", "en": "make a mistake, get wrong", "pos": "verb2", "note": "みちを まちがえます" },
+    { "id": "L29-V019", "kana": "ふきます", "en": "wipe", "pos": "verb1" },
+    { "id": "L29-V020", "kana": "とりかえます", "kanji": "取り替えます", "en": "exchange, replace", "pos": "verb2" },
+    { "id": "L29-V021", "kana": "かたづけます", "kanji": "片づけます", "en": "tidy up, put away", "pos": "verb2", "note": "transitive partner of 片づきます" },
+    { "id": "L29-V022", "kana": "さら", "kanji": "皿", "en": "plate, dish", "pos": "noun", "note": "often おさら" },
+    { "id": "L29-V023", "kana": "ちゃわん", "en": "rice bowl", "pos": "noun", "note": "often おちゃわん" },
+    { "id": "L29-V024", "kana": "コップ", "en": "glass, tumbler", "pos": "noun" },
+    { "id": "L29-V025", "kana": "ガラス", "en": "glass (material)", "pos": "noun" },
+    { "id": "L29-V026", "kana": "ふくろ", "kanji": "袋", "en": "bag, sack", "pos": "noun" },
+    { "id": "L29-V027", "kana": "しょるい", "kanji": "書類", "en": "document, papers", "pos": "noun" },
+    { "id": "L29-V028", "kana": "えだ", "kanji": "枝", "en": "branch, twig", "pos": "noun" },
+    { "id": "L29-V029", "kana": "はり", "kanji": "針", "en": "needle; hand (of a clock)", "pos": "noun" },
+    { "id": "L29-V030", "kana": "えきいん", "kanji": "駅員", "en": "station staff", "pos": "noun" },
+    { "id": "L29-V031", "kana": "こうばん", "kanji": "交番", "en": "police box", "pos": "noun" },
+    { "id": "L29-V032", "kana": "わすれもの", "kanji": "忘れ物", "en": "lost item, something left behind", "pos": "noun" },
+    { "id": "L29-V033", "kana": "あみだな", "kanji": "網棚", "en": "luggage rack (on a train)", "pos": "noun" },
+    { "id": "L29-V034", "kana": "スピーチ", "en": "speech", "pos": "noun", "note": "スピーチを します" },
+    { "id": "L29-V035", "kana": "へんじ", "kanji": "返事", "en": "reply", "pos": "noun", "note": "へんじを します" },
+    { "id": "L29-V036", "kana": "にし", "kanji": "西", "en": "west", "pos": "noun" },
+    { "id": "L29-V037", "kana": "～がわ", "kanji": "～側", "en": "～ side", "pos": "other", "note": "まどがわ = the window side" },
+    { "id": "L29-V038", "kana": "たしか", "kanji": "確か", "en": "I think, if I remember correctly", "pos": "adverb" },
+    { "id": "L29-V039", "kana": "このくらい", "en": "about this much, about this size", "pos": "expression" },
+    { "id": "L29-V040", "kana": "おさきに どうぞ", "kanji": "お先に どうぞ", "en": "After you. / Please go ahead.", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L29-G1",
+      "pattern": "N が V-て います（state）",
+      "meaning": "N is in the state of having V-ed",
+      "explanation": "With verbs of change such as あきます, こわれます or よごれます, V-て います does not mean \"is doing\". It describes the result you can see now: まどが あいて います means the window is open. Use が when you simply report what you notice. When you talk about something already known, make it the topic with は: この いすは こわれて います.",
+      "examples": [
+        { "jp": "あ、かばんが開いていますよ。", "kana": "あ、かばんが あいて いますよ。", "en": "Oh, your bag is open." },
+        { "jp": "このコップは割れています。", "kana": "この コップは われて います。", "en": "This glass is broken." },
+        { "jp": "部屋の電気が消えています。", "kana": "へやの でんきが きえて います。", "en": "The light in the room is off." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "へやの ドアに かぎが ＿＿。", "en": "The door of the room is locked.", "choices": ["かかって います", "かけて います", "かかりて います"], "answer": 0, "explain": "The state uses the intransitive かかります: かかって います." },
+        { "type": "choice", "prompt": "あ、シャツ＿＿ よごれて いますよ。", "en": "Oh, your shirt is dirty.", "choices": ["を", "が", "で"], "answer": 1, "explain": "The thing in the state is the subject and takes が." },
+        { "type": "choice", "prompt": "この じどうはんばいきは ＿＿。つかえません。", "en": "This vending machine is broken. You can't use it.", "choices": ["こわします", "こわして います", "こわれて います"], "answer": 2, "explain": "The present state is こわれて います." },
+        { "type": "choice", "prompt": "この ふくろは ＿＿ いますから、つかえません。", "en": "This bag is torn, so we can't use it.", "choices": ["やぶれる", "やぶれた", "やぶり", "やぶれて"], "answer": 3, "explain": "The state is the て-form + います: やぶれて います." },
+        { "type": "input", "prompt": "きの えだが ＿＿ います。（おれます）", "en": "A branch of the tree is broken.", "answer": "おれて", "explain": "おれます is Group II: おれて." },
+        { "type": "input", "prompt": "ぎんこうは もう ＿＿ います。（しまります）", "en": "The bank is already closed.", "answer": "しまって", "explain": "しまります is Group I: しまって." }
+      ]
+    },
+    {
+      "id": "L29-G2",
+      "pattern": "N が ＋ intransitive ／ N を ＋ transitive",
+      "meaning": "something happens / someone does something to it",
+      "explanation": "Many verbs come in pairs. The transitive verb is about a person acting on a thing and takes を: ドアを あけます. The intransitive verb is about the thing itself and takes が: ドアが あきます. Useful pairs (transitive／intransitive) are しめます／しまります, けします／きえます, つけます／つきます, こわします／こわれます, わります／われます and おとします／おちます. There is no single rule for which ending is which, so learn each pair with its particle.",
+      "examples": [
+        { "jp": "わたしが窓を閉めました。", "kana": "わたしが まどを しめました。", "en": "I closed the window." },
+        { "jp": "風で窓が閉まりました。", "kana": "かぜで まどが しまりました。", "en": "The window closed because of the wind." },
+        { "jp": "このボタンを押すと、電気がつきます。", "kana": "この ボタンを おすと、でんきが つきます。", "en": "If you press this button, the light comes on." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ねる まえに、でんき＿＿ けして ください。", "en": "Please turn off the light before you go to bed.", "choices": ["が", "を", "に"], "answer": 1, "explain": "けします is transitive, so its object takes を." },
+        { "type": "choice", "prompt": "この ドアは まえに たつと、＿＿。", "en": "This door opens when you stand in front of it.", "choices": ["あきます", "あけます", "しめます"], "answer": 0, "explain": "The door opens by itself: intransitive あきます." },
+        { "type": "choice", "prompt": "たなから ほんが ＿＿。", "en": "A book fell from the shelf.", "choices": ["おとしました", "おしました", "おちました"], "answer": 2, "explain": "With が and no person acting, use the intransitive おちます." },
+        { "type": "choice", "prompt": "おとうとが わたしの カメラを ＿＿。", "en": "My younger brother broke my camera.", "choices": ["こわれました", "こわしました", "われました"], "answer": 1, "explain": "A person does it to an object with を: こわします." },
+        { "type": "input", "prompt": "くらいですから、でんき＿＿ つけましょう。", "en": "It's dark, so let's turn on the light.", "answer": "を", "explain": "つけます is transitive, so its object takes を." },
+        { "type": "input", "prompt": "でんしゃの ドア＿＿ しまります。ごちゅうい ください。", "en": "The train doors are closing. Please be careful.", "answer": "が", "explain": "しまります is intransitive, so ドア takes が." }
+      ]
+    },
+    {
+      "id": "L29-G3",
+      "pattern": "V-て しまいました／しまいます（completion）",
+      "meaning": "have finished V-ing completely; will get V finished",
+      "explanation": "V-て しまいました stresses that an action is completely finished, often with もう or ぜんぶ: しゅくだいは もう やって しまいました. For the future, V-て しまいます or V-て しまいましょう means you will get something finished: ひるまでに かいて しまいます. Plain V-ました only says that something happened. With this meaning the verb is normally something you do on purpose.",
+      "examples": [
+        { "jp": "その本はもう全部読んでしまいました。", "kana": "その ほんは もう ぜんぶ よんで しまいました。", "en": "I've already finished reading that whole book." },
+        { "jp": "出かける前に、部屋を片づけてしまいます。", "kana": "でかける まえに、へやを かたづけて しまいます。", "en": "I'll finish tidying the room before I go out." },
+        { "jp": "この仕事を今日中にやってしまいましょう。", "kana": "この しごとを きょうじゅうに やって しまいましょう。", "en": "Let's get this work finished today." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "レポートは もう ＿＿ しまいました。", "en": "I've already finished writing the report.", "choices": ["かき", "かいて", "かいた"], "answer": 1, "explain": "しまいました follows the て-form." },
+        { "type": "choice", "prompt": "ケーキは もう ぜんぶ ＿＿。ひとつも ありません。", "en": "I've already eaten all the cake. There isn't a single piece.", "choices": ["たべて いません", "たべたいです", "たべて しまいました"], "answer": 2, "explain": "Everything is finished, so たべて しまいました." },
+        { "type": "choice", "prompt": "ひるごはんまでに この しょるいを よんで ＿＿。", "en": "I'll finish reading these documents by lunch.", "choices": ["しまいます", "しまいました", "しまって いました"], "answer": 0, "explain": "It's a future completion, so use しまいます." },
+        { "type": "choice", "prompt": "いっしょに のみに いきませんか。すみません。この しごとを ＿＿ しまいますから、おさきに どうぞ。", "en": "Shall we go for a drink? — Sorry, I'm going to finish this work, so please go ahead.", "choices": ["やる", "やり", "やって"], "answer": 2, "explain": "やります → やって しまいます." },
+        { "type": "input", "prompt": "おさらは もう ＿＿ しまいました。（あらいます）", "en": "I've already finished washing the dishes.", "answer": "あらって", "explain": "あらいます → あらって." },
+        { "type": "input", "prompt": "かんじは ぜんぶ ＿＿ しまいました。（おぼえます）", "en": "I've memorized all the kanji.", "answer": "おぼえて", "explain": "おぼえます is Group II: おぼえて." }
+      ]
+    },
+    {
+      "id": "L29-G4",
+      "pattern": "V-て しまいました（regret）",
+      "meaning": "V-ed, unfortunately / by mistake",
+      "explanation": "The same form also shows regret or embarrassment about something that went wrong: さいふを おとして しまいました. With verbs like わすれます, なくします, まちがえます and こわれます, this is nearly always the meaning. Plain おとしました just gives the fact, while おとして しまいました adds \"oh no\". Context decides between regret and completion.",
+      "examples": [
+        { "jp": "電車に傘を忘れてしまいました。", "kana": "でんしゃに かさを わすれて しまいました。", "en": "I left my umbrella on the train." },
+        { "jp": "母の大切な皿を割ってしまいました。", "kana": "ははの たいせつな さらを わって しまいました。", "en": "I broke my mother's precious plate." },
+        { "jp": "道を間違えてしまって、遅れました。", "kana": "みちを まちがえて しまって、おくれました。", "en": "I took the wrong road and was late." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "どう したんですか。かぎを ＿＿ しまったんです。", "en": "What's wrong? — I've lost my key.", "choices": ["なくして", "なくし", "なくなって"], "answer": 0, "explain": "かぎを takes the transitive なくします: なくして しまいました." },
+        { "type": "choice", "prompt": "あたらしい パソコンが ＿＿。", "en": "My new computer has broken, unfortunately.", "choices": ["こわれて ください", "こわれて しまいました", "こわして しまいました"], "answer": 1, "explain": "パソコンが is the subject, so use the intransitive こわれます." },
+        { "type": "choice", "prompt": "すみません。じかんを ＿＿ しまいました。", "en": "I'm sorry. I got the time wrong.", "choices": ["まちがいて", "まちがえた", "まちがえて"], "answer": 2, "explain": "まちがえます is Group II: まちがえて." },
+        { "type": "choice", "prompt": "やくそくを ＿＿。ほんとうに すみません。", "en": "I forgot our appointment. I'm truly sorry.", "choices": ["わすれないで ください", "わすれて しまいました", "わすれても いいです"], "answer": 1, "explain": "An apology for a mistake fits わすれて しまいました." },
+        { "type": "input", "prompt": "どこかで さいふを ＿＿ しまいました。（おとします）", "en": "I dropped my wallet somewhere.", "answer": "おとして", "explain": "おとします is Group I: おとして." },
+        { "type": "input", "prompt": "でんしゃで ねて ＿＿、えきを まちがえました。（しまいます → て-form）", "en": "I fell asleep on the train and got the station wrong.", "answer": "しまって", "explain": "しまいます is Group I, so its て-form is しまって." }
+      ]
+    },
+    {
+      "id": "L29-G5",
+      "pattern": "どこかで／どこかに",
+      "meaning": "somewhere (with the particle the verb needs)",
+      "explanation": "どこか means \"somewhere\", and most particles come after か: どこかで, どこかに. Choose the particle by the verb: で for where an action happens (どこかで おとしました), に for where something is or ends up (どこかに あります). With いきます, へ or に is often dropped: どこか いきましたか. Don't put the particle before か, because どこでか is wrong.",
+      "examples": [
+        { "jp": "どこかで財布を落としてしまいました。", "kana": "どこかで さいふを おとして しまいました。", "en": "I've dropped my wallet somewhere." },
+        { "jp": "この近くのどこかに交番がありますか。", "kana": "この ちかくの どこかに こうばんが ありますか。", "en": "Is there a police box somewhere near here?" },
+        { "jp": "あの人にどこかで会いました。", "kana": "あの ひとに どこかで あいました。", "en": "I've met that person somewhere." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "どこか＿＿ コーヒーを のみませんか。", "en": "Shall we have a coffee somewhere?", "choices": ["に", "を", "で"], "answer": 2, "explain": "Drinking is an action, so its place takes で." },
+        { "type": "choice", "prompt": "めがねは この へやの どこか＿＿ あります。", "en": "My glasses are somewhere in this room.", "choices": ["に", "で", "を"], "answer": 0, "explain": "あります shows location, so use に." },
+        { "type": "choice", "prompt": "＿＿ かさを わすれて しまいました。", "en": "I've left my umbrella somewhere.", "choices": ["どこにか", "どこかに", "どこも"], "answer": 1, "explain": "The particle comes after か: どこかに." },
+        { "type": "choice", "prompt": "この うたは ＿＿ ききました。", "en": "I've heard this song somewhere.", "choices": ["どこかで", "どこでか", "どこかを"], "answer": 0, "explain": "Hearing is an action, so どこかで." },
+        { "type": "input", "prompt": "えきの どこか＿＿ きっぷを おとしました。", "en": "I dropped my ticket somewhere in the station.", "answer": "で", "accepted": ["に"], "explain": "The place where the dropping happened takes で." },
+        { "type": "input", "prompt": "くるまを ＿＿ とめましょう。（somewhere）", "en": "Let's park the car somewhere.", "answer": "どこかに", "accepted": ["どこかへ", "どこか"], "explain": "The place where you leave the car takes に." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "開", "meaning": "open", "on": ["カイ"], "kun": ["あく", "あける", "ひらく"], "words": [
+      { "word": "開く", "kana": "あく", "en": "to open (intransitive)" },
+      { "word": "開ける", "kana": "あける", "en": "to open (transitive)" },
+      { "word": "開店", "kana": "かいてん", "en": "opening of a shop" }
+    ] },
+    { "char": "閉", "meaning": "close", "on": ["ヘイ"], "kun": ["しまる", "しめる", "とじる"], "words": [
+      { "word": "閉まる", "kana": "しまる", "en": "to close (intransitive)" },
+      { "word": "閉める", "kana": "しめる", "en": "to close (transitive)" },
+      { "word": "閉店", "kana": "へいてん", "en": "closing of a shop" }
+    ] },
+    { "char": "消", "meaning": "go out, erase", "on": ["ショウ"], "kun": ["きえる", "けす"], "words": [
+      { "word": "消える", "kana": "きえる", "en": "to go off, to disappear" },
+      { "word": "消す", "kana": "けす", "en": "to turn off, to erase" },
+      { "word": "消しゴム", "kana": "けしゴム", "en": "eraser" }
+    ] },
+    { "char": "落", "meaning": "fall, drop", "on": ["ラク"], "kun": ["おちる", "おとす"], "words": [
+      { "word": "落ちる", "kana": "おちる", "en": "to fall" },
+      { "word": "落とす", "kana": "おとす", "en": "to drop, to lose" }
+    ] },
+    { "char": "駅", "meaning": "station", "on": ["エキ"], "kun": [], "words": [
+      { "word": "駅", "kana": "えき", "en": "station" },
+      { "word": "駅員", "kana": "えきいん", "en": "station staff" },
+      { "word": "駅前", "kana": "えきまえ", "en": "area in front of the station" }
+    ] },
+    { "char": "棚", "meaning": "shelf", "on": [], "kun": ["たな"], "words": [
+      { "word": "棚", "kana": "たな", "en": "shelf" },
+      { "word": "本棚", "kana": "ほんだな", "en": "bookshelf" },
+      { "word": "網棚", "kana": "あみだな", "en": "luggage rack" }
+    ] }
+  ]
+}

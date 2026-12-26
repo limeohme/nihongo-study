@@ -1,0 +1,199 @@
+{
+  "lesson": 6,
+  "title": "Doing things together",
+  "vocab": [
+    { "id": "L06-V001", "kana": "たべます", "kanji": "食べます", "en": "eat", "pos": "verb2" },
+    { "id": "L06-V002", "kana": "のみます", "kanji": "飲みます", "en": "drink", "pos": "verb1" },
+    { "id": "L06-V003", "kana": "すいます", "kanji": "吸います", "en": "smoke (a cigarette)", "pos": "verb1", "note": "たばこを すいます" },
+    { "id": "L06-V004", "kana": "みます", "kanji": "見ます", "en": "see, watch, look at", "pos": "verb2" },
+    { "id": "L06-V005", "kana": "ききます", "kanji": "聞きます", "en": "listen, hear", "pos": "verb1" },
+    { "id": "L06-V006", "kana": "よみます", "kanji": "読みます", "en": "read", "pos": "verb1" },
+    { "id": "L06-V007", "kana": "かきます", "kanji": "書きます", "en": "write, draw", "pos": "verb1" },
+    { "id": "L06-V008", "kana": "かいます", "kanji": "買います", "en": "buy", "pos": "verb1" },
+    { "id": "L06-V009", "kana": "とります", "kanji": "撮ります", "en": "take (a photo)", "pos": "verb1", "note": "しゃしんを とります" },
+    { "id": "L06-V010", "kana": "します", "en": "do", "pos": "verb3" },
+    { "id": "L06-V011", "kana": "あいます", "kanji": "会います", "en": "meet (a person)", "pos": "verb1", "note": "ともだちに あいます" },
+    { "id": "L06-V012", "kana": "ごはん", "en": "meal, cooked rice", "pos": "noun" },
+    { "id": "L06-V013", "kana": "あさごはん", "kanji": "朝ごはん", "en": "breakfast", "pos": "noun" },
+    { "id": "L06-V014", "kana": "ひるごはん", "kanji": "昼ごはん", "en": "lunch", "pos": "noun" },
+    { "id": "L06-V015", "kana": "ばんごはん", "kanji": "晩ごはん", "en": "dinner", "pos": "noun" },
+    { "id": "L06-V016", "kana": "パン", "en": "bread", "pos": "noun" },
+    { "id": "L06-V017", "kana": "たまご", "kanji": "卵", "en": "egg", "pos": "noun" },
+    { "id": "L06-V018", "kana": "にく", "kanji": "肉", "en": "meat", "pos": "noun" },
+    { "id": "L06-V019", "kana": "さかな", "kanji": "魚", "en": "fish", "pos": "noun" },
+    { "id": "L06-V020", "kana": "やさい", "kanji": "野菜", "en": "vegetables", "pos": "noun" },
+    { "id": "L06-V021", "kana": "くだもの", "kanji": "果物", "en": "fruit", "pos": "noun" },
+    { "id": "L06-V022", "kana": "みず", "kanji": "水", "en": "water", "pos": "noun" },
+    { "id": "L06-V023", "kana": "おちゃ", "kanji": "お茶", "en": "tea, green tea", "pos": "noun" },
+    { "id": "L06-V024", "kana": "こうちゃ", "kanji": "紅茶", "en": "black tea", "pos": "noun" },
+    { "id": "L06-V025", "kana": "ぎゅうにゅう", "kanji": "牛乳", "en": "milk", "pos": "noun" },
+    { "id": "L06-V026", "kana": "ジュース", "en": "juice", "pos": "noun" },
+    { "id": "L06-V027", "kana": "ビール", "en": "beer", "pos": "noun" },
+    { "id": "L06-V028", "kana": "おさけ", "kanji": "お酒", "en": "alcohol, sake", "pos": "noun" },
+    { "id": "L06-V029", "kana": "たばこ", "en": "cigarette, tobacco", "pos": "noun" },
+    { "id": "L06-V030", "kana": "てがみ", "kanji": "手紙", "en": "letter", "pos": "noun" },
+    { "id": "L06-V031", "kana": "レポート", "en": "report", "pos": "noun" },
+    { "id": "L06-V032", "kana": "しゃしん", "kanji": "写真", "en": "photograph", "pos": "noun" },
+    { "id": "L06-V033", "kana": "ビデオ", "en": "video", "pos": "noun" },
+    { "id": "L06-V034", "kana": "みせ", "kanji": "店", "en": "shop, store", "pos": "noun" },
+    { "id": "L06-V035", "kana": "にわ", "kanji": "庭", "en": "garden", "pos": "noun" },
+    { "id": "L06-V036", "kana": "しゅくだい", "kanji": "宿題", "en": "homework", "pos": "noun", "note": "しゅくだいを します" },
+    { "id": "L06-V037", "kana": "テニス", "en": "tennis", "pos": "noun", "note": "テニスを します" },
+    { "id": "L06-V038", "kana": "サッカー", "en": "soccer, football", "pos": "noun" },
+    { "id": "L06-V039", "kana": "おはなみ", "kanji": "お花見", "en": "cherry-blossom viewing", "pos": "noun" },
+    { "id": "L06-V040", "kana": "なに", "kanji": "何", "en": "what", "pos": "pronoun" },
+    { "id": "L06-V041", "kana": "いっしょに", "en": "together", "pos": "adverb" },
+    { "id": "L06-V042", "kana": "ちょっと", "en": "a little, a while", "pos": "adverb", "note": "also used to softly decline: ちょっと…" },
+    { "id": "L06-V043", "kana": "いつも", "en": "always, usually", "pos": "adverb" },
+    { "id": "L06-V044", "kana": "ときどき", "kanji": "時々", "en": "sometimes", "pos": "adverb" },
+    { "id": "L06-V045", "kana": "いいですね", "en": "That sounds good.", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L06-G1",
+      "pattern": "N を V",
+      "meaning": "を marks the direct object of an action.",
+      "explanation": "The particle を (pronounced 'o') marks the thing an action is done to: パンを たべます means 'eat bread'. The order is noun + を + verb. Always write it with the special kana を, never with お, even though they sound the same. Movement verbs like いきます and かえります do not take を for the destination; they use へ.",
+      "examples": [
+        { "jp": "毎朝 パンを 食べます。", "kana": "まいあさ パンを たべます。", "en": "I eat bread every morning." },
+        { "jp": "夜 音楽を 聞きます。", "kana": "よる おんがくを ききます。", "en": "I listen to music at night." },
+        { "jp": "わたしは お酒を 飲みません。", "kana": "わたしは おさけを のみません。", "en": "I don't drink alcohol." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "コーヒー＿＿ のみます。", "en": "I drink coffee.", "choices": ["を", "へ", "に"], "answer": 0, "explain": "コーヒー is the thing being drunk, so it takes を." },
+        { "type": "choice", "prompt": "まいばん テレビを ＿＿。", "en": "I watch TV every evening.", "choices": ["いきます", "みます", "きます"], "answer": 1, "explain": "You watch (みます) TV; いきます and きます do not take an object with を." },
+        { "type": "choice", "prompt": "ははに てがみを ＿＿。", "en": "I write a letter to my mother.", "choices": ["のみます", "ねます", "かきます", "かえります"], "answer": 2, "explain": "A letter is written: てがみを かきます." },
+        { "type": "choice", "prompt": "としょかん＿＿ いきます。", "en": "I go to the library.", "choices": ["を", "へ", "と"], "answer": 1, "explain": "A destination with a movement verb takes へ, not を." },
+        { "type": "input", "prompt": "しんぶん＿＿ よみます。", "en": "I read the newspaper.", "answer": "を", "explain": "The newspaper is the object of よみます, so use を." },
+        { "type": "input", "prompt": "Make it negative: みずを のみます → みずを ＿＿。", "en": "I don't drink water.", "answer": "のみません", "explain": "The negative of ～ます is ～ません." }
+      ]
+    },
+    {
+      "id": "L06-G2",
+      "pattern": "なにを しますか",
+      "meaning": "What do you do? / What will you do?",
+      "explanation": "します means 'do'. To ask about someone's activities, say なにを しますか, usually with a time word such as あした or にちようび. Many activities are expressed as N を します: テニスを します (play tennis), しゅくだいを します (do homework). Answer with the activity itself; don't start with はい or いいえ, because this is not a yes/no question.",
+      "examples": [
+        { "jp": "日曜日 何を しますか。テニスを します。", "kana": "にちようび なにを しますか。テニスを します。", "en": "What will you do on Sunday? I'll play tennis." },
+        { "jp": "今晩 宿題を します。", "kana": "こんばん しゅくだいを します。", "en": "I'll do my homework tonight." },
+        { "jp": "きのうの 晩 何を しましたか。", "kana": "きのうの ばん なにを しましたか。", "en": "What did you do yesterday evening?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "あした なに＿＿ しますか。", "en": "What will you do tomorrow?", "choices": ["を", "が", "で"], "answer": 0, "explain": "なに is the object of します, so it takes を." },
+        { "type": "choice", "prompt": "A: どようび なにを しますか。 B: ＿＿。", "en": "A: What will you do on Saturday? B: I'll play soccer.", "choices": ["なにを します", "はい、します", "サッカーを します"], "answer": 2, "explain": "Answer a なに question with the activity, not with はい." },
+        { "type": "choice", "prompt": "ともだちと テニスを ＿＿。", "en": "I play tennis with a friend.", "choices": ["ききます", "します", "よみます"], "answer": 1, "explain": "Sports are 'done' in Japanese: テニスを します." },
+        { "type": "choice", "prompt": "けさ ＿＿を しましたか。", "en": "What did you do this morning?", "choices": ["どこ", "いつ", "だれ", "なに"], "answer": 3, "explain": "To ask what activity someone did, use なにを しましたか." },
+        { "type": "input", "prompt": "まいばん しゅくだい＿＿ します。", "en": "I do homework every evening.", "answer": "を", "explain": "しゅくだい is the object of します." },
+        { "type": "input", "prompt": "Past form: きのう なにを しましたか。サッカーを ＿＿。", "en": "What did you do yesterday? I played soccer.", "answer": "しました", "explain": "The past of します is しました." }
+      ]
+    },
+    {
+      "id": "L06-G3",
+      "pattern": "place で V",
+      "meaning": "で marks the place where an action happens.",
+      "explanation": "When you say where an action takes place, put で after the place: としょかんで ほんを よみます (read a book at the library). Do not confuse it with へ, which marks a destination you move toward. A common mistake is using に for the place of an action; に is used for where something exists (lesson 10), but actions like eating, buying or studying take で.",
+      "examples": [
+        { "jp": "駅で 新聞を 買います。", "kana": "えきで しんぶんを かいます。", "en": "I buy a newspaper at the station." },
+        { "jp": "図書館で 本を 読みます。", "kana": "としょかんで ほんを よみます。", "en": "I read books at the library." },
+        { "jp": "どこで その 写真を 撮りましたか。", "kana": "どこで その しゃしんを とりましたか。", "en": "Where did you take that photo?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "デパート＿＿ くつを かいます。", "en": "I buy shoes at the department store.", "choices": ["へ", "で", "を"], "answer": 1, "explain": "Buying is an action, and its location takes で." },
+        { "type": "choice", "prompt": "こうえん＿＿ しゃしんを とります。", "en": "I take photos in the park.", "choices": ["で", "へ", "に", "を"], "answer": 0, "explain": "The park is where the action happens, so use で." },
+        { "type": "choice", "prompt": "＿＿で ひるごはんを たべますか。", "en": "Where do you eat lunch?", "choices": ["いつ", "だれ", "どこ"], "answer": 2, "explain": "どこで asks where an action takes place." },
+        { "type": "choice", "prompt": "うち＿＿ ビデオを みます。", "en": "I watch videos at home.", "choices": ["へ", "を", "で"], "answer": 2, "explain": "うちへ is for going home; for doing something at home, use うちで." },
+        { "type": "input", "prompt": "がっこう＿＿ にほんごを べんきょうします。", "en": "I study Japanese at school.", "answer": "で", "explain": "The place of studying takes で." },
+        { "type": "input", "prompt": "レストラン＿＿ ばんごはんを たべました。", "en": "I ate dinner at a restaurant.", "answer": "で", "explain": "The place where you ate takes で." }
+      ]
+    },
+    {
+      "id": "L06-G4",
+      "pattern": "V-ませんか",
+      "meaning": "Won't you…? / Would you like to…? (invitation)",
+      "explanation": "To invite someone politely, change ～ます to ～ませんか: いっしょに たべませんか. Although it looks negative, it is not asking 'don't you eat?' — it is a friendly invitation that leaves the choice to the listener. To accept, say ええ、いいですね or ええ、～ましょう. To decline gently, Japanese speakers often say ちょっと… and leave the sentence unfinished instead of saying a direct 'no'.",
+      "examples": [
+        { "jp": "いっしょに 昼ごはんを 食べませんか。", "kana": "いっしょに ひるごはんを たべませんか。", "en": "Would you like to have lunch together?" },
+        { "jp": "あした 京都へ 行きませんか。", "kana": "あした きょうとへ いきませんか。", "en": "Why don't we go to Kyoto tomorrow?" },
+        { "jp": "土曜日 いっしょに テニスを しませんか。", "kana": "どようび いっしょに テニスを しませんか。", "en": "Would you like to play tennis together on Saturday?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "いっしょに コーヒーを ＿＿。", "en": "Would you like to have coffee together?", "choices": ["のみませんか", "のみません", "のみました"], "answer": 0, "explain": "An invitation ends in ～ませんか." },
+        { "type": "choice", "prompt": "A: いっしょに えいがを みませんか。 B: ええ、＿＿。", "en": "A: Would you like to see a movie together? B: Yes, that sounds good.", "choices": ["そうですか", "みません", "いいですね"], "answer": 2, "explain": "いいですね is the natural way to accept an invitation." },
+        { "type": "choice", "prompt": "A: あした テニスを しませんか。 B: すみません、あしたは ＿＿。", "en": "A: Want to play tennis tomorrow? B: Sorry, tomorrow is a bit…", "choices": ["ちょっと…", "いいですね", "しましょう"], "answer": 0, "explain": "ちょっと… is a soft, polite way to decline." },
+        { "type": "choice", "prompt": "にちようび いっしょに こうえんへ ＿＿。", "en": "Why don't we go to the park together on Sunday?", "choices": ["いきました", "いきませんか", "いきません"], "answer": 1, "explain": "いっしょに + ～ませんか makes an invitation." },
+        { "type": "input", "prompt": "Make an invitation (みます): いっしょに えいがを ＿＿。", "en": "Would you like to watch a movie together?", "answer": "みませんか", "explain": "Change ～ます to ～ませんか." },
+        { "type": "input", "prompt": "いっしょに おちゃを のみ＿＿か。", "en": "Would you like to have tea together?", "answer": "ません", "explain": "のみます → のみませんか." }
+      ]
+    },
+    {
+      "id": "L06-G5",
+      "pattern": "V-ましょう",
+      "meaning": "Let's…",
+      "explanation": "Change ～ます to ～ましょう to say 'let's do it': いきましょう (let's go). It is used to actively agree to an invitation (ええ、たべましょう) or to propose something when you expect the other person to agree. Compared with ～ませんか, ～ましょう pushes a little more, so ～ませんか is safer when you first invite someone. ～ましょうか turns it into a question: 'Shall we…?'",
+      "examples": [
+        { "jp": "ちょっと 休みましょう。", "kana": "ちょっと やすみましょう。", "en": "Let's take a short break." },
+        { "jp": "駅で 会いましょう。", "kana": "えきで あいましょう。", "en": "Let's meet at the station." },
+        { "jp": "いっしょに 帰りませんか。ええ、帰りましょう。", "kana": "いっしょに かえりませんか。ええ、かえりましょう。", "en": "Shall we go home together? Yes, let's." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "じゃ、さんじに ＿＿。", "en": "Well then, let's meet at three.", "choices": ["あいました", "あいません", "あいましょう"], "answer": 2, "explain": "～ましょう means 'let's'." },
+        { "type": "choice", "prompt": "A: いっしょに ひるごはんを たべませんか。 B: ええ、＿＿。", "en": "A: Would you like to have lunch together? B: Yes, let's eat.", "choices": ["たべません", "たべましょう", "たべましたか"], "answer": 1, "explain": "Accept an invitation with ええ、～ましょう." },
+        { "type": "choice", "prompt": "Let's take a photo! → ＿＿。", "en": "Let's take a photo!", "choices": ["しゃしんを とりました", "しゃしんを とりませんか", "しゃしんを とりましょう"], "answer": 2, "explain": "'Let's' is ～ましょう; ～ませんか is an invitation question." },
+        { "type": "choice", "prompt": "A: どこで あいましょうか。 B: えきで ＿＿。", "en": "A: Where shall we meet? B: Let's meet at the station.", "choices": ["あいますか", "あいましょう", "あいませんでした"], "answer": 1, "explain": "Answer 'Where shall we…?' with ～ましょう." },
+        { "type": "input", "prompt": "Make the 'let's' form: よみます → ＿＿", "en": "Let's read.", "answer": "よみましょう", "explain": "Replace ます with ましょう." },
+        { "type": "input", "prompt": "A: いっしょに べんきょうしませんか。 B: ええ、べんきょう＿＿。", "en": "A: Shall we study together? B: Yes, let's study.", "answer": "しましょう", "explain": "します → しましょう." }
+      ]
+    },
+    {
+      "id": "L06-G6",
+      "pattern": "なにか／どこか",
+      "meaning": "something / somewhere",
+      "explanation": "Adding か to a question word makes an indefinite word: なにか (something), どこか (somewhere). The particles を and へ after them are usually dropped: なにか たべますか. Because these questions ask 'Do you … anything/anywhere?', they are yes/no questions, so the answer starts with はい or いいえ. For 'nothing' or 'nowhere' in a negative answer, use なにも or どこも with a negative verb, not なにか or どこか.",
+      "examples": [
+        { "jp": "何か 飲みますか。はい、お茶を お願いします。", "kana": "なにか のみますか。はい、おちゃを おねがいします。", "en": "Would you like something to drink? Yes, tea, please." },
+        { "jp": "日曜日 どこか 行きましたか。いいえ、どこも 行きませんでした。", "kana": "にちようび どこか いきましたか。いいえ、どこも いきませんでした。", "en": "Did you go anywhere on Sunday? No, I didn't go anywhere." },
+        { "jp": "けさ 何か 食べましたか。いいえ、何も 食べませんでした。", "kana": "けさ なにか たべましたか。いいえ、なにも たべませんでした。", "en": "Did you eat anything this morning? No, I didn't eat anything." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "＿＿ たべますか。はい、パンを たべます。", "en": "Will you eat something? Yes, I'll eat bread.", "choices": ["なにか", "なにを", "なにも"], "answer": 0, "explain": "The answer starts with はい, so the question is the yes/no question なにか." },
+        { "type": "choice", "prompt": "なつやすみに どこか いきましたか。＿＿、ほっかいどうへ いきました。", "en": "Did you go anywhere during the summer holidays? Yes, I went to Hokkaido.", "choices": ["いいえ", "はい", "どこ"], "answer": 1, "explain": "どこか questions are answered with はい or いいえ; here the person did go somewhere." },
+        { "type": "choice", "prompt": "きのう どこか いきましたか。いいえ、＿＿ いきませんでした。", "en": "Did you go anywhere yesterday? No, I didn't go anywhere.", "choices": ["どこで", "どこか", "どこも"], "answer": 2, "explain": "'Nowhere' with a negative verb is どこも." },
+        { "type": "choice", "prompt": "A: ＿＿ のみませんか。 B: ええ、コーヒーを のみましょう。", "en": "A: Shall we drink something? B: Sure, let's have coffee.", "choices": ["なにで", "なにか", "だれか"], "answer": 1, "explain": "なにか means 'something'." },
+        { "type": "input", "prompt": "＿＿ かいましたか。はい、くつを かいました。", "en": "Did you buy anything? Yes, I bought shoes.", "answer": "なにか", "explain": "A yes/no question about 'something' uses なにか." },
+        { "type": "input", "prompt": "いいえ、なに＿＿ たべませんでした。", "en": "No, I didn't eat anything.", "answer": "も", "explain": "なにも + negative verb means 'nothing'." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "食", "meaning": "eat, food", "on": ["ショク"], "kun": ["たべる"], "words": [
+      { "word": "食べます", "kana": "たべます", "en": "eat" },
+      { "word": "食堂", "kana": "しょくどう", "en": "dining hall, cafeteria" },
+      { "word": "食事", "kana": "しょくじ", "en": "meal" }
+    ] },
+    { "char": "飲", "meaning": "drink", "on": ["イン"], "kun": ["のむ"], "words": [
+      { "word": "飲みます", "kana": "のみます", "en": "drink" },
+      { "word": "飲み物", "kana": "のみもの", "en": "a drink, beverage" }
+    ] },
+    { "char": "見", "meaning": "see, look", "on": ["ケン"], "kun": ["みる", "みせる"], "words": [
+      { "word": "見ます", "kana": "みます", "en": "see, watch" },
+      { "word": "お花見", "kana": "おはなみ", "en": "cherry-blossom viewing" },
+      { "word": "見学", "kana": "けんがく", "en": "study visit, tour" }
+    ] },
+    { "char": "聞", "meaning": "hear, listen, ask", "on": ["ブン", "モン"], "kun": ["きく"], "words": [
+      { "word": "聞きます", "kana": "ききます", "en": "listen, hear" },
+      { "word": "新聞", "kana": "しんぶん", "en": "newspaper" }
+    ] },
+    { "char": "読", "meaning": "read", "on": ["ドク"], "kun": ["よむ"], "words": [
+      { "word": "読みます", "kana": "よみます", "en": "read" },
+      { "word": "読書", "kana": "どくしょ", "en": "reading (books)" }
+    ] },
+    { "char": "書", "meaning": "write", "on": ["ショ"], "kun": ["かく"], "words": [
+      { "word": "書きます", "kana": "かきます", "en": "write" },
+      { "word": "辞書", "kana": "じしょ", "en": "dictionary" }
+    ] },
+    { "char": "買", "meaning": "buy", "on": ["バイ"], "kun": ["かう"], "words": [
+      { "word": "買います", "kana": "かいます", "en": "buy" },
+      { "word": "買い物", "kana": "かいもの", "en": "shopping" }
+    ] }
+  ]
+}

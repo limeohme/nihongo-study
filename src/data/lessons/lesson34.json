@@ -1,0 +1,157 @@
+{
+  "lesson": 34,
+  "title": "Following Instructions",
+  "vocab": [
+    { "id": "L34-V001", "kana": "みがきます", "kanji": "磨きます", "en": "brush (teeth), polish", "pos": "verb1", "note": "はを みがきます" },
+    { "id": "L34-V002", "kana": "くみたてます", "kanji": "組み立てます", "en": "assemble, put together", "pos": "verb2" },
+    { "id": "L34-V003", "kana": "おります", "kanji": "折ります", "en": "fold, bend, break (a long thing)", "pos": "verb1", "note": "Not the same verb as おります (get off, 降ります), which is group II." },
+    { "id": "L34-V004", "kana": "きが つきます", "kanji": "気が つきます", "en": "notice, become aware", "pos": "verb1", "note": "わすれものに きが つきます" },
+    { "id": "L34-V005", "kana": "つけます", "kanji": "付けます", "en": "dip in, put on, attach", "pos": "verb2", "note": "しょうゆを つけます. In Book I, つけます was \"turn on\"." },
+    { "id": "L34-V006", "cue": "ネクタイを ～", "kana": "します", "en": "wear, put on (accessories)", "pos": "verb3", "note": "ネクタイを します. A new use of します." },
+    { "id": "L34-V007", "kana": "しつもんします", "kanji": "質問します", "en": "ask a question", "pos": "verb3" },
+    { "id": "L34-V008", "kana": "さします", "en": "put up, hold (an umbrella)", "pos": "verb1", "note": "かさを さします" },
+    { "id": "L34-V009", "kana": "のせます", "kanji": "載せます", "en": "place on, load", "pos": "verb2" },
+    { "id": "L34-V010", "kana": "にます", "kanji": "煮ます", "en": "boil, simmer (food)", "pos": "verb2" },
+    { "id": "L34-V011", "kana": "まぜます", "kanji": "混ぜます", "en": "mix, stir", "pos": "verb2" },
+    { "id": "L34-V012", "kana": "せつめいしょ", "kanji": "説明書", "en": "instruction manual", "pos": "noun" },
+    { "id": "L34-V013", "kana": "ず", "kanji": "図", "en": "figure, diagram", "pos": "noun" },
+    { "id": "L34-V014", "kana": "せん", "kanji": "線", "en": "line", "pos": "noun" },
+    { "id": "L34-V015", "kana": "やじるし", "kanji": "矢印", "en": "arrow (sign)", "pos": "noun" },
+    { "id": "L34-V016", "kana": "くろ", "kanji": "黒", "en": "black (noun)", "pos": "noun" },
+    { "id": "L34-V017", "kana": "しろ", "kanji": "白", "en": "white (noun)", "pos": "noun" },
+    { "id": "L34-V018", "kana": "あか", "kanji": "赤", "en": "red (noun)", "pos": "noun" },
+    { "id": "L34-V019", "kana": "あお", "kanji": "青", "en": "blue (noun)", "pos": "noun", "note": "Also used for a green traffic light." },
+    { "id": "L34-V020", "kana": "こん", "kanji": "紺", "en": "navy blue", "pos": "noun" },
+    { "id": "L34-V021", "kana": "きいろ", "kanji": "黄色", "en": "yellow (noun)", "pos": "noun" },
+    { "id": "L34-V022", "kana": "ちゃいろ", "kanji": "茶色", "en": "brown (noun)", "pos": "noun" },
+    { "id": "L34-V023", "kana": "しょうゆ", "en": "soy sauce", "pos": "noun" },
+    { "id": "L34-V024", "kana": "ソース", "en": "sauce, Worcester-style sauce", "pos": "noun" },
+    { "id": "L34-V025", "kana": "たまねぎ", "kanji": "玉ねぎ", "en": "onion", "pos": "noun" },
+    { "id": "L34-V026", "kana": "ざいりょう", "kanji": "材料", "en": "ingredients, materials", "pos": "noun" },
+    { "id": "L34-V027", "kana": "なべ", "en": "pot, pan", "pos": "noun" },
+    { "id": "L34-V028", "kana": "ひ", "kanji": "火", "en": "fire, heat (for cooking)", "pos": "noun", "note": "なべを ひに かけます = put a pot on the heat" },
+    { "id": "L34-V029", "kana": "～グラム", "en": "～ grams", "pos": "counter" },
+    { "id": "L34-V030", "kana": "おきゃくさん", "kanji": "お客さん", "en": "guest, visitor, customer", "pos": "noun" },
+    { "id": "L34-V031", "kana": "おしろ", "kanji": "お城", "en": "castle", "pos": "noun" },
+    { "id": "L34-V032", "kana": "さどう", "kanji": "茶道", "en": "tea ceremony", "pos": "noun" },
+    { "id": "L34-V033", "kana": "スポーツクラブ", "en": "sports club, gym", "pos": "noun" },
+    { "id": "L34-V034", "kana": "ゆうべ", "en": "last night", "pos": "noun" },
+    { "id": "L34-V035", "kana": "さっき", "en": "a short while ago", "pos": "adverb" },
+    { "id": "L34-V036", "kana": "さきに", "kanji": "先に", "en": "first, ahead of others", "pos": "adverb" },
+    { "id": "L34-V037", "kana": "これで いいですか。", "en": "Is this all right?", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L34-G1",
+      "pattern": "V-る／V-た とおりに、N の とおりに",
+      "meaning": "exactly as…, in the way that…",
+      "explanation": "とおりに means doing something in exactly the same way as a model. Use the dictionary form if the model comes now or later (わたしが する とおりに, \"as I do it\"), and the た-form if it is already done (きいた とおりに, \"as I heard\"). A noun needs の: せつめいしょの とおりに. Don't use the ます-form or the て-form before とおりに.",
+      "examples": [
+        { "jp": "わたしが言うとおりに、書いてください。", "kana": "わたしが いう とおりに、かいてください。", "en": "Please write exactly what I say." },
+        { "jp": "説明書のとおりに、棚を組み立てました。", "kana": "せつめいしょの とおりに、たなを くみたてました。", "en": "I put the shelf together according to the manual." },
+        { "jp": "さっき見たとおりに、紙を折ってください。", "kana": "さっき みた とおりに、かみを おってください。", "en": "Please fold the paper just as you saw a moment ago." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この ず＿＿ とおりに、くみたてて ください。", "en": "Please assemble it according to this diagram.", "choices": ["の", "を", "に"], "answer": 0, "explain": "A noun connects to とおりに with の." },
+        { "type": "choice", "prompt": "いまから わたしが ＿＿ とおりに、して ください。", "en": "Please do exactly as I do from now.", "choices": ["します", "して", "する"], "answer": 2, "explain": "The model comes now, so use the dictionary form." },
+        { "type": "choice", "prompt": "きのう せんせいに ＿＿ とおりに、つくりました。", "en": "I made it the way I learned from the teacher yesterday.", "choices": ["ならう", "ならった", "ならって"], "answer": 1, "explain": "The model is in the past, so use the た-form." },
+        { "type": "choice", "prompt": "やじるし＿＿ とおりに、すすんで ください。", "en": "Please go forward following the arrows.", "choices": ["が", "の", "で"], "answer": 1, "explain": "Noun + の + とおりに." },
+        { "type": "input", "prompt": "さっき ＿＿ とおりに、はなして ください。（ききました）", "en": "Please say it just as you heard it a moment ago.", "answer": "きいた", "explain": "た-form of ききます is きいた." },
+        { "type": "input", "prompt": "せん＿＿ とおりに、かみを きって ください。", "en": "Please cut the paper along the line.", "answer": "の", "explain": "Noun + の + とおりに." }
+      ]
+    },
+    {
+      "id": "L34-G2",
+      "pattern": "V1-た ／ N の あとで、V2",
+      "meaning": "after V1 / after N, V2",
+      "explanation": "あとで puts two events in order. The verb before it is always in the た-form, even for future events (しごとが おわった あとで のみに いきましょう), and a noun takes の. Compare ～まえに, which always takes the dictionary form. ～てから also means \"after\", but it suggests that V2 follows on directly, while あとで simply says which comes later.",
+      "examples": [
+        { "jp": "仕事が終わったあとで、スポーツクラブへ行きます。", "kana": "しごとが おわった あとで、スポーツクラブへ いきます。", "en": "After work finishes, I go to the gym." },
+        { "jp": "食事のあとで、歯を磨きます。", "kana": "しょくじの あとで、はを みがきます。", "en": "I brush my teeth after meals." },
+        { "jp": "お客さんが帰ったあとで、忘れ物に気がつきました。", "kana": "おきゃくさんが かえった あとで、わすれものに きが つきました。", "en": "After the guest went home, I noticed something they had left behind." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "せつめいしょを ＿＿ あとで、つかって ください。", "en": "Please use it after reading the manual.", "choices": ["よむ", "よんで", "よんだ"], "answer": 2, "explain": "あとで follows the た-form, even for a future action." },
+        { "type": "choice", "prompt": "はっぴょう＿＿ あとで、しつもんして ください。", "en": "Please ask questions after the presentation.", "choices": ["の", "た", "を"], "answer": 0, "explain": "Noun + の + あとで." },
+        { "type": "choice", "prompt": "はを みがいた ＿＿、ねます。", "en": "I go to bed after brushing my teeth.", "choices": ["まえに", "あとで", "とおりに"], "answer": 1, "explain": "The た-form and the order of events point to あとで." },
+        { "type": "choice", "prompt": "あした しごとが ＿＿ あとで、いっしょに しょくじしませんか。", "en": "Won't you eat with me tomorrow after work is over?", "choices": ["おわった", "おわる", "おわります"], "answer": 0, "explain": "Use the た-form even though it's about tomorrow." },
+        { "type": "input", "prompt": "じゅぎょう＿＿ あとで、としょかんへ いきます。", "en": "I go to the library after class.", "answer": "の", "explain": "Noun + の + あとで." },
+        { "type": "input", "prompt": "おふろに ＿＿ あとで、ビールを のみます。（はいります）", "en": "I drink beer after taking a bath.", "answer": "はいった", "explain": "た-form of はいります is はいった." }
+      ]
+    },
+    {
+      "id": "L34-G3",
+      "pattern": "V1-て V2 (manner / state)",
+      "meaning": "do V2 with / while in the state of V1",
+      "explanation": "Here the て-form tells you how, or in what state, V2 is done: めがねを かけて ほんを よみます (I read with my glasses on). V1 and V2 have the same subject, and V1 is a state that continues during V2. It is different from ～ながら, which joins two activities going on side by side: かさを さしながら is unnatural for simply having an umbrella up, so say かさを さして あるきます.",
+      "examples": [
+        { "jp": "母はいつも眼鏡をかけて新聞を読みます。", "kana": "ははは いつも めがねを かけて しんぶんを よみます。", "en": "My mother always reads the newspaper with her glasses on." },
+        { "jp": "刺身はしょうゆをつけて食べます。", "kana": "さしみは しょうゆを つけて たべます。", "en": "You eat sashimi with soy sauce." },
+        { "jp": "紺のスーツを着て面接に行きました。", "kana": "こんの スーツを きて めんせつに いきました。", "en": "I went to the interview in a navy blue suit." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "あめですから、かさを ＿＿ いきましょう。", "en": "It's raining, so let's go with an umbrella up.", "choices": ["さした", "さして", "さし"], "answer": 1, "explain": "The て-form shows the state in which you go." },
+        { "type": "choice", "prompt": "てんぷらは しおを ＿＿ たべても おいしいです。", "en": "Tempura is also delicious eaten with salt.", "choices": ["つけて", "つく", "つけた"], "answer": 0, "explain": "つけます (put on, dip) is group II: つけて." },
+        { "type": "choice", "prompt": "ネクタイを ＿＿ かいしゃへ いきます。", "en": "I go to work wearing a tie.", "choices": ["はいて", "かぶって", "して"], "answer": 2, "explain": "A tie takes します (or しめます), not はきます or かぶります." },
+        { "type": "choice", "prompt": "いすに ＿＿ はなしましょう。", "en": "Let's sit on chairs and talk.", "choices": ["すわった", "すわって", "すわり"], "answer": 1, "explain": "て-form of すわります is すわって." },
+        { "type": "input", "prompt": "さむいですから、コートを ＿＿ でかけます。（きます, wear）", "en": "It's cold, so I'll go out with a coat on.", "answer": "きて", "explain": "きます (wear) is group II: きて." },
+        { "type": "input", "prompt": "こうちゃに さとうを ＿＿ のみます。（いれます）", "en": "I drink black tea with sugar in it.", "answer": "いれて", "explain": "て-form of いれます is いれて." }
+      ]
+    },
+    {
+      "id": "L34-G4",
+      "pattern": "V1-ないで V2",
+      "meaning": "do V2 without doing V1; do V2 instead of V1",
+      "explanation": "The ない-form + で has two uses. It can describe the state of V2: かさを もたないで でかけました (I went out without an umbrella). It can also show a choice between two actions: バスに のらないで、あるきます (I walk instead of taking the bus). Don't replace it with ～なくて, which gives a reason or cause instead.",
+      "examples": [
+        { "jp": "しょうゆをつけないで食べてください。", "kana": "しょうゆを つけないで たべてください。", "en": "Please eat it without soy sauce." },
+        { "jp": "ゆうべは電気を消さないで寝ました。", "kana": "ゆうべは でんきを けさないで ねました。", "en": "Last night I slept without turning off the light." },
+        { "jp": "日曜日は出かけないで、うちでゆっくり休みます。", "kana": "にちようびは でかけないで、うちで ゆっくり やすみます。", "en": "On Sunday I'll take it easy at home instead of going out." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "けさ あさごはんを ＿＿ がっこうへ いきました。", "en": "I went to school without eating breakfast this morning.", "choices": ["たべなくて", "たべないで", "たべない"], "answer": 1, "explain": "\"Without doing\" is ～ないで; ～なくて gives a cause." },
+        { "type": "choice", "prompt": "エレベーターに ＿＿、かいだんを つかいます。", "en": "I use the stairs instead of taking the elevator.", "choices": ["のらないで", "のらなくて", "のって"], "answer": 0, "explain": "Choosing one action instead of another is ～ないで." },
+        { "type": "choice", "prompt": "せつめいしょを ＿＿ くみたてましたから、しっぱいしました。", "en": "I assembled it without looking at the manual, so I made a mess of it.", "choices": ["みて", "みなくて", "みないで"], "answer": 2, "explain": "It failed because it was done without looking: みないで." },
+        { "type": "choice", "prompt": "コーヒーは さとうを ＿＿ のみます。にがい コーヒーが すきですから。", "en": "I drink coffee without sugar, because I like bitter coffee.", "choices": ["いれないで", "いれて", "いれなくて"], "answer": 0, "explain": "Liking it bitter means no sugar, so いれないで." },
+        { "type": "input", "prompt": "かさを ＿＿ でかけました。（もちません → without）", "en": "I went out without an umbrella.", "answer": "もたないで", "accepted": ["もたずに"], "explain": "ない-form もたない + で." },
+        { "type": "input", "prompt": "きょうは タクシーに ＿＿、あるいて かえります。（のりません → instead of）", "en": "Today I'll walk home instead of taking a taxi.", "answer": "のらないで", "accepted": ["のらずに"], "explain": "ない-form のらない + で." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "折", "meaning": "fold, break", "on": ["セツ"], "kun": ["おる", "おれる", "おり"], "words": [
+      { "word": "折る", "kana": "おる", "en": "to fold, to break" },
+      { "word": "折り紙", "kana": "おりがみ", "en": "origami" },
+      { "word": "右折", "kana": "うせつ", "en": "right turn" }
+    ] },
+    { "char": "付", "meaning": "attach", "on": ["フ"], "kun": ["つける", "つく"], "words": [
+      { "word": "付ける", "kana": "つける", "en": "to attach, to put on" },
+      { "word": "受付", "kana": "うけつけ", "en": "reception desk" },
+      { "word": "付近", "kana": "ふきん", "en": "neighborhood, vicinity" }
+    ] },
+    { "char": "線", "meaning": "line", "on": ["セン"], "kun": [], "words": [
+      { "word": "線", "kana": "せん", "en": "line" },
+      { "word": "新幹線", "kana": "しんかんせん", "en": "Shinkansen, bullet train" }
+    ] },
+    { "char": "黒", "meaning": "black", "on": ["コク"], "kun": ["くろ", "くろい"], "words": [
+      { "word": "黒", "kana": "くろ", "en": "black (noun)" },
+      { "word": "黒い", "kana": "くろい", "en": "black" },
+      { "word": "黒板", "kana": "こくばん", "en": "blackboard" }
+    ] },
+    { "char": "白", "meaning": "white", "on": ["ハク", "ビャク"], "kun": ["しろ", "しろい"], "words": [
+      { "word": "白", "kana": "しろ", "en": "white (noun)" },
+      { "word": "白い", "kana": "しろい", "en": "white" },
+      { "word": "白鳥", "kana": "はくちょう", "en": "swan" }
+    ] },
+    { "char": "青", "meaning": "blue", "on": ["セイ", "ショウ"], "kun": ["あお", "あおい"], "words": [
+      { "word": "青", "kana": "あお", "en": "blue (noun)" },
+      { "word": "青い", "kana": "あおい", "en": "blue" },
+      { "word": "青年", "kana": "せいねん", "en": "young person, youth" }
+    ] },
+    { "char": "赤", "meaning": "red", "on": ["セキ", "シャク"], "kun": ["あか", "あかい"], "words": [
+      { "word": "赤", "kana": "あか", "en": "red (noun)" },
+      { "word": "赤い", "kana": "あかい", "en": "red" },
+      { "word": "赤ちゃん", "kana": "あかちゃん", "en": "baby" }
+    ] }
+  ]
+}

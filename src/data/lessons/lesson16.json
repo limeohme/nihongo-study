@@ -1,0 +1,193 @@
+{
+  "lesson": 16,
+  "title": "Sequences & Linking",
+  "vocab": [
+    { "id": "L16-V001", "kana": "のります", "kanji": "乗ります", "en": "to get on, to ride", "pos": "verb1", "note": "でんしゃに のります (particle に)" },
+    { "id": "L16-V002", "kana": "おります", "kanji": "降ります", "en": "to get off", "pos": "verb2", "note": "でんしゃを おります (particle を)" },
+    { "id": "L16-V003", "kana": "のりかえます", "kanji": "乗り換えます", "en": "to change (trains etc.)", "pos": "verb2" },
+    { "id": "L16-V004", "kana": "あびます", "kanji": "浴びます", "en": "to take (a shower)", "pos": "verb2", "note": "シャワーを あびます" },
+    { "id": "L16-V005", "kana": "いれます", "kanji": "入れます", "en": "to put in, to insert", "pos": "verb2" },
+    { "id": "L16-V006", "kana": "だします", "kanji": "出します", "en": "to take out, to hand in", "pos": "verb1" },
+    { "id": "L16-V007", "kana": "おろします", "kanji": "下ろします", "en": "to withdraw (money)", "pos": "verb1", "note": "おかねを おろします" },
+    { "id": "L16-V008", "kana": "はいります", "kanji": "入ります", "en": "to enter (a university etc.)", "pos": "verb1", "note": "だいがくに はいります" },
+    { "id": "L16-V009", "kana": "でます", "kanji": "出ます", "en": "to graduate from, to leave", "pos": "verb2", "note": "だいがくを でます" },
+    { "id": "L16-V010", "kana": "おします", "kanji": "押します", "en": "to push, to press", "pos": "verb1" },
+    { "id": "L16-V011", "kana": "はじめます", "kanji": "始めます", "en": "to start, to begin (something)", "pos": "verb2" },
+    { "id": "L16-V012", "kana": "けんがくします", "kanji": "見学します", "en": "to visit (to learn), to tour", "pos": "verb3" },
+    { "id": "L16-V013", "kana": "わかい", "kanji": "若い", "en": "young", "pos": "i-adj" },
+    { "id": "L16-V014", "kana": "ながい", "kanji": "長い", "en": "long", "pos": "i-adj" },
+    { "id": "L16-V015", "kana": "みじかい", "kanji": "短い", "en": "short (length)", "pos": "i-adj" },
+    { "id": "L16-V016", "kana": "あかるい", "kanji": "明るい", "en": "bright, cheerful", "pos": "i-adj" },
+    { "id": "L16-V017", "kana": "くらい", "kanji": "暗い", "en": "dark, gloomy", "pos": "i-adj" },
+    { "id": "L16-V018", "kana": "からだ", "kanji": "体", "en": "body", "pos": "noun" },
+    { "id": "L16-V019", "kana": "あたま", "kanji": "頭", "en": "head", "pos": "noun", "note": "あたまが いい = smart" },
+    { "id": "L16-V020", "kana": "かみ", "kanji": "髪", "en": "hair", "pos": "noun" },
+    { "id": "L16-V021", "kana": "かお", "kanji": "顔", "en": "face", "pos": "noun" },
+    { "id": "L16-V022", "kana": "め", "kanji": "目", "en": "eye", "pos": "noun" },
+    { "id": "L16-V023", "kana": "みみ", "kanji": "耳", "en": "ear", "pos": "noun" },
+    { "id": "L16-V024", "kana": "はな", "kanji": "鼻", "en": "nose", "pos": "noun" },
+    { "id": "L16-V025", "kana": "くち", "kanji": "口", "en": "mouth", "pos": "noun" },
+    { "id": "L16-V026", "kana": "は", "kanji": "歯", "en": "tooth", "pos": "noun" },
+    { "id": "L16-V027", "kana": "おなか", "en": "stomach, belly", "pos": "noun" },
+    { "id": "L16-V028", "kana": "あし", "kanji": "足", "en": "leg, foot", "pos": "noun" },
+    { "id": "L16-V029", "kana": "せ", "kanji": "背", "en": "height (of a person)", "pos": "noun", "note": "せが たかい = tall" },
+    { "id": "L16-V030", "kana": "サービス", "en": "service", "pos": "noun" },
+    { "id": "L16-V031", "kana": "ジョギング", "en": "jogging", "pos": "noun" },
+    { "id": "L16-V032", "kana": "シャワー", "en": "shower", "pos": "noun" },
+    { "id": "L16-V033", "kana": "みどり", "kanji": "緑", "en": "green, greenery", "pos": "noun" },
+    { "id": "L16-V034", "kana": "おてら", "kanji": "お寺", "en": "Buddhist temple", "pos": "noun" },
+    { "id": "L16-V035", "kana": "じんじゃ", "kanji": "神社", "en": "Shinto shrine", "pos": "noun" },
+    { "id": "L16-V036", "kana": "～ばん", "kanji": "～番", "en": "number ～ (line/order)", "pos": "counter" },
+    { "id": "L16-V037", "kana": "どうやって", "en": "how, by what means", "pos": "adverb" },
+    { "id": "L16-V038", "kana": "どの", "en": "which (+ noun)", "pos": "other" },
+    { "id": "L16-V039", "kana": "どれ", "en": "which one (of three or more)", "pos": "pronoun" },
+    { "id": "L16-V040", "kana": "まず", "en": "first of all", "pos": "adverb" },
+    { "id": "L16-V041", "kana": "つぎに", "kanji": "次に", "en": "next", "pos": "adverb" },
+    { "id": "L16-V042", "kana": "キャッシュカード", "en": "bank card", "pos": "noun" },
+    { "id": "L16-V043", "kana": "あんしょうばんごう", "kanji": "暗証番号", "en": "PIN number", "pos": "noun" },
+    { "id": "L16-V044", "kana": "きんがく", "kanji": "金額", "en": "amount of money", "pos": "noun" },
+    { "id": "L16-V045", "kana": "ボタン", "en": "button", "pos": "noun" }
+  ],
+  "grammar": [
+    {
+      "id": "L16-G1",
+      "pattern": "V1-て、V2-て、V3",
+      "meaning": "Do V1, then V2, then V3 (actions in order)",
+      "explanation": "To list several actions in the order they happen, put every verb except the last in the て-form. Only the final verb shows the tense and politeness, so the whole sentence becomes past if the last verb is past. Two or three verbs in a row is natural; more than that sounds clumsy. A common mistake is putting each verb in ます-form joined with commas, which is not grammatical.",
+      "examples": [
+        { "jp": "朝 起きて、シャワーを 浴びて、会社へ 行きます。", "kana": "あさ おきて、シャワーを あびて、かいしゃへ いきます。", "en": "In the morning I get up, take a shower, and go to work." },
+        { "jp": "きのう デパートへ 行って、くつを 買って、うちへ 帰りました。", "kana": "きのう デパートへ いって、くつを かって、うちへ かえりました。", "en": "Yesterday I went to a department store, bought shoes, and went home." },
+        { "jp": "駅で 電車を 降りて、バスに 乗ります。", "kana": "えきで でんしゃを おりて、バスに のります。", "en": "I get off the train at the station and get on a bus." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "シャワーを ＿＿、ねます。(あびます)", "en": "I take a shower and go to bed.", "answer": "あびて", "explain": "あびます is a group II verb, so drop ます and add て." },
+        { "type": "input", "prompt": "おかねを ＿＿、かいものします。(おろします)", "en": "I withdraw money and go shopping.", "answer": "おろして", "explain": "Verbs ending in します become して." },
+        { "type": "choice", "prompt": "うちへ ＿＿、ばんごはんを たべました。", "en": "I went home and ate dinner.", "choices": ["かえりました", "かえって", "かえる", "かえて"], "answer": 1, "explain": "Non-final verbs take the て-form; かえります is group I, so it becomes かえって." },
+        { "type": "choice", "prompt": "きょうとへ いって、おてらを ＿＿。", "en": "I went to Kyoto and saw temples.", "choices": ["みて", "みます", "みました", "みる"], "answer": 2, "explain": "The final verb carries the tense, and this happened in the past." },
+        { "type": "input", "prompt": "でんしゃを ＿＿、あるいて かいしゃへ いきます。(おります)", "en": "I get off the train and walk to the office.", "answer": "おりて", "explain": "おります (get off) is group II: おりて." },
+        { "type": "choice", "prompt": "ボタンを ＿＿、きんがくを いれて ください。", "en": "Press the button and then enter the amount.", "choices": ["おして", "おいて", "おしって", "おしで"], "answer": 0, "explain": "おします ends in し, so the て-form is おして." }
+      ]
+    },
+    {
+      "id": "L16-G2",
+      "pattern": "い-adj（～い）→ ～くて ／ な-adj・N → ～で",
+      "meaning": "Linking adjectives and nouns: \"… and …\"",
+      "explanation": "To join an い-adjective to what follows, change the final い to くて (ながい → ながくて). The exception is いい, which becomes よくて. For な-adjectives and nouns, add で (しずか → しずかで, がくせい → がくせいで). The tense is shown only at the end of the sentence. Use this to link qualities of a similar tone (both good or both bad); for contrasting qualities use が instead.",
+      "examples": [
+        { "jp": "この 部屋は 明るくて、広いです。", "kana": "この へやは あかるくて、ひろいです。", "en": "This room is bright and spacious." },
+        { "jp": "わたしの 町は 静かで、緑が 多いです。", "kana": "わたしの まちは しずかで、みどりが おおいです。", "en": "My town is quiet and has lots of greenery." },
+        { "jp": "兄は 医者で、30歳です。", "kana": "あには いしゃで、さんじゅっさいです。", "en": "My older brother is a doctor and is thirty years old." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "この みせは ＿＿、おいしいです。(やすい)", "en": "This shop is cheap and tasty.", "answer": "やすくて", "explain": "Change the final い to くて." },
+        { "type": "input", "prompt": "かれは ＿＿、あたまが いいです。(しんせつ)", "en": "He is kind and smart.", "answer": "しんせつで", "explain": "しんせつ is a な-adjective, so add で." },
+        { "type": "choice", "prompt": "この へやは ＿＿、しずかです。", "en": "This room is nice and quiet.", "choices": ["いくて", "いいで", "よくて", "いいくて"], "answer": 2, "explain": "いい is irregular: it becomes よくて." },
+        { "type": "choice", "prompt": "ミラーさんは アメリカじん＿＿、エンジニアです。", "en": "Mr. Miller is American and an engineer.", "choices": ["くて", "で", "て", "と"], "answer": 1, "explain": "Nouns are linked with で." },
+        { "type": "input", "prompt": "その こうえんは ＿＿、きれいです。(ひろい)", "en": "That park is large and pretty.", "answer": "ひろくて", "explain": "ひろい → ひろくて." },
+        { "type": "choice", "prompt": "この カメラは ＿＿、べんりです。", "en": "This camera is light and handy.", "choices": ["かるいで", "かるくて", "かるいくて", "かるくで"], "answer": 1, "explain": "かるい is an い-adjective: drop い and add くて." }
+      ]
+    },
+    {
+      "id": "L16-G3",
+      "pattern": "V1-てから、V2",
+      "meaning": "After doing V1, do V2",
+      "explanation": "V-てから stresses that V2 happens only after V1 is finished, often because V1 must come first. The tense is decided by the final verb. If the V1 part has its own subject, mark it with が, not は. Compare V-て、V-て, which simply lists actions; てから puts emphasis on the order.",
+      "examples": [
+        { "jp": "手を 洗ってから、ご飯を 食べます。", "kana": "てを あらってから、ごはんを たべます。", "en": "I eat after washing my hands." },
+        { "jp": "仕事が 終わってから、ジョギングを します。", "kana": "しごとが おわってから、ジョギングを します。", "en": "I go jogging after work finishes." },
+        { "jp": "大学を 出てから、銀行に 入りました。", "kana": "だいがくを でてから、ぎんこうに はいりました。", "en": "After graduating from university, I joined a bank." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "おふろに ＿＿から、ねます。(はいります)", "en": "I go to bed after taking a bath.", "answer": "はいって", "explain": "はいります is group I (り → って), so it becomes はいって." },
+        { "type": "choice", "prompt": "しゅくだいを ＿＿、あそびに いきます。", "en": "I go out to play after doing my homework.", "choices": ["してから", "しますから", "するから", "したから"], "answer": 0, "explain": "\"After doing\" is て-form + から." },
+        { "type": "input", "prompt": "ばんごはんを ＿＿から、テレビを みます。(たべます)", "en": "I watch TV after eating dinner.", "answer": "たべて", "explain": "たべます is group II: たべて." },
+        { "type": "choice", "prompt": "コンサートが ＿＿から、しょくじしました。", "en": "We had a meal after the concert ended.", "choices": ["おわりて", "おわって", "おわった", "おわて"], "answer": 1, "explain": "おわります (group I, り) → おわって." },
+        { "type": "choice", "prompt": "でんわ＿＿ かけてから、ともだちの うちへ いきます。", "en": "I'll phone first and then go to my friend's house.", "choices": ["が", "を", "に", "は"], "answer": 1, "explain": "でんわを かけます is a fixed phrase with を." },
+        { "type": "input", "prompt": "おかねを ＿＿から、かいものに いきます。(おろします)", "en": "I go shopping after withdrawing money.", "answer": "おろして", "explain": "おろします → おろして." }
+      ]
+    },
+    {
+      "id": "L16-G4",
+      "pattern": "N1 は N2 が adj",
+      "meaning": "Describing an attribute of N1 (e.g. \"she has long hair\")",
+      "explanation": "N1 is the topic (a person, place or thing) and N2 is a part or feature of it, marked with が. The adjective describes N2: かのじょは かみが ながいです = \"As for her, hair is long\" → \"She has long hair\". Common phrases are せが たかい (tall), あたまが いい (smart) and めが おおきい (big eyes). Don't say かのじょの かみは ながい when you want to describe the person; that talks about the hair as the topic.",
+      "examples": [
+        { "jp": "マリアさんは 髪が 長いです。", "kana": "マリアさんは かみが ながいです。", "en": "Maria has long hair." },
+        { "jp": "この 町は 食べ物が おいしいです。", "kana": "この まちは たべものが おいしいです。", "en": "The food in this town is delicious." },
+        { "jp": "弟は 背が 高くて、足が 長いです。", "kana": "おとうとは せが たかくて、あしが ながいです。", "en": "My younger brother is tall and has long legs." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ワンさんは せ＿＿ たかいです。", "en": "Mr. Wang is tall.", "choices": ["を", "が", "に", "で"], "answer": 1, "explain": "The attribute (せ) is marked with が." },
+        { "type": "choice", "prompt": "あの ひとは ＿＿が おおきいです。", "en": "That person has big eyes.", "choices": ["め", "みみ", "かお", "は"], "answer": 0, "explain": "め means eye." },
+        { "type": "choice", "prompt": "おおさかは たべもの＿＿ おいしいです。", "en": "Osaka has delicious food.", "choices": ["は", "を", "が", "の"], "answer": 2, "explain": "おおさか is the topic (は) and たべもの is the attribute (が)." },
+        { "type": "input", "prompt": "かのじょは あたまが ＿＿です。(smart: いい)", "en": "She is smart.", "answer": "いい", "explain": "あたまが いい literally means \"head is good\"." },
+        { "type": "choice", "prompt": "この へやは まど＿＿ おおきくて、あかるいです。", "en": "This room has big windows and is bright.", "choices": ["が", "で", "を", "と"], "answer": 0, "explain": "まど is the feature of the room, so it takes が." },
+        { "type": "input", "prompt": "わたしは かみが ＿＿です。(みじかい)", "en": "I have short hair.", "answer": "みじかい", "explain": "みじかい means short (length)." }
+      ]
+    },
+    {
+      "id": "L16-G5",
+      "pattern": "どうやって V か",
+      "meaning": "How (by what method/route) do you do V?",
+      "explanation": "どうやって asks for the method or steps to do something, such as how to get somewhere or how to use a machine. The answer is often given with V-て、V-て、… to list the steps. Don't confuse it with どうですか, which asks for an opinion or impression.",
+      "examples": [
+        { "jp": "大学まで どうやって 行きますか。", "kana": "だいがくまで どうやって いきますか。", "en": "How do you get to the university?" },
+        { "jp": "この 機械は どうやって 使いますか。", "kana": "この きかいは どうやって つかいますか。", "en": "How do you use this machine?" },
+        { "jp": "まず カードを 入れて、次に 暗証番号を 押します。", "kana": "まず カードを いれて、つぎに あんしょうばんごうを おします。", "en": "First you insert the card, then press your PIN." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "えきから ＿＿ いきますか。…バスに のって いきます。", "en": "How do you get there from the station? …I go by bus.", "choices": ["どう", "どうやって", "どこ", "どれ"], "answer": 1, "explain": "Asking for a method of getting somewhere uses どうやって." },
+        { "type": "choice", "prompt": "この カメラは どうやって ＿＿か。", "en": "How do you use this camera?", "choices": ["つかいます", "つかって", "つかう", "つかいましょう"], "answer": 0, "explain": "The polite question ends in ます か." },
+        { "type": "input", "prompt": "＿＿ おかねを おろしますか。(how)", "en": "How do I withdraw money?", "answer": "どうやって", "explain": "どうやって asks for the method." },
+        { "type": "choice", "prompt": "＿＿ カードを いれて ください。それから ボタンを おして ください。", "en": "First insert the card. Then press the button.", "choices": ["まず", "まだ", "もう", "また"], "answer": 0, "explain": "まず means \"first of all\" when giving steps." },
+        { "type": "choice", "prompt": "にほんの せいかつは ＿＿ですか。…たのしいです。", "en": "How is life in Japan? …It's fun.", "choices": ["どうやって", "どれ", "どう", "どの"], "answer": 2, "explain": "For opinions use どう, not どうやって." },
+        { "type": "input", "prompt": "まず ボタンを おして、＿＿に きんがくを いれます。(next)", "en": "First press the button, then enter the amount.", "answer": "つぎ", "explain": "つぎに means \"next\"." }
+      ]
+    },
+    {
+      "id": "L16-G6",
+      "pattern": "どれ ／ どの N",
+      "meaning": "Which one / which N (out of three or more)",
+      "explanation": "どれ is a pronoun meaning \"which one\" and stands alone, like これ／それ／あれ. どの must be followed by a noun, like この／その／あの: どの ひと, どの かばん. Both are used when choosing among three or more things. Because どれ and どの are question words, the subject after them takes が, not は: どれが あなたの かさですか.",
+      "examples": [
+        { "jp": "ミラーさんの かばんは どれですか。", "kana": "ミラーさんの かばんは どれですか。", "en": "Which one is Mr. Miller's bag?" },
+        { "jp": "どの 人が 田中さんですか。", "kana": "どの ひとが たなかさんですか。", "en": "Which person is Mr. Tanaka?" },
+        { "jp": "どれが いちばん 安いですか。", "kana": "どれが いちばん やすいですか。", "en": "Which one is the cheapest?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "＿＿ バスに のりますか。…3ばんの バスです。", "en": "Which bus do I take? …Bus number 3.", "choices": ["どれ", "どの", "どこ", "どう"], "answer": 1, "explain": "Before a noun (バス) use どの." },
+        { "type": "choice", "prompt": "あなたの かさは ＿＿ですか。", "en": "Which one is your umbrella?", "choices": ["どの", "どれ", "どちら", "どう"], "answer": 1, "explain": "どれ stands alone without a noun." },
+        { "type": "choice", "prompt": "どれ＿＿ ほしいですか。", "en": "Which one do you want?", "choices": ["は", "が", "を", "に"], "answer": 1, "explain": "A question word as subject takes が, never は." },
+        { "type": "input", "prompt": "＿＿ ひとが せんせいですか。(which)", "en": "Which person is the teacher?", "answer": "どの", "explain": "どの + noun." },
+        { "type": "input", "prompt": "この なかで ＿＿が いちばん おいしいですか。(which one)", "en": "Which one of these is the tastiest?", "answer": "どれ", "explain": "どれ is used alone to mean \"which one\"." },
+        { "type": "choice", "prompt": "＿＿ じんじゃが ゆうめいですか。", "en": "Which shrine is famous?", "choices": ["どの", "どれ", "どれの", "どちらが"], "answer": 0, "explain": "どの directly modifies the noun じんじゃ." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "長", "meaning": "long; chief", "on": ["チョウ"], "kun": ["なが"], "words": [
+      { "word": "長い", "kana": "ながい", "en": "long" },
+      { "word": "社長", "kana": "しゃちょう", "en": "company president" }
+    ] },
+    { "char": "短", "meaning": "short", "on": ["タン"], "kun": ["みじか"], "words": [
+      { "word": "短い", "kana": "みじかい", "en": "short" },
+      { "word": "短所", "kana": "たんしょ", "en": "weak point" }
+    ] },
+    { "char": "明", "meaning": "bright", "on": ["メイ", "ミョウ"], "kun": ["あか", "あ"], "words": [
+      { "word": "明るい", "kana": "あかるい", "en": "bright" },
+      { "word": "明日", "kana": "あした", "en": "tomorrow" }
+    ] },
+    { "char": "暗", "meaning": "dark", "on": ["アン"], "kun": ["くら"], "words": [
+      { "word": "暗い", "kana": "くらい", "en": "dark" },
+      { "word": "暗証番号", "kana": "あんしょうばんごう", "en": "PIN number" }
+    ] },
+    { "char": "乗", "meaning": "ride", "on": ["ジョウ"], "kun": ["の"], "words": [
+      { "word": "乗ります", "kana": "のります", "en": "to ride" },
+      { "word": "乗り換えます", "kana": "のりかえます", "en": "to change trains" }
+    ] },
+    { "char": "頭", "meaning": "head", "on": ["トウ", "ズ"], "kun": ["あたま"], "words": [
+      { "word": "頭", "kana": "あたま", "en": "head" },
+      { "word": "頭痛", "kana": "ずつう", "en": "headache" }
+    ] }
+  ]
+}

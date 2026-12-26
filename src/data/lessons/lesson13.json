@@ -1,0 +1,147 @@
+{
+  "lesson": 13,
+  "title": "Wants and purposes",
+  "vocab": [
+    { "id": "L13-V001", "kana": "あそびます", "kanji": "遊びます", "en": "play, enjoy oneself", "pos": "verb1" },
+    { "id": "L13-V002", "kana": "およぎます", "kanji": "泳ぎます", "en": "swim", "pos": "verb1" },
+    { "id": "L13-V003", "kana": "むかえます", "kanji": "迎えます", "en": "go to meet, pick up", "pos": "verb2" },
+    { "id": "L13-V004", "kana": "つかれます", "kanji": "疲れます", "en": "get tired", "pos": "verb2", "note": "つかれました = I'm tired" },
+    { "id": "L13-V005", "kana": "けっこんします", "kanji": "結婚します", "en": "get married", "pos": "verb3" },
+    { "id": "L13-V006", "kana": "かいものします", "kanji": "買い物します", "en": "do shopping", "pos": "verb3" },
+    { "id": "L13-V007", "kana": "しょくじします", "kanji": "食事します", "en": "have a meal", "pos": "verb3" },
+    { "id": "L13-V008", "kana": "さんぽします", "kanji": "散歩します", "en": "take a walk", "pos": "verb3", "note": "こうえんを さんぽします" },
+    { "id": "L13-V009", "kana": "はいります", "kanji": "入ります", "en": "enter, go into", "pos": "verb1", "note": "きっさてんに はいります" },
+    { "id": "L13-V010", "kana": "でます", "kanji": "出ます", "en": "go out, leave", "pos": "verb2", "note": "きっさてんを でます" },
+    { "id": "L13-V011", "kana": "たいへん", "kanji": "大変", "en": "hard, tough", "pos": "na-adj" },
+    { "id": "L13-V012", "kana": "ほしい", "kanji": "欲しい", "en": "want (something)", "pos": "i-adj" },
+    { "id": "L13-V013", "kana": "ひろい", "kanji": "広い", "en": "spacious, wide", "pos": "i-adj" },
+    { "id": "L13-V014", "kana": "せまい", "kanji": "狭い", "en": "small (room), narrow", "pos": "i-adj" },
+    { "id": "L13-V015", "kana": "プール", "en": "swimming pool", "pos": "noun" },
+    { "id": "L13-V016", "kana": "かわ", "kanji": "川", "en": "river", "pos": "noun" },
+    { "id": "L13-V017", "kana": "びじゅつ", "kanji": "美術", "en": "fine arts", "pos": "noun" },
+    { "id": "L13-V018", "kana": "びじゅつかん", "kanji": "美術館", "en": "art museum", "pos": "noun" },
+    { "id": "L13-V019", "kana": "つり", "kanji": "釣り", "en": "fishing", "pos": "noun" },
+    { "id": "L13-V020", "kana": "スキー", "en": "skiing", "pos": "noun" },
+    { "id": "L13-V021", "kana": "しゅうまつ", "kanji": "週末", "en": "weekend", "pos": "noun" },
+    { "id": "L13-V022", "kana": "しょうがつ", "kanji": "正月", "en": "New Year (holidays)", "pos": "noun", "note": "often おしょうがつ" },
+    { "id": "L13-V023", "kana": "～ごろ", "en": "around ～ (time)", "pos": "particle" },
+    { "id": "L13-V024", "kana": "なにか", "kanji": "何か", "en": "something", "pos": "pronoun" },
+    { "id": "L13-V025", "kana": "どこか", "en": "somewhere", "pos": "pronoun" },
+    { "id": "L13-V026", "kana": "かわきます", "kanji": "渇きます", "en": "become thirsty (のどが～)", "pos": "verb1", "note": "のどが かわきました = I'm thirsty" },
+    { "id": "L13-V027", "kana": "すきます", "kanji": "空きます", "en": "become hungry (おなかが～)", "pos": "verb1", "note": "おなかが すきました = I'm hungry" },
+    { "id": "L13-V028", "kana": "そうしましょう", "en": "Let's do that.", "pos": "expression" },
+    { "id": "L13-V029", "kana": "ていしょく", "kanji": "定食", "en": "set meal", "pos": "noun" },
+    { "id": "L13-V030", "kana": "ぎゅうどん", "kanji": "牛丼", "en": "beef bowl", "pos": "noun" },
+    { "id": "L13-V031", "kana": "ちゅうもん", "kanji": "注文", "en": "order (food)", "pos": "noun", "note": "ごちゅうもんは？ = May I take your order?" },
+    { "id": "L13-V032", "kana": "しょうしょう おまちください", "kanji": "少々 お待ちください", "en": "Please wait a moment.", "pos": "expression" },
+    { "id": "L13-V033", "kana": "べつべつに", "kanji": "別々に", "en": "separately (paying)", "pos": "adverb" },
+    { "id": "L13-V034", "kana": "もの", "kanji": "物", "en": "thing", "pos": "noun" }
+  ],
+  "grammar": [
+    {
+      "id": "L13-G1",
+      "pattern": "N が ほしいです",
+      "meaning": "'I want (something)'.",
+      "explanation": "ほしい is an い-adjective meaning 'want', and the thing you want is marked with が, not を. Because it is an い-adjective it conjugates like one: ほしくないです, ほしかったです. Use it for your own wishes or to ask the listener; it is not used to state what a third person wants. Avoid asking superiors directly with ほしいですか, as it can sound rude.",
+      "examples": [
+        { "jp": "新しい パソコンが 欲しいです。", "kana": "あたらしい パソコンが ほしいです。", "en": "I want a new computer." },
+        { "jp": "今 何が いちばん 欲しいですか。", "kana": "いま なにが いちばん ほしいですか。", "en": "What do you want most right now?" },
+        { "jp": "車は 欲しくないです。", "kana": "くるまは ほしくないです。", "en": "I don't want a car." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは くるま＿＿ ほしいです。", "en": "I want a car.", "choices": ["が", "を", "に"], "answer": 0, "explain": "The wanted thing takes が with ほしい." },
+        { "type": "choice", "prompt": "A：どんな かばんが ほしいですか。 B：＿＿ かばんが ほしいです。", "en": "What kind of bag do you want? — A light bag.", "choices": ["かるいな", "かるい", "かるく"], "answer": 1, "explain": "い-adjectives go directly before nouns." },
+        { "type": "choice", "prompt": "いまは なにも ＿＿。", "en": "I don't want anything now.", "choices": ["ほしいじゃありません", "ほしいです", "ほしくないです"], "answer": 2, "explain": "ほしい is an い-adjective: ほしくないです." },
+        { "type": "choice", "prompt": "たんじょうびに なに＿＿ ほしいですか。", "en": "What do you want for your birthday?", "choices": ["を", "で", "が"], "answer": 2, "explain": "Even in questions, ほしい takes が." },
+        { "type": "input", "prompt": "ほしいです → ＿＿（negative）", "en": "I don't want it.", "answer": "ほしくないです", "accepted": ["ほしくない"], "explain": "Drop い, add くないです." },
+        { "type": "input", "prompt": "にほんじんの ともだち＿＿ ほしいです。", "en": "I want a Japanese friend.", "answer": "が", "explain": "Object of ほしい is marked with が." }
+      ]
+    },
+    {
+      "id": "L13-G2",
+      "pattern": "V（ます-stem）たいです",
+      "meaning": "'I want to do ～'.",
+      "explanation": "Remove ます and add たいです: いきます → いきたいです. The result conjugates like an い-adjective: たくないです (don't want to), たかったです (wanted to). The object can be marked with を or が (すしを／が たべたいです). Like ほしい, it describes only the speaker's wish or asks the listener; do not use it for a third person.",
+      "examples": [
+        { "jp": "沖縄へ 行きたいです。", "kana": "おきなわへ いきたいです。", "en": "I want to go to Okinawa." },
+        { "jp": "何を 食べたいですか。…すしを 食べたいです。", "kana": "なにを たべたいですか。すしを たべたいです。", "en": "What do you want to eat? — I want to eat sushi." },
+        { "jp": "今日は 疲れましたから、どこも 行きたくないです。", "kana": "きょうは つかれましたから、どこも いきたくないです。", "en": "I'm tired today, so I don't want to go anywhere." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "なつやすみに うみで ＿＿たいです。", "en": "I want to swim in the sea during summer vacation.", "choices": ["およぐ", "およい", "およぎ"], "answer": 2, "explain": "たい attaches to the ます-stem: およぎ." },
+        { "type": "choice", "prompt": "おなかが いっぱいですから、なにも ＿＿。", "en": "I'm full, so I don't want to eat anything.", "choices": ["たべたいです", "たべたくないです", "たべませんたいです"], "answer": 1, "explain": "Negative: ～たくないです." },
+        { "type": "choice", "prompt": "わたしは あたらしい くつを ＿＿。", "en": "I want to buy new shoes.", "choices": ["かいたいです", "かうたいです", "かいたいでした"], "answer": 0, "explain": "かいます → かい + たいです." },
+        { "type": "choice", "prompt": "きのうは つかれましたから、どこも ＿＿。", "en": "I was tired yesterday, so I didn't want to go anywhere.", "choices": ["いきたいでした", "いきたくないです", "いきたくなかったです"], "answer": 2, "explain": "Past negative of たい: ～たくなかったです." },
+        { "type": "input", "prompt": "Make the たい-form: ねます → ＿＿", "en": "I want to sleep.", "answer": "ねたいです", "accepted": ["ねたい"], "explain": "ね + たいです." },
+        { "type": "input", "prompt": "Make the たい-form: けっこんします → ＿＿", "en": "I want to get married.", "answer": "けっこんしたいです", "accepted": ["けっこんしたい"], "explain": "します → し + たいです." }
+      ]
+    },
+    {
+      "id": "L13-G3",
+      "pattern": "place へ［V（ます-stem）／N］に いきます／きます／かえります",
+      "meaning": "Going somewhere for a purpose.",
+      "explanation": "The purpose comes before に and the movement verb: デパートへ くつを かいに いきます. Use the ます-stem of the verb (かい, のみ, あそび). With する-verbs like かいもの, しょくじ, さんぽ, べんきょう you can use just the noun: かいものに いきます. Do not use the dictionary form or the ます-form before に.",
+      "examples": [
+        { "jp": "デパートへ 靴を 買いに 行きます。", "kana": "デパートへ くつを かいに いきます。", "en": "I'm going to the department store to buy shoes." },
+        { "jp": "日本へ 日本語の 勉強に 来ました。", "kana": "にほんへ にほんごの べんきょうに きました。", "en": "I came to Japan to study Japanese." },
+        { "jp": "昼休みに 公園へ 散歩に 行きます。", "kana": "ひるやすみに こうえんへ さんぽに いきます。", "en": "I go to the park for a walk at lunch break." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "こどもたちは こうえんへ ＿＿に いきました。", "en": "The children went to the park to play.", "choices": ["あそび", "あそぶ", "あそびます"], "answer": 0, "explain": "Use the ます-stem before に." },
+        { "type": "choice", "prompt": "きっさてんへ コーヒーを ＿＿に いきました。", "en": "I went to a café to drink coffee.", "choices": ["のむ", "のみ", "のんで"], "answer": 1, "explain": "のみます → stem のみ." },
+        { "type": "choice", "prompt": "くうこうへ ともだちを ＿＿に いきます。", "en": "I'm going to the airport to pick up a friend.", "choices": ["むかえる", "むかえて", "むかえ"], "answer": 2, "explain": "むかえます → stem むかえ." },
+        { "type": "choice", "prompt": "しゅうまつ デパートへ ＿＿ いきます。", "en": "I'm going shopping at the department store this weekend.", "choices": ["かいものを", "かいものへ", "かいものに"], "answer": 2, "explain": "With nouns like かいもの, just add に." },
+        { "type": "input", "prompt": "としょかんへ ほんを ＿＿に いきます。（かります）", "en": "I'm going to the library to borrow books.", "answer": "かり", "explain": "かります → stem かり." },
+        { "type": "input", "prompt": "うちへ ひるごはんを ＿＿に かえります。（たべます）", "en": "I go home to eat lunch.", "answer": "たべ", "explain": "たべます → stem たべ." }
+      ]
+    },
+    {
+      "id": "L13-G4",
+      "pattern": "どこか／なにか",
+      "meaning": "'Somewhere' / 'something'.",
+      "explanation": "Adding か to a question word makes it indefinite: どこか (somewhere), なにか (something). The particles へ and を after them are often dropped: どこか（へ） いきます, なにか（を） たべます. A yes/no question with どこか or なにか is answered with はい or いいえ first. For 'nowhere' or 'nothing', use どこも／なにも with a negative verb.",
+      "examples": [
+        { "jp": "冬休みは どこか 行きましたか。…はい、北海道へ 行きました。", "kana": "ふゆやすみは どこか いきましたか。はい、ほっかいどうへ いきました。", "en": "Did you go anywhere during winter vacation? — Yes, I went to Hokkaido." },
+        { "jp": "のどが かわきましたね。何か 飲みませんか。", "kana": "のどが かわきましたね。なにか のみませんか。", "en": "I'm thirsty. Shall we drink something?" },
+        { "jp": "週末は どこも 行きませんでした。", "kana": "しゅうまつは どこも いきませんでした。", "en": "I didn't go anywhere on the weekend." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "おなかが すきました。＿＿ たべたいです。", "en": "I'm hungry. I want to eat something.", "choices": ["なにか", "なにも", "なにが"], "answer": 0, "explain": "なにか = something." },
+        { "type": "choice", "prompt": "A：にちようびに どこか いきましたか。 B：いいえ、＿＿ いきませんでした。", "en": "Did you go anywhere on Sunday? — No, I didn't go anywhere.", "choices": ["どこか", "どこも", "どこへか"], "answer": 1, "explain": "With a negative verb, use どこも." },
+        { "type": "choice", "prompt": "A：デパートで なにか かいましたか。 B：＿＿、くつを かいました。", "en": "Did you buy anything at the department store? — Yes, I bought shoes.", "choices": ["いいえ", "なにか", "はい"], "answer": 2, "explain": "Answer a なにか question with はい／いいえ first." },
+        { "type": "choice", "prompt": "あついですね。＿＿ つめたい ものを のみませんか。", "en": "It's hot. Shall we drink something cold?", "choices": ["なにも", "なにか", "どこか"], "answer": 1, "explain": "なにか = something." },
+        { "type": "input", "prompt": "なつやすみは ＿＿ いきたいです。（somewhere）", "en": "I want to go somewhere during summer vacation.", "answer": "どこか", "accepted": ["どこかへ"], "explain": "どこか = somewhere; へ may be dropped." },
+        { "type": "input", "prompt": "けさは ＿＿ たべませんでした。（nothing）", "en": "I didn't eat anything this morning.", "answer": "なにも", "explain": "なにも + negative = nothing." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "泳", "meaning": "swim", "on": ["エイ"], "kun": ["およぐ"], "words": [
+      { "word": "泳ぎます", "kana": "およぎます", "en": "swim" },
+      { "word": "水泳", "kana": "すいえい", "en": "swimming" }
+    ] },
+    { "char": "遊", "meaning": "play", "on": ["ユウ", "ユ"], "kun": ["あそぶ"], "words": [
+      { "word": "遊びます", "kana": "あそびます", "en": "play" },
+      { "word": "遊園地", "kana": "ゆうえんち", "en": "amusement park" }
+    ] },
+    { "char": "物", "meaning": "thing", "on": ["ブツ", "モツ"], "kun": ["もの"], "words": [
+      { "word": "買い物", "kana": "かいもの", "en": "shopping" },
+      { "word": "食べ物", "kana": "たべもの", "en": "food" },
+      { "word": "荷物", "kana": "にもつ", "en": "luggage" }
+    ] },
+    { "char": "川", "meaning": "river", "on": ["セン"], "kun": ["かわ"], "words": [
+      { "word": "川", "kana": "かわ", "en": "river" },
+      { "word": "小川", "kana": "おがわ", "en": "stream, brook" }
+    ] },
+    { "char": "広", "meaning": "wide", "on": ["コウ"], "kun": ["ひろい"], "words": [
+      { "word": "広い", "kana": "ひろい", "en": "spacious" },
+      { "word": "広島", "kana": "ひろしま", "en": "Hiroshima" },
+      { "word": "広告", "kana": "こうこく", "en": "advertisement" }
+    ] },
+    { "char": "末", "meaning": "end", "on": ["マツ", "バツ"], "kun": ["すえ"], "words": [
+      { "word": "週末", "kana": "しゅうまつ", "en": "weekend" },
+      { "word": "年末", "kana": "ねんまつ", "en": "end of the year" },
+      { "word": "月末", "kana": "げつまつ", "en": "end of the month" }
+    ] }
+  ]
+}

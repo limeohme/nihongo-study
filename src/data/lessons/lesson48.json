@@ -1,0 +1,164 @@
+{
+  "lesson": 48,
+  "title": "Making and Letting People Do Things",
+  "vocab": [
+    { "id": "L48-V001", "kana": "おろします", "kanji": "降ろします", "en": "drop off, unload", "pos": "verb1", "note": "new meaning: let a person off or take cargo down, not withdraw money" },
+    { "id": "L48-V002", "kana": "とどけます", "kanji": "届けます", "en": "deliver, take (something to someone)", "pos": "verb2" },
+    { "id": "L48-V003", "kana": "おうえんします", "kanji": "応援します", "en": "cheer for, support", "pos": "verb3" },
+    { "id": "L48-V004", "kana": "いやがります", "kanji": "嫌がります", "en": "show dislike, be unwilling", "pos": "verb1", "note": "used about other people: こどもが いやがります" },
+    { "id": "L48-V005", "kana": "ゆるします", "kanji": "許します", "en": "allow, forgive", "pos": "verb1" },
+    { "id": "L48-V006", "kana": "けいえいします", "kanji": "経営します", "en": "run (a business)", "pos": "verb3" },
+    { "id": "L48-V007", "kana": "そうたいします", "kanji": "早退します", "en": "leave work or school early", "pos": "verb3" },
+    { "id": "L48-V008", "kana": "てつだい", "kanji": "手伝い", "en": "help, assistance", "pos": "noun" },
+    { "id": "L48-V009", "kana": "きびしい", "kanji": "厳しい", "en": "strict, severe", "pos": "i-adj" },
+    { "id": "L48-V010", "kana": "じゆう", "kanji": "自由", "en": "free, freedom", "pos": "na-adj" },
+    { "id": "L48-V011", "kana": "じしゅう", "kanji": "自習", "en": "self-study", "pos": "noun" },
+    { "id": "L48-V012", "kana": "じゅく", "kanji": "塾", "en": "cram school", "pos": "noun" },
+    { "id": "L48-V013", "kana": "せいと", "kanji": "生徒", "en": "pupil, school student", "pos": "noun", "note": "up to high school; university students are がくせい" },
+    { "id": "L48-V014", "kana": "ならいごと", "kanji": "習い事", "en": "lessons, after-school activity", "pos": "noun" },
+    { "id": "L48-V015", "kana": "えいかいわ", "kanji": "英会話", "en": "English conversation", "pos": "noun" },
+    { "id": "L48-V016", "kana": "ぶかつ", "kanji": "部活", "en": "school club activities", "pos": "noun" },
+    { "id": "L48-V017", "kana": "かんとく", "kanji": "監督", "en": "team coach; film director", "pos": "noun" },
+    { "id": "L48-V018", "kana": "せんしゅ", "kanji": "選手", "en": "player, athlete", "pos": "noun" },
+    { "id": "L48-V019", "kana": "わかもの", "kanji": "若者", "en": "young people", "pos": "noun" },
+    { "id": "L48-V020", "kana": "たんとうしゃ", "kanji": "担当者", "en": "person in charge", "pos": "noun" },
+    { "id": "L48-V021", "kana": "えいぎょう", "kanji": "営業", "en": "business, sales", "pos": "noun" },
+    { "id": "L48-V022", "kana": "とほ", "kanji": "徒歩", "en": "going on foot", "pos": "noun", "note": "とほ 5ふん = 5 minutes on foot" },
+    { "id": "L48-V023", "kana": "りゆう", "kanji": "理由", "en": "reason", "pos": "noun" },
+    { "id": "L48-V024", "kana": "スケジュール", "en": "schedule", "pos": "noun" },
+    { "id": "L48-V025", "kana": "ファイル", "en": "file, folder", "pos": "noun" },
+    { "id": "L48-V026", "kana": "わがまま", "en": "selfish", "pos": "na-adj" },
+    { "id": "L48-V027", "kana": "しつけ", "en": "discipline, teaching manners", "pos": "noun" },
+    { "id": "L48-V028", "kana": "めいれい", "kanji": "命令", "en": "order, command", "pos": "noun" },
+    { "id": "L48-V029", "kana": "ひさしぶり", "kanji": "久しぶり", "en": "the first time in a long while", "pos": "noun", "note": "おひさしぶりです = Long time no see" },
+    { "id": "L48-V030", "kana": "むりやり", "kanji": "無理やり", "en": "by force, against someone's will", "pos": "adverb" },
+    { "id": "L48-V031", "kana": "おいそがしいですか", "kanji": "お忙しいですか", "en": "Are you busy? (polite)", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L48-G1",
+      "pattern": "causative form: V (さ)せます",
+      "meaning": "make or let someone do",
+      "explanation": "The causative means that someone makes or lets another person do something. Group I: change the い-row sound before ます to the あ-row and add せます (かきます → かかせます, まちます → またせます), and note that い becomes わ (ならいます → ならわせます). Group II: replace ます with させます (たべます → たべさせます). Group III: します → させます and きます → こさせます. All causative verbs are Group II, so they conjugate as いかせる, いかせて, いかせない; don't mix them up with the passive (かかれます).",
+      "examples": [
+        { "jp": "母は弟に部屋を掃除させます。", "kana": "ははは おとうとに へやを そうじさせます。", "en": "My mother makes my younger brother clean his room." },
+        { "jp": "先生は生徒に漢字を覚えさせました。", "kana": "せんせいは せいとに かんじを おぼえさせました。", "en": "The teacher made the pupils memorize kanji." },
+        { "jp": "社長は担当者をすぐ来させました。", "kana": "しゃちょうは たんとうしゃを すぐ こさせました。", "en": "The company president had the person in charge come right away." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "Make the causative form: いきます →", "en": "make / let go", "answer": "いかせます", "explain": "Group I: き → か + せます." },
+        { "type": "input", "prompt": "Make the causative form: のみます →", "en": "make / let drink", "answer": "のませます", "explain": "Group I: み → ま + せます." },
+        { "type": "input", "prompt": "Make the causative form: てつだいます →", "en": "make / let help", "answer": "てつだわせます", "explain": "Group I verbs with い before ます change い to わ." },
+        { "type": "input", "prompt": "Make the causative form: しらべます →", "en": "make / let look up", "answer": "しらべさせます", "explain": "Group II: replace ます with させます." },
+        { "type": "input", "prompt": "Make the causative form: きます（来ます）→", "en": "make / let come", "answer": "こさせます", "explain": "来ます is irregular: こさせます." },
+        { "type": "choice", "prompt": "はなします → ＿＿（causative）", "en": "make / let speak", "choices": ["はなされます", "はなさせます", "はなせます"], "answer": 1, "explain": "し → さ + せます gives はなさせます; はなされます is passive and はなせます is potential." },
+        { "type": "choice", "prompt": "まちます → ＿＿（causative）", "en": "make / let wait", "choices": ["またせます", "まちさせます", "まてます"], "answer": 0, "explain": "Group I: ち → た + せます." },
+        { "type": "choice", "prompt": "べんきょうします → ＿＿（causative）", "en": "make / let study", "choices": ["べんきょうされます", "べんきょうできます", "べんきょうさせます"], "answer": 2, "explain": "します becomes させます." }
+      ]
+    },
+    {
+      "id": "L48-G2",
+      "pattern": "N1 は N2(person) を V(intransitive) causative",
+      "meaning": "N1 makes / lets N2 do (verbs without an object)",
+      "explanation": "When the verb has no を object of its own, such as いきます, かえります or やすみます, the person who does the action takes を: こどもを じゅくに いかせます. The causative is normally used by someone with authority, such as a parent to a child or a boss to staff. Don't use it for asking a favor of equals or superiors; ～て もらいます is right there. If the sentence already has を for a place you move through, the person takes に instead, so that を doesn't appear twice: こどもに みちの みぎがわを あるかせます.",
+      "examples": [
+        { "jp": "部長は木村さんを大阪へ出張させました。", "kana": "ぶちょうは きむらさんを おおさかへ しゅっちょうさせました。", "en": "The department manager sent Kimura to Osaka on business." },
+        { "jp": "熱があったので、娘を早く寝させました。", "kana": "ねつが あったので、むすめを はやく ねさせました。", "en": "My daughter had a fever, so I made her go to bed early." },
+        { "jp": "監督は選手を毎朝走らせています。", "kana": "かんとくは せんしゅを まいあさ はしらせて います。", "en": "The coach makes the players run every morning." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは こども＿＿ じゅくに いかせて います。", "en": "I make my child go to cram school.", "choices": ["が", "を", "で"], "answer": 1, "explain": "いきます has no object, so the person takes を." },
+        { "type": "choice", "prompt": "せんせいは せいとを たいいくかんに ＿＿。", "en": "The teacher made the pupils gather in the gym.", "choices": ["あつまらせました", "あつまられました", "あつまれました"], "answer": 0, "explain": "あつまります → あつまらせます; past あつまらせました." },
+        { "type": "choice", "prompt": "こども＿＿ みちの みぎがわを あるかせます。", "en": "I make my child walk on the right side of the road.", "choices": ["が", "で", "に"], "answer": 2, "explain": "を is already used for the place walked along, so the person takes に." },
+        { "type": "choice", "prompt": "ともだちに ひっこしを ＿＿。", "en": "I had a friend help me move (as a favor).", "choices": ["てつだって もらいました", "てつだわれました", "てつだって あげました"], "answer": 0, "explain": "For a favor from a friend, use ～て もらいます, not a causative." },
+        { "type": "input", "prompt": "ぶちょうは リーさん＿＿ ほっかいどうへ しゅっちょうさせました。", "en": "The department manager sent Lee to Hokkaido on business.", "answer": "を", "explain": "しゅっちょうします has no object here, so the person takes を." },
+        { "type": "input", "prompt": "ははは いもうとを はやく ＿＿。（かえります: made her go home）", "en": "My mother made my little sister go home early.", "answer": "かえらせました", "explain": "かえります is Group I: かえらせます, past かえらせました." }
+      ]
+    },
+    {
+      "id": "L48-G3",
+      "pattern": "N1 は N2(person) に N3 を V(transitive) causative",
+      "meaning": "N1 makes / lets N2 do something to N3",
+      "explanation": "When the verb has its own object, that object keeps を and the person takes に: こどもに やさいを たべさせます. Two を in one clause are not allowed, so こどもを やさいを is wrong. The subject (は) is the one who gives the order or permission, and the に person is the one who actually does the action. Compare the passive, where the に person also does the action but the subject is the one affected by it.",
+      "examples": [
+        { "jp": "母は妹に部屋の片付けを手伝わせました。", "kana": "ははは いもうとに へやの かたづけを てつだわせました。", "en": "My mother had my younger sister help tidy the room." },
+        { "jp": "部長は担当者に書類をコピーさせました。", "kana": "ぶちょうは たんとうしゃに しょるいを コピーさせました。", "en": "The department manager had the person in charge copy the documents." },
+        { "jp": "先生は生徒に自分の意見を話させます。", "kana": "せんせいは せいとに じぶんの いけんを はなさせます。", "en": "The teacher has the pupils give their own opinions." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ははは おとうと＿＿ ぎゅうにゅうを のませます。", "en": "My mother makes my little brother drink milk.", "choices": ["を", "が", "に"], "answer": 2, "explain": "ぎゅうにゅう already has を, so the person takes に." },
+        { "type": "choice", "prompt": "ぶちょうは キムさんに かいぎの スケジュール＿＿ つくらせました。", "en": "The manager had Kim make the meeting schedule.", "choices": ["を", "に", "が"], "answer": 0, "explain": "The object of つくります keeps を." },
+        { "type": "choice", "prompt": "せんせいは せいとに ほんを ＿＿。", "en": "The teacher made the pupils read a book.", "choices": ["よまれました", "よませました", "よめました"], "answer": 1, "explain": "The causative of よみます is よませます; よまれます is passive." },
+        { "type": "choice", "prompt": "ははは わたしに さらを あらわせました。さらを あらった ひとは ＿＿です。", "en": "My mother made me wash the dishes. The person who washed the dishes is me.", "choices": ["はは", "わたし", "はは と わたし"], "answer": 1, "explain": "In a causative sentence the に person does the action." },
+        { "type": "input", "prompt": "わたしは こども＿＿ へやを そうじさせます。", "en": "I make my child clean the room.", "answer": "に", "explain": "へや has を, so the person takes に." },
+        { "type": "input", "prompt": "かちょうは たんとうしゃに しょるいを ＿＿。（とどけます: had them deliver）", "en": "The section manager had the person in charge deliver the documents.", "answer": "とどけさせました", "explain": "とどけます is Group II: とどけさせます, past とどけさせました." }
+      ]
+    },
+    {
+      "id": "L48-G4",
+      "pattern": "causative as permission (～たい / 好きな + V causative)",
+      "meaning": "let someone do what they want",
+      "explanation": "The same causative form can mean \"make\" or \"let\", and the context decides which. If the person wants to do it, it is permission: words like すきな, じゆうに, or ～たいと いって いるので point that way. If they dislike it, as in いやがって いる, it is \"make\". Adding あげます or くれます makes the permission clear: ちちは わたしを りゅうがくさせて くれました. The particle rules for を and に stay the same.",
+      "examples": [
+        { "jp": "わたしは子どもに好きな習い事をさせています。", "kana": "わたしは こどもに すきな ならいごとを させて います。", "en": "I let my child take whatever lessons they like." },
+        { "jp": "両親はわたしを自由に旅行させてくれました。", "kana": "りょうしんは わたしを じゆうに りょこうさせて くれました。", "en": "My parents let me travel freely." },
+        { "jp": "疲れているようなので、彼を少し休ませてあげましょう。", "kana": "つかれて いる ようなので、かれを すこし やすませて あげましょう。", "en": "He seems tired, so let's let him rest a little." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "むすこが りゅうがくしたいと いったので、＿＿ あげました。", "en": "My son said he wanted to study abroad, so I let him.", "choices": ["りゅうがくされて", "りゅうがくできて", "りゅうがくさせて"], "answer": 2, "explain": "Permission is expressed with the causative て-form + あげます." },
+        { "type": "choice", "prompt": "ちちは わたしに すきな しごとを ＿＿ くれました。", "en": "My father let me do the job I liked.", "choices": ["させて", "されて", "して"], "answer": 0, "explain": "\"Let me do\" is させて くれました; して くれました would mean my father did it for me." },
+        { "type": "choice", "prompt": "こどもは いやがって いましたが、くすりを ＿＿。", "en": "My child didn't want to, but I made them take the medicine.", "choices": ["のまれました", "のませました", "のめました"], "answer": 1, "explain": "The child disliked it, so here the causative means \"make\"." },
+        { "type": "choice", "prompt": "こどもたち＿＿ こうえんで じゆうに あそばせます。", "en": "I let the children play freely in the park.", "choices": ["を", "が", "で"], "answer": 0, "explain": "あそびます has no object, so the person takes を." },
+        { "type": "input", "prompt": "つかれて いる ひとを ＿＿ あげましょう。（やすみます）", "en": "Let's let the tired people rest.", "answer": "やすませて", "explain": "やすみます → やすませます, て-form やすませて." },
+        { "type": "input", "prompt": "むすめ＿＿ すきな ふくを えらばせます。", "en": "I let my daughter choose the clothes she likes.", "answer": "に", "explain": "ふく takes を, so the person takes に." }
+      ]
+    },
+    {
+      "id": "L48-G5",
+      "pattern": "V causative て いただけませんか",
+      "meaning": "would you please let me do ～?",
+      "explanation": "This is a very polite way to ask permission for something you want to do yourself: literally, \"couldn't I receive the favor of your letting me do it?\". Watch who does the action: やすませて いただけませんか means I will rest, while やすんで いただけませんか asks you to rest. It is often introduced with a reason and ～んですが. A common mistake is using the plain て-form when you are the one who will act.",
+      "examples": [
+        { "jp": "頭が痛いんですが、早退させていただけませんか。", "kana": "あたまが いたいんですが、そうたいさせて いただけませんか。", "en": "I have a headache. Could I please leave early?" },
+        { "jp": "すみませんが、ここに車を止めさせていただけませんか。", "kana": "すみませんが、ここに くるまを とめさせて いただけませんか。", "en": "Excuse me, but would you mind letting me park here?" },
+        { "jp": "この仕事はわたしにやらせていただけませんか。", "kana": "この しごとは わたしに やらせて いただけませんか。", "en": "Would you please let me do this job?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ようじが あるので、あした ＿＿ いただけませんか。", "en": "I have something to do, so could I please take tomorrow off?", "choices": ["やすんで", "やすませて", "やすまれて"], "answer": 1, "explain": "I'm the one who will be off, so use the causative て-form." },
+        { "type": "choice", "prompt": "この かんじの よみかたが わからないんですが、＿＿ いただけませんか。", "en": "I don't know how to read this kanji. Could you please tell me?", "choices": ["おしえさせて", "おしえられて", "おしえて"], "answer": 2, "explain": "The listener will do the telling, so the ordinary て-form is right." },
+        { "type": "choice", "prompt": "「でんわを つかわせて いただけませんか。」 でんわを つかう ひとは ＿＿です。", "en": "\"Could I please use the phone?\" The person who will use the phone is the speaker.", "choices": ["はなして いる ひと", "きいて いる ひと", "てんいん"], "answer": 0, "explain": "With causative + いただけませんか, the speaker does the action." },
+        { "type": "choice", "prompt": "すみません、ここで しゃしんを ＿＿ いただけませんか。", "en": "Excuse me, would you please let me take photos here?", "choices": ["とられて", "とらせて", "とれて"], "answer": 1, "explain": "とります → とらせます → とらせて." },
+        { "type": "input", "prompt": "その しごとは わたしに ＿＿ いただけませんか。（します）", "en": "Would you please let me do that job?", "answer": "させて", "explain": "します → させます → させて." },
+        { "type": "input", "prompt": "きぶんが わるいので、すこし はやく ＿＿ いただけませんか。（かえります）", "en": "I don't feel well, so could I please go home a little early?", "answer": "かえらせて", "explain": "かえります is Group I: かえらせます → かえらせて." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "忙", "meaning": "busy", "on": ["ボウ"], "kun": ["いそがしい"], "words": [
+      { "word": "忙しい", "kana": "いそがしい", "en": "busy" },
+      { "word": "多忙", "kana": "たぼう", "en": "very busy" }
+    ] },
+    { "char": "自", "meaning": "self", "on": ["ジ", "シ"], "kun": ["みずから"], "words": [
+      { "word": "自由", "kana": "じゆう", "en": "freedom" },
+      { "word": "自分", "kana": "じぶん", "en": "oneself" },
+      { "word": "自転車", "kana": "じてんしゃ", "en": "bicycle" }
+    ] },
+    { "char": "由", "meaning": "reason, cause", "on": ["ユウ", "ユ"], "kun": [], "words": [
+      { "word": "自由", "kana": "じゆう", "en": "freedom" },
+      { "word": "理由", "kana": "りゆう", "en": "reason" }
+    ] },
+    { "char": "者", "meaning": "person", "on": ["シャ"], "kun": ["もの"], "words": [
+      { "word": "医者", "kana": "いしゃ", "en": "doctor" },
+      { "word": "若者", "kana": "わかもの", "en": "young people" },
+      { "word": "担当者", "kana": "たんとうしゃ", "en": "person in charge" }
+    ] },
+    { "char": "徒", "meaning": "on foot; follower", "on": ["ト"], "kun": [], "words": [
+      { "word": "生徒", "kana": "せいと", "en": "pupil, school student" },
+      { "word": "徒歩", "kana": "とほ", "en": "going on foot" }
+    ] },
+    { "char": "営", "meaning": "run, manage", "on": ["エイ"], "kun": ["いとなむ"], "words": [
+      { "word": "営業", "kana": "えいぎょう", "en": "business, sales" },
+      { "word": "経営", "kana": "けいえい", "en": "management, running a business" }
+    ] }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "lesson": 17,
+  "title": "The ない-form: Don'ts and Musts",
+  "vocab": [
+    { "id": "L17-V001", "kana": "おぼえます", "kanji": "覚えます", "en": "to memorize, to remember", "pos": "verb2" },
+    { "id": "L17-V002", "kana": "わすれます", "kanji": "忘れます", "en": "to forget", "pos": "verb2" },
+    { "id": "L17-V003", "kana": "なくします", "en": "to lose", "pos": "verb1" },
+    { "id": "L17-V004", "kana": "はらいます", "kanji": "払います", "en": "to pay", "pos": "verb1" },
+    { "id": "L17-V005", "kana": "かえします", "kanji": "返します", "en": "to give back, to return", "pos": "verb1" },
+    { "id": "L17-V006", "kana": "でかけます", "kanji": "出かけます", "en": "to go out", "pos": "verb2" },
+    { "id": "L17-V007", "kana": "ぬぎます", "kanji": "脱ぎます", "en": "to take off (clothes, shoes)", "pos": "verb1" },
+    { "id": "L17-V008", "kana": "もっていきます", "kanji": "持って行きます", "en": "to take (a thing) along", "pos": "verb1" },
+    { "id": "L17-V009", "kana": "もってきます", "kanji": "持って来ます", "en": "to bring (a thing)", "pos": "verb3" },
+    { "id": "L17-V010", "kana": "しんぱいします", "kanji": "心配します", "en": "to worry", "pos": "verb3" },
+    { "id": "L17-V011", "kana": "ざんぎょうします", "kanji": "残業します", "en": "to work overtime", "pos": "verb3" },
+    { "id": "L17-V012", "kana": "しゅっちょうします", "kanji": "出張します", "en": "to go on a business trip", "pos": "verb3" },
+    { "id": "L17-V013", "kana": "のみます", "kanji": "飲みます", "en": "to take (medicine)", "pos": "verb1", "note": "くすりを のみます" },
+    { "id": "L17-V014", "kana": "はいります", "kanji": "入ります", "en": "to take (a bath)", "pos": "verb1", "note": "おふろに はいります" },
+    { "id": "L17-V015", "kana": "たいせつ", "kanji": "大切", "en": "important, precious", "pos": "na-adj" },
+    { "id": "L17-V016", "kana": "だいじょうぶ", "kanji": "大丈夫", "en": "all right, OK", "pos": "na-adj" },
+    { "id": "L17-V017", "kana": "あぶない", "kanji": "危ない", "en": "dangerous", "pos": "i-adj" },
+    { "id": "L17-V018", "kana": "きんえん", "kanji": "禁煙", "en": "no smoking", "pos": "noun" },
+    { "id": "L17-V019", "kana": "ほけんしょう", "kanji": "保険証", "en": "health insurance card", "pos": "noun" },
+    { "id": "L17-V020", "kana": "ねつ", "kanji": "熱", "en": "fever, temperature", "pos": "noun" },
+    { "id": "L17-V021", "kana": "びょうき", "kanji": "病気", "en": "illness, sick", "pos": "noun" },
+    { "id": "L17-V022", "kana": "くすり", "kanji": "薬", "en": "medicine", "pos": "noun" },
+    { "id": "L17-V023", "kana": "おふろ", "kanji": "お風呂", "en": "bath", "pos": "noun" },
+    { "id": "L17-V024", "kana": "うわぎ", "kanji": "上着", "en": "jacket, outerwear", "pos": "noun" },
+    { "id": "L17-V025", "kana": "したぎ", "kanji": "下着", "en": "underwear", "pos": "noun" },
+    { "id": "L17-V026", "kana": "にさんにち", "kanji": "2、3日", "en": "two or three days", "pos": "noun" },
+    { "id": "L17-V027", "kana": "～までに", "en": "by, before (deadline)", "pos": "particle" },
+    { "id": "L17-V028", "kana": "ですから", "en": "therefore, so", "pos": "conjunction" },
+    { "id": "L17-V029", "kana": "どう しましたか", "en": "What's the matter?", "pos": "expression" },
+    { "id": "L17-V030", "kana": "のど", "en": "throat", "pos": "noun" },
+    { "id": "L17-V031", "kana": "いたい", "kanji": "痛い", "en": "painful, sore", "pos": "i-adj", "note": "のどが いたいです = I have a sore throat" },
+    { "id": "L17-V032", "kana": "かぜ", "en": "a cold", "pos": "noun", "note": "かぜを ひきます = catch a cold" },
+    { "id": "L17-V033", "kana": "それから", "en": "and also, after that", "pos": "conjunction" },
+    { "id": "L17-V034", "kana": "おだいじに", "kanji": "お大事に", "en": "Take care of yourself (to a sick person)", "pos": "expression" },
+    { "id": "L17-V035", "kana": "しゅくだい", "kanji": "宿題", "en": "homework", "pos": "noun" },
+    { "id": "L17-V036", "kana": "レポート", "en": "report, paper", "pos": "noun" }
+  ],
+  "grammar": [
+    {
+      "id": "L17-G1",
+      "pattern": "V-ない (ない-form)",
+      "meaning": "The plain negative form of verbs",
+      "explanation": "Group I: change the i-sound before ます to the a-sound and add ない (かきます → かかない, のみます → のまない). If that sound is い, it becomes わ, not あ (かいます → かわない). Group II: drop ます and add ない (たべます → たべない, みます → みない). Group III: します → しない, きます → こない (not きない!). Note the special case あります → ない.",
+      "examples": [
+        { "jp": "あした 会社へ 行かない。", "kana": "あした かいしゃへ いかない。", "en": "I'm not going to the office tomorrow." },
+        { "jp": "弟は 野菜を 食べない。", "kana": "おとうとは やさいを たべない。", "en": "My younger brother doesn't eat vegetables." },
+        { "jp": "田中さんは きょう 来ない。", "kana": "たなかさんは きょう こない。", "en": "Mr. Tanaka isn't coming today." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "Make the ない-form: かきます", "en": "write → not write", "answer": "かかない", "explain": "Group I: き → か + ない." },
+        { "type": "input", "prompt": "Make the ない-form: かいます", "en": "buy → not buy", "answer": "かわない", "explain": "Group I verbs ending in い change to わ, not あ." },
+        { "type": "input", "prompt": "Make the ない-form: たべます", "en": "eat → not eat", "answer": "たべない", "explain": "Group II: drop ます, add ない." },
+        { "type": "input", "prompt": "Make the ない-form: きます (come)", "en": "come → not come", "answer": "こない", "explain": "きます is irregular: こない." },
+        { "type": "input", "prompt": "Make the ない-form: まちます", "en": "wait → not wait", "answer": "またない", "explain": "Group I: ち → た + ない." },
+        { "type": "input", "prompt": "Make the ない-form: しんぱいします", "en": "worry → not worry", "answer": "しんぱいしない", "explain": "～します → ～しない." },
+        { "type": "choice", "prompt": "Which is the ない-form of みます?", "en": "see → not see", "choices": ["まない", "みない", "みらない", "みあない"], "answer": 1, "explain": "みます is group II, so just drop ます and add ない." },
+        { "type": "choice", "prompt": "Which is the ない-form of かえります (go home)?", "en": "go home → not go home", "choices": ["かえない", "かえらない", "かえりない", "かわない"], "answer": 1, "explain": "かえります is group I: り → ら + ない." }
+      ]
+    },
+    {
+      "id": "L17-G2",
+      "pattern": "V-ないで ください",
+      "meaning": "Please don't do V",
+      "explanation": "Add で ください to the ない-form to ask someone politely not to do something: すわらないで ください = \"please don't sit\". It is the negative partner of V-て ください. A common mistake is saying ～なくて ください, which is wrong. It can also be a considerate request, like しんぱいしないで ください (please don't worry).",
+      "examples": [
+        { "jp": "ここで 写真を 撮らないで ください。", "kana": "ここで しゃしんを とらないで ください。", "en": "Please don't take photos here." },
+        { "jp": "わたしは 大丈夫ですから、心配しないで ください。", "kana": "わたしは だいじょうぶですから、しんぱいしないで ください。", "en": "I'm fine, so please don't worry." },
+        { "jp": "あした 保険証を 忘れないで ください。", "kana": "あした ほけんしょうを わすれないで ください。", "en": "Please don't forget your insurance card tomorrow." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "ここで たばこを ＿＿で ください。(すいます)", "en": "Please don't smoke here.", "answer": "すわない", "explain": "すいます → すわない (い becomes わ)." },
+        { "type": "input", "prompt": "くつを ＿＿で ください。(ぬぎます)", "en": "Please don't take off your shoes.", "answer": "ぬがない", "explain": "ぬぎます is group I: ぎ → が + ない." },
+        { "type": "choice", "prompt": "あぶないですから、さわら＿＿。", "en": "It's dangerous, so please don't touch it.", "choices": ["ないで ください", "なくて ください", "ないです ください", "なくで ください"], "answer": 0, "explain": "The pattern is ない-form + で ください." },
+        { "type": "choice", "prompt": "きょうは ＿＿で ください。ねつが ありますから。", "en": "Please don't take a bath today, since you have a fever.", "choices": ["おふろに はいない", "おふろに はいらない", "おふろを はいらない", "おふろに はいります"], "answer": 1, "explain": "はいります is group I → はいらない, and おふろ takes に." },
+        { "type": "input", "prompt": "この ことを ＿＿で ください。(わすれます)", "en": "Please don't forget this.", "answer": "わすれない", "explain": "わすれます is group II: わすれない." },
+        { "type": "choice", "prompt": "もう おそいですから、でんわ＿＿。", "en": "It's already late, so please don't call.", "choices": ["しないで ください", "して ください", "しなくて ください", "こないで ください"], "answer": 0, "explain": "でんわします → でんわしないで ください." }
+      ]
+    },
+    {
+      "id": "L17-G3",
+      "pattern": "V-なければ なりません",
+      "meaning": "Must do V, have to do V",
+      "explanation": "Change the final い of the ない-form to ければ and add なりません: いかない → いかなければ なりません. Literally it means \"if I don't go, it won't do\", so it expresses obligation. Even though it contains negative words, the meaning is positive (you must do it). It is long, so be careful not to drop the ば.",
+      "examples": [
+        { "jp": "毎日 薬を 飲まなければ なりません。", "kana": "まいにち くすりを のまなければ なりません。", "en": "I have to take medicine every day." },
+        { "jp": "あしたまでに レポートを 出さなければ なりません。", "kana": "あしたまでに レポートを ださなければ なりません。", "en": "I must hand in the report by tomorrow." },
+        { "jp": "今晩 残業しなければ なりません。", "kana": "こんばん ざんぎょうしなければ なりません。", "en": "I have to work overtime tonight." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "ほんを ＿＿ なりません。(かえします)", "en": "I have to return the book.", "answer": "かえさなければ", "explain": "かえさない → かえさなければ." },
+        { "type": "input", "prompt": "かんじを ＿＿ なりません。(おぼえます)", "en": "I have to memorize kanji.", "answer": "おぼえなければ", "explain": "おぼえない → おぼえなければ." },
+        { "type": "choice", "prompt": "らいしゅう おおさかへ しゅっちょう＿＿ なりません。", "en": "I have to go on a business trip to Osaka next week.", "choices": ["しなければ", "しないで", "しなくても", "しないければ"], "answer": 0, "explain": "しない → しなければ." },
+        { "type": "choice", "prompt": "ここで おかねを ＿＿ なりませんか。", "en": "Do I have to pay here?", "choices": ["はらいなければ", "はらわなければ", "はらあなければ", "はらわないで"], "answer": 1, "explain": "はらいます: い becomes わ → はらわなければ." },
+        { "type": "input", "prompt": "はやく ＿＿ なりません。(かえります)", "en": "I have to go home early.", "answer": "かえらなければ", "explain": "かえります is group I → かえらなければ." },
+        { "type": "choice", "prompt": "あした びょういんへ ＿＿ なりません。", "en": "I have to come to the hospital tomorrow.", "choices": ["きなければ", "くなければ", "こなければ", "こないければ"], "answer": 2, "explain": "きます → こない → こなければ." }
+      ]
+    },
+    {
+      "id": "L17-G4",
+      "pattern": "V-なくても いいです",
+      "meaning": "You don't have to do V",
+      "explanation": "Change the final い of the ない-form to くても and add いいです: いかない → いかなくても いいです. It says something is not necessary. It is the natural answer to a ～なければ なりませんか question when the answer is no. Don't mix it up with ～ないで ください, which forbids an action instead of saying it is unnecessary.",
+      "examples": [
+        { "jp": "あしたは 来なくても いいです。", "kana": "あしたは こなくても いいです。", "en": "You don't have to come tomorrow." },
+        { "jp": "靴を 脱がなくても いいですよ。", "kana": "くつを ぬがなくても いいですよ。", "en": "You don't need to take off your shoes." },
+        { "jp": "名前を 書かなければ なりませんか。　いいえ、書かなくても いいです。", "kana": "なまえを かかなければ なりませんか。　いいえ、かかなくても いいです。", "en": "Do I have to write my name? …No, you don't have to." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "きょうは ＿＿ いいです。(ざんぎょうします)", "en": "You don't have to work overtime today.", "answer": "ざんぎょうしなくても", "explain": "しない → しなくても." },
+        { "type": "input", "prompt": "うわぎを ＿＿ いいです。(ぬぎます)", "en": "You don't have to take off your jacket.", "answer": "ぬがなくても", "explain": "ぬがない → ぬがなくても." },
+        { "type": "choice", "prompt": "くすりを のまなければ なりませんか。…いいえ、＿＿ いいです。", "en": "Do I have to take medicine? …No, you don't have to.", "choices": ["のまなくても", "のまないで", "のまなければ", "のみなくても"], "answer": 0, "explain": "\"Not necessary\" is ～なくても いいです." },
+        { "type": "choice", "prompt": "ほけんしょうを ＿＿ いいですか。", "en": "Is it OK if I don't bring my insurance card?", "choices": ["もってこないで", "もってこなくても", "もってきなくても", "もってくなくても"], "answer": 1, "explain": "もってきます → もってこない → もってこなくても." },
+        { "type": "input", "prompt": "あした はやく ＿＿ いいです。(おきます)", "en": "You don't have to get up early tomorrow.", "answer": "おきなくても", "explain": "おきます is group II → おきない → おきなくても." },
+        { "type": "choice", "prompt": "ぜんぶ ＿＿ いいですよ。", "en": "You don't need to memorize all of it.", "choices": ["おぼえなくても", "おぼえないで", "おぼえなければ", "おぼえてから"], "answer": 0, "explain": "～なくても いいです expresses that something is unnecessary." }
+      ]
+    },
+    {
+      "id": "L17-G5",
+      "pattern": "N［を］は V",
+      "meaning": "Making the object the topic with は",
+      "explanation": "When you want to make the object of a verb the topic, replace を with は and move it to the front: にもつを ここに おいて ください → にもつは ここに おいて ください. This highlights \"as for the luggage…\", often to contrast it with something else. Never use をは; the を disappears and only は remains. The same pattern is used with が, which also changes to は.",
+      "examples": [
+        { "jp": "荷物は ここに 置かないで ください。", "kana": "にもつは ここに おかないで ください。", "en": "As for your luggage, please don't leave it here." },
+        { "jp": "お弁当は 持って 来なくても いいです。", "kana": "おべんとうは もって こなくても いいです。", "en": "You don't have to bring a lunch box." },
+        { "jp": "宿題は もう 出しました。", "kana": "しゅくだいは もう だしました。", "en": "As for the homework, I've already handed it in." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "レポート＿＿ あしたまでに だして ください。", "en": "As for the report, please submit it by tomorrow.", "choices": ["をは", "は", "がは", "に"], "answer": 1, "explain": "When the object becomes the topic, を is replaced by は (never をは)." },
+        { "type": "choice", "prompt": "おかね＿＿ あとで はらって ください。", "en": "As for the money, please pay later.", "choices": ["は", "が", "をは", "で"], "answer": 0, "explain": "おかね is the object turned into the topic, so は." },
+        { "type": "input", "prompt": "したぎ＿＿ じぶんで あらって ください。", "en": "As for underwear, please wash it yourself.", "answer": "は", "explain": "The object topic is marked with は alone." },
+        { "type": "choice", "prompt": "かさ＿＿ もって いかなくても いいです。", "en": "You don't need to take an umbrella.", "choices": ["に", "で", "は", "へ"], "answer": 2, "explain": "かさ is the object made into the topic." },
+        { "type": "choice", "prompt": "ビールは のみますが、ワイン＿＿ のみません。", "en": "I drink beer, but I don't drink wine.", "choices": ["は", "を", "が", "も"], "answer": 0, "explain": "は on both objects shows contrast." },
+        { "type": "input", "prompt": "この ほん＿＿ かえさなくても いいです。", "en": "As for this book, you don't have to return it.", "answer": "は", "explain": "を changes to は when the object becomes the topic." }
+      ]
+    },
+    {
+      "id": "L17-G6",
+      "pattern": "N（time）までに V",
+      "meaning": "By (a deadline), do V",
+      "explanation": "までに marks a deadline: the action must happen at some point before that time. まで (without に) means \"until\" and goes with an action that continues up to that time. Compare 5じまでに かえります (I'll be home by 5) and 5じまで はたらきます (I work until 5). Mixing them up is a very common mistake.",
+      "examples": [
+        { "jp": "金曜日までに 本を 返さなければ なりません。", "kana": "きんようびまでに ほんを かえさなければ なりません。", "en": "I have to return the book by Friday." },
+        { "jp": "会議は 3時までに 終わります。", "kana": "かいぎは さんじまでに おわります。", "en": "The meeting will finish by three o'clock." },
+        { "jp": "10時までに うちへ 帰って ください。", "kana": "じゅうじまでに うちへ かえって ください。", "en": "Please come home by ten." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "あした＿＿ しゅくだいを だして ください。", "en": "Please hand in the homework by tomorrow.", "choices": ["まで", "までに", "から", "に"], "answer": 1, "explain": "A deadline uses までに." },
+        { "type": "choice", "prompt": "まいにち 6じ＿＿ はたらきます。", "en": "I work until six every day.", "choices": ["までに", "まで", "に", "から"], "answer": 1, "explain": "A continuing action up to a time uses まで." },
+        { "type": "input", "prompt": "げつようび＿＿ レポートを ださなければ なりません。", "en": "I have to submit the report by Monday.", "answer": "までに", "explain": "Submitting happens once, before the deadline: までに." },
+        { "type": "choice", "prompt": "パーティーは 9じ＿＿ おわります。", "en": "The party will end by nine.", "choices": ["までに", "まで", "から", "で"], "answer": 0, "explain": "Ending is a one-time event happening before the deadline." },
+        { "type": "choice", "prompt": "きのうは 12じ＿＿ べんきょうしました。", "en": "Yesterday I studied until twelve.", "choices": ["までに", "に", "まで", "へ"], "answer": 2, "explain": "Studying continued up to twelve, so まで." },
+        { "type": "input", "prompt": "7じ＿＿ えきに きて ください。", "en": "Please come to the station by seven.", "answer": "までに", "explain": "Arriving before a deadline: までに." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "薬", "meaning": "medicine", "on": ["ヤク"], "kun": ["くすり"], "words": [
+      { "word": "薬", "kana": "くすり", "en": "medicine" },
+      { "word": "薬局", "kana": "やっきょく", "en": "pharmacy" }
+    ] },
+    { "char": "病", "meaning": "illness", "on": ["ビョウ"], "kun": ["や"], "words": [
+      { "word": "病気", "kana": "びょうき", "en": "illness" },
+      { "word": "病院", "kana": "びょういん", "en": "hospital" }
+    ] },
+    { "char": "熱", "meaning": "heat, fever", "on": ["ネツ"], "kun": ["あつ"], "words": [
+      { "word": "熱", "kana": "ねつ", "en": "fever" },
+      { "word": "熱い", "kana": "あつい", "en": "hot (to the touch)" }
+    ] },
+    { "char": "忘", "meaning": "forget", "on": ["ボウ"], "kun": ["わす"], "words": [
+      { "word": "忘れます", "kana": "わすれます", "en": "to forget" },
+      { "word": "忘れ物", "kana": "わすれもの", "en": "thing left behind" }
+    ] },
+    { "char": "払", "meaning": "pay", "on": ["フツ"], "kun": ["はら"], "words": [
+      { "word": "払います", "kana": "はらいます", "en": "to pay" },
+      { "word": "支払い", "kana": "しはらい", "en": "payment" }
+    ] },
+    { "char": "返", "meaning": "return", "on": ["ヘン"], "kun": ["かえ"], "words": [
+      { "word": "返します", "kana": "かえします", "en": "to give back" },
+      { "word": "返事", "kana": "へんじ", "en": "reply" }
+    ] }
+  ]
+}

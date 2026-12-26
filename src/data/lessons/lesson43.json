@@ -1,0 +1,163 @@
+{
+  "lesson": 43,
+  "title": "It Looks Like …",
+  "vocab": [
+    { "id": "L43-V001", "kana": "ふえます", "kanji": "増えます", "en": "increase", "pos": "verb2", "note": "ゆしゅつが ふえます" },
+    { "id": "L43-V002", "kana": "へります", "kanji": "減ります", "en": "decrease", "pos": "verb1" },
+    { "id": "L43-V003", "kana": "あがります", "kanji": "上がります", "en": "rise, go up", "pos": "verb1", "note": "ねだんが あがります" },
+    { "id": "L43-V004", "kana": "きれます", "kanji": "切れます", "en": "break, snap (a string)", "pos": "verb2", "note": "ひもが きれます" },
+    { "id": "L43-V005", "kana": "とれます", "en": "come off (a button)", "pos": "verb2" },
+    { "id": "L43-V006", "kana": "なくなります", "en": "run out, be used up", "pos": "verb1", "note": "ガソリンが なくなります" },
+    { "id": "L43-V007", "kana": "ひえます", "kanji": "冷えます", "en": "get cold, be chilled", "pos": "verb2" },
+    { "id": "L43-V008", "kana": "あたためます", "kanji": "暖めます", "en": "warm (a room)", "pos": "verb2", "note": "For food and drink, write 温めます" },
+    { "id": "L43-V009", "kana": "しあわせ", "kanji": "幸せ", "en": "happy", "pos": "na-adj" },
+    { "id": "L43-V010", "kana": "うまい", "en": "tasty; skillful", "pos": "i-adj" },
+    { "id": "L43-V011", "kana": "まずい", "en": "bad-tasting", "pos": "i-adj" },
+    { "id": "L43-V012", "kana": "つまらない", "en": "boring", "pos": "i-adj" },
+    { "id": "L43-V013", "kana": "だんぼう", "kanji": "暖房", "en": "heating", "pos": "noun" },
+    { "id": "L43-V014", "kana": "れいぼう", "kanji": "冷房", "en": "air conditioning (cooling)", "pos": "noun" },
+    { "id": "L43-V015", "kana": "センス", "en": "taste, good sense", "pos": "noun", "note": "ふくの センスが いい" },
+    { "id": "L43-V016", "kana": "かいいん", "kanji": "会員", "en": "member", "pos": "noun" },
+    { "id": "L43-V017", "kana": "ねんれい", "kanji": "年齢", "en": "age", "pos": "noun" },
+    { "id": "L43-V018", "kana": "しゅうにゅう", "kanji": "収入", "en": "income", "pos": "noun" },
+    { "id": "L43-V019", "kana": "じんこう", "kanji": "人口", "en": "population", "pos": "noun" },
+    { "id": "L43-V020", "kana": "ぴったり", "en": "exactly right, a perfect fit", "pos": "adverb" },
+    { "id": "L43-V021", "kana": "いまにも", "kanji": "今にも", "en": "at any moment", "pos": "adverb", "note": "Used with ～そうです" },
+    { "id": "L43-V022", "kana": "これからも", "en": "from now on too", "pos": "expression" },
+    { "id": "L43-V023", "kana": "わあ", "en": "Wow!", "pos": "expression" },
+    { "id": "L43-V024", "kana": "きおん", "kanji": "気温", "en": "air temperature", "pos": "noun" },
+    { "id": "L43-V025", "kana": "しんせん", "kanji": "新鮮", "en": "fresh", "pos": "na-adj" },
+    { "id": "L43-V026", "kana": "すっぱい", "kanji": "酸っぱい", "en": "sour", "pos": "i-adj" },
+    { "id": "L43-V027", "kana": "ろうそく", "en": "candle", "pos": "noun" },
+    { "id": "L43-V028", "kana": "ダイヤモンド", "en": "diamond", "pos": "noun" },
+    { "id": "L43-V029", "kana": "スープ", "en": "soup", "pos": "noun" },
+    { "id": "L43-V030", "kana": "こおり", "kanji": "氷", "en": "ice", "pos": "noun" },
+    { "id": "L43-V031", "kana": "しつど", "kanji": "湿度", "en": "humidity", "pos": "noun" },
+    { "id": "L43-V032", "kana": "せんぷうき", "kanji": "扇風機", "en": "electric fan", "pos": "noun" },
+    { "id": "L43-V033", "kana": "ストーブ", "en": "heater, stove", "pos": "noun" }
+  ],
+  "grammar": [
+    {
+      "id": "L43-G1",
+      "pattern": "V ます-stem そうです",
+      "meaning": "looks about to V; is likely to V",
+      "explanation": "Drop ます and add そうです to say that something looks as if it is about to happen, judging from what you see now: あめが ふりそうです. いまにも makes it more urgent. It can also be a forecast based on the present situation: ことしは ゆきが おおく なりそうです. It describes how things look to you, so don't use it for your own firm plans; use つもりです for those.",
+      "examples": [
+        { "jp": "シャツのボタンが取れそうですよ。", "kana": "シャツの ボタンが とれそうですよ。", "en": "Your shirt button looks like it's about to come off." },
+        { "jp": "あの子は今にも泣きそうです。", "kana": "あの こは いまにも なきそうです。", "en": "That child looks ready to cry at any moment." },
+        { "jp": "この町の人口はこれからも増えそうです。", "kana": "この まちの じんこうは これからも ふえそうです。", "en": "This town's population looks likely to keep growing." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "そらが くらいですね。いまにも あめが ＿＿そうです。", "en": "The sky is dark. It looks like it'll rain any moment.", "choices": ["ふって", "ふり", "ふろう"], "answer": 1, "explain": "そうです (looks like) attaches to the ます-stem: ふります → ふりそう." },
+        { "type": "choice", "prompt": "ガソリンが ＿＿そうです。", "en": "We look about to run out of gas.", "choices": ["なくなり", "なくなって", "なくなれ"], "answer": 0, "explain": "なくなります → なくなりそう." },
+        { "type": "choice", "prompt": "あ、ふくろが ＿＿。", "en": "Oh, the bag looks like it's about to fall.", "choices": ["おちてそうです", "おちようそうです", "おちそうです"], "answer": 2, "explain": "おちます → おちそうです." },
+        { "type": "choice", "prompt": "＿＿ ひもが きれそうです。", "en": "The string looks ready to snap at any moment.", "choices": ["もう いちども", "いまにも", "ぜんぜん"], "answer": 1, "explain": "いまにも is the adverb that goes with ～そうです for something about to happen." },
+        { "type": "input", "prompt": "らいねんは ぶっかが ＿＿そうです。（あがります）", "en": "Prices look likely to rise next year.", "answer": "あがり", "explain": "あがります → あがりそうです." },
+        { "type": "input", "prompt": "もうすぐ さくらが ＿＿そうです。（さきます）", "en": "The cherry blossoms look about to bloom.", "answer": "さき", "explain": "さきます → さきそうです." }
+      ]
+    },
+    {
+      "id": "L43-G2",
+      "pattern": "い-adj（～い）／ な-adj そうです",
+      "meaning": "looks ～ (from its appearance)",
+      "explanation": "Drop the final い of an い-adjective, or take a な-adjective without な, and add そうです: おいしそうです, ひまそうです. It is a guess from appearance, before you have checked for yourself. Don't use it for qualities you can see directly, such as きれい or あかい. Because you can't see inside other people, use it for their feelings: たなかさんは うれしそうです. Before a noun it becomes ～そうな: おいしそうな ケーキ.",
+      "examples": [
+        { "jp": "わあ、おいしそうなケーキですね。", "kana": "わあ、おいしそうな ケーキですね。", "en": "Wow, that cake looks delicious!" },
+        { "jp": "新しい課長はまじめそうです。", "kana": "あたらしい かちょうは まじめそうです。", "en": "The new section chief looks serious." },
+        { "jp": "マリアさんは手紙を読んで、うれしそうでした。", "kana": "マリアさんは てがみを よんで、うれしそうでした。", "en": "Maria looked happy reading the letter." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この りょうりは ＿＿そうですね。", "en": "This dish looks spicy.", "choices": ["からい", "からく", "から"], "answer": 2, "explain": "Drop the final い: からい → からそう." },
+        { "type": "choice", "prompt": "リーさんは きょう ＿＿そうです。", "en": "Lee looks free today.", "choices": ["ひま", "ひまな", "ひまだ"], "answer": 0, "explain": "A な-adjective takes そうです without な or だ." },
+        { "type": "choice", "prompt": "＿＿ かばんですね。", "en": "That's a sturdy-looking bag.", "choices": ["じょうぶそう", "じょうぶそうな", "じょうぶそうに"], "answer": 1, "explain": "Before a noun, そう becomes そうな." },
+        { "type": "choice", "prompt": "キムさんは いぬが しんで、＿＿です。", "en": "Kim looks sad because their dog died.", "choices": ["かなしいそう", "かなしくそう", "かなしそう"], "answer": 2, "explain": "かなしい → かなしそう." },
+        { "type": "input", "prompt": "この えいがは ＿＿そうです。（つまらない）", "en": "This film looks boring.", "answer": "つまらな", "explain": "つまらない is an い-adjective meaning \"boring\", so drop the final い." },
+        { "type": "input", "prompt": "おじいさんと おばあさんは ＿＿そうです。（しあわせな）", "en": "The old couple look happy.", "answer": "しあわせ", "explain": "しあわせな → しあわせそうです." }
+      ]
+    },
+    {
+      "id": "L43-G3",
+      "pattern": "～そうです: exceptions and negatives",
+      "meaning": "よさそう, なさそう and \"doesn't look …\"",
+      "explanation": "Two short words are irregular: いい → よさそう and ない → なさそう. Negative adjectives follow ない: おいしくなさそう, ひまじゃ なさそう. For verbs the usual negative is stem + そうに ありません or そうも ありません: あめは ふりそうも ありません (it doesn't look like it will rain). Nouns can't take そうです directly, but the negative じゃ なさそうです is fine: がくせいじゃ なさそうです.",
+      "examples": [
+        { "jp": "この辞書は小さくて、よさそうですね。", "kana": "この じしょは ちいさくて、よさそうですね。", "en": "This dictionary is small and looks good." },
+        { "jp": "冷蔵庫に何もなさそうです。", "kana": "れいぞうこに なにも なさそうです。", "en": "There doesn't seem to be anything in the fridge." },
+        { "jp": "この問題はあまり難しくなさそうです。", "kana": "この もんだいは あまり むずかしく なさそうです。", "en": "This problem doesn't look very difficult." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この カメラは ＿＿そうですね。", "en": "This camera looks good.", "choices": ["よさ", "よ", "いさ"], "answer": 0, "explain": "いい is irregular: よさそう." },
+        { "type": "choice", "prompt": "じかんが ＿＿そうです。タクシーで いきましょう。", "en": "It doesn't look like we have time. Let's take a taxi.", "choices": ["な", "ないさ", "なさ"], "answer": 2, "explain": "ない is irregular: なさそう." },
+        { "type": "choice", "prompt": "この カレーは あまり ＿＿ なさそうです。", "en": "This curry doesn't look very spicy.", "choices": ["からい", "からく", "から"], "answer": 1, "explain": "The negative is からくない → からく なさそう." },
+        { "type": "choice", "prompt": "そらが あかるいです。あめは ＿＿。", "en": "The sky is bright. It doesn't look like it will rain.", "choices": ["ふりそうも ありません", "ふらなくそうです", "ふるそうも ないです"], "answer": 0, "explain": "The negative of a verb + そう is stem + そうも ありません." },
+        { "type": "input", "prompt": "いい → （looks good）＿＿そうです", "en": "It looks good.", "answer": "よさ", "explain": "いい changes to よさそうです." },
+        { "type": "input", "prompt": "たなかさんは げんきじゃ ＿＿そうです。（ない）", "en": "Tanaka doesn't look well.", "answer": "なさ", "explain": "ない changes to なさそうです." }
+      ]
+    },
+    {
+      "id": "L43-G4",
+      "pattern": "V-て きます",
+      "meaning": "go and do V (and come back)",
+      "explanation": "V-て きます tells people that you are leaving, doing something and then returning: ちょっと たばこを かって きます. English usually says just \"I'll go and …\", but in Japanese the coming back is part of the message. The place where the action happens follows the first verb, so こうえんで あそんで きます. With a place you simply visit, use いって きます: ゆうびんきょくへ いって きます.",
+      "examples": [
+        { "jp": "ちょっと飲み物を買ってきます。", "kana": "ちょっと のみものを かって きます。", "en": "I'll just go and buy some drinks." },
+        { "jp": "郵便局へ行ってきます。", "kana": "ゆうびんきょくへ いって きます。", "en": "I'm going to the post office. (I'll be back.)" },
+        { "jp": "暖房を消してきますから、ここで待っていてください。", "kana": "だんぼうを けして きますから、ここで まって いて ください。", "en": "I'll go and turn off the heating, so please wait here." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ちょっと てを ＿＿ きます。", "en": "I'll just go and wash my hands.", "choices": ["あらい", "あらう", "あらって"], "answer": 2, "explain": "きます follows the て-form." },
+        { "type": "choice", "prompt": "おべんとうを かって ＿＿。ここで まって いて ください。", "en": "I'll go and buy boxed lunches. Please wait here.", "choices": ["きます", "あります", "おきます"], "answer": 0, "explain": "Going, buying and coming back is かって きます." },
+        { "type": "choice", "prompt": "としょかん＿＿ ほんを かりて きます。", "en": "I'll go and borrow a book at the library.", "choices": ["を", "で", "が"], "answer": 1, "explain": "The borrowing happens at the library, so で." },
+        { "type": "choice", "prompt": "だれか きましたね。ちょっと ＿＿ きます。", "en": "Someone's here. I'll go and take a look.", "choices": ["みて", "みる", "みよう"], "answer": 0, "explain": "The て-form of みます is みて." },
+        { "type": "input", "prompt": "ぎんこうへ ＿＿ きます。（いきます）", "en": "I'm going to the bank and will be back.", "answer": "いって", "explain": "The て-form of いきます is いって." },
+        { "type": "input", "prompt": "じしょを ＿＿ きます。（とります）", "en": "I'll go and get my dictionary.", "answer": "とって", "explain": "The て-form of とります is とって." }
+      ]
+    },
+    {
+      "id": "L43-G5",
+      "pattern": "V-て くれませんか",
+      "meaning": "Would you do V for me? (to family, friends, juniors)",
+      "explanation": "This turns ～て くれます into a request. It is softer than ～て ください but more casual than ～て くださいませんか, so keep it for friends, family and people at or below your level. To a superior, choose ～て くださいませんか or ～て いただけませんか. In plain speech it becomes ～て くれない？ and people often answer いいよ.",
+      "examples": [
+        { "jp": "ちょっと寒いので、窓を閉めてくれませんか。", "kana": "ちょっと さむいので、まどを しめて くれませんか。", "en": "It's a bit cold, so would you close the window?" },
+        { "jp": "ビールを冷やしておいてくれませんか。", "kana": "ビールを ひやして おいて くれませんか。", "en": "Would you put the beer in to chill?" },
+        { "jp": "この袋を台所へ持って行ってくれませんか。", "kana": "この ふくろを だいどころへ もって いって くれませんか。", "en": "Would you take this bag to the kitchen?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "（ともだちに）ちょっと ペンを ＿＿ くれませんか。", "en": "(To a friend) Would you lend me a pen?", "choices": ["かりて", "かして", "かし"], "answer": 1, "explain": "The listener lends, so use かします in the て-form." },
+        { "type": "choice", "prompt": "（おとうとに）にもつを もって ＿＿。", "en": "(To your younger brother) Would you carry the bags for me?", "choices": ["あげませんか", "もらいませんか", "くれませんか"], "answer": 2, "explain": "Asking someone to do something for you is ～て くれませんか." },
+        { "type": "choice", "prompt": "（せんせいに）すみませんが、もう いちど ＿＿。", "en": "(To a teacher) Excuse me, could you explain it once more?", "choices": ["せつめいして くださいませんか", "せつめいして くれない？", "せつめいしろ"], "answer": 0, "explain": "To a teacher, use the more polite ～て くださいませんか." },
+        { "type": "choice", "prompt": "れいぼうを けして くれませんか。…＿＿。", "en": "Would you turn off the air conditioning? — Sure.", "choices": ["ええ、くれます", "ええ、いいですよ", "ええ、けして ください"], "answer": 1, "explain": "Agree to do it with いいですよ." },
+        { "type": "input", "prompt": "ひもを ＿＿ くれませんか。（きります）", "en": "Would you cut the string for me?", "answer": "きって", "explain": "きります (cut) is group I, so the て-form is きって." },
+        { "type": "input", "prompt": "へやを ＿＿ くれませんか。（あたためます）", "en": "Would you warm up the room?", "answer": "あたためて", "explain": "The て-form of あたためます is あたためて." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "増", "meaning": "increase", "on": ["ゾウ"], "kun": ["ふえる", "ふやす", "ます"], "words": [
+      { "word": "増えます", "kana": "ふえます", "en": "increase" },
+      { "word": "増加", "kana": "ぞうか", "en": "an increase" }
+    ] },
+    { "char": "減", "meaning": "decrease", "on": ["ゲン"], "kun": ["へる", "へらす"], "words": [
+      { "word": "減ります", "kana": "へります", "en": "decrease" },
+      { "word": "減少", "kana": "げんしょう", "en": "a decrease" }
+    ] },
+    { "char": "暖", "meaning": "warm", "on": ["ダン"], "kun": ["あたたかい", "あたためる"], "words": [
+      { "word": "暖かい", "kana": "あたたかい", "en": "warm" },
+      { "word": "暖房", "kana": "だんぼう", "en": "heating" }
+    ] },
+    { "char": "涼", "meaning": "cool", "on": ["リョウ"], "kun": ["すずしい", "すずむ"], "words": [
+      { "word": "涼しい", "kana": "すずしい", "en": "cool" },
+      { "word": "涼風", "kana": "りょうふう", "en": "cool breeze" }
+    ] },
+    { "char": "幸", "meaning": "happiness, good fortune", "on": ["コウ"], "kun": ["しあわせ", "さいわい"], "words": [
+      { "word": "幸せ", "kana": "しあわせ", "en": "happy, happiness" },
+      { "word": "幸福", "kana": "こうふく", "en": "happiness" }
+    ] },
+    { "char": "冷", "meaning": "cold (to the touch)", "on": ["レイ"], "kun": ["つめたい", "ひえる", "ひやす"], "words": [
+      { "word": "冷たい", "kana": "つめたい", "en": "cold (to the touch)" },
+      { "word": "冷房", "kana": "れいぼう", "en": "air conditioning" },
+      { "word": "冷蔵庫", "kana": "れいぞうこ", "en": "refrigerator" }
+    ] }
+  ]
+}

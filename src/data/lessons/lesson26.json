@@ -1,0 +1,155 @@
+{
+  "lesson": 26,
+  "title": "Explaining Situations and Asking for Help",
+  "vocab": [
+    { "id": "L26-V001", "kana": "みます", "kanji": "診ます", "en": "examine (a patient)", "pos": "verb2", "note": "いしゃに みて もらいます = have a doctor look at you. Written 診, not 見." },
+    { "id": "L26-V002", "kana": "さがします", "kanji": "探します", "en": "look for", "pos": "verb1" },
+    { "id": "L26-V003", "kana": "まに あいます", "kanji": "間に 合います", "en": "be in time", "pos": "verb1", "note": "じかんに まに あいます = be in time" },
+    { "id": "L26-V004", "kana": "やります", "en": "do", "pos": "verb1", "note": "a more casual word for します" },
+    { "id": "L26-V005", "kana": "ひろいます", "kanji": "拾います", "en": "pick up (off the ground)", "pos": "verb1" },
+    { "id": "L26-V006", "kana": "れんらくします", "kanji": "連絡します", "en": "contact, get in touch", "pos": "verb3" },
+    { "id": "L26-V007", "kana": "さんかします", "kanji": "参加します", "en": "take part, join", "pos": "verb3", "note": "パーティーに さんかします" },
+    { "id": "L26-V008", "kana": "もうしこみます", "kanji": "申し込みます", "en": "apply, sign up", "pos": "verb1" },
+    { "id": "L26-V009", "kana": "かたづきます", "kanji": "片づきます", "en": "get tidied up, be put in order", "pos": "verb1", "note": "intransitive: へやが かたづきます" },
+    { "id": "L26-V010", "cue": "ごみを ～", "kana": "だします", "kanji": "出します", "en": "put out (rubbish)", "pos": "verb1", "note": "ごみを だします; new meaning of a verb you already know" },
+    { "id": "L26-V011", "kana": "きぶんが いい", "kanji": "気分が いい", "en": "feel well", "pos": "expression" },
+    { "id": "L26-V012", "kana": "きぶんが わるい", "kanji": "気分が 悪い", "en": "feel ill, feel sick", "pos": "expression" },
+    { "id": "L26-V013", "kana": "つごうが いい", "kanji": "都合が いい", "en": "convenient (time)", "pos": "expression" },
+    { "id": "L26-V014", "kana": "つごうが わるい", "kanji": "都合が 悪い", "en": "inconvenient (time)", "pos": "expression" },
+    { "id": "L26-V015", "kana": "こわい", "kanji": "怖い", "en": "scary, afraid", "pos": "i-adj" },
+    { "id": "L26-V016", "kana": "うんどうかい", "kanji": "運動会", "en": "sports day", "pos": "noun" },
+    { "id": "L26-V017", "kana": "ぼんおどり", "kanji": "盆踊り", "en": "Bon festival dance", "pos": "noun" },
+    { "id": "L26-V018", "kana": "フリーマーケット", "en": "flea market", "pos": "noun" },
+    { "id": "L26-V019", "kana": "ばしょ", "kanji": "場所", "en": "place, location", "pos": "noun" },
+    { "id": "L26-V020", "kana": "ボランティア", "en": "volunteer", "pos": "noun" },
+    { "id": "L26-V021", "kana": "さいふ", "kanji": "財布", "en": "wallet, purse", "pos": "noun" },
+    { "id": "L26-V022", "kana": "ごみ", "en": "rubbish, garbage", "pos": "noun" },
+    { "id": "L26-V023", "kana": "おきば", "kanji": "置き場", "en": "place to put things", "pos": "noun", "note": "ごみおきば = rubbish collection point" },
+    { "id": "L26-V024", "kana": "びん", "kanji": "瓶", "en": "bottle", "pos": "noun" },
+    { "id": "L26-V025", "kana": "かん", "kanji": "缶", "en": "can", "pos": "noun" },
+    { "id": "L26-V026", "kana": "ガス", "en": "gas", "pos": "noun" },
+    { "id": "L26-V027", "kana": "～がいしゃ", "kanji": "～会社", "en": "～ company", "pos": "other", "note": "ガスがいしゃ = gas company" },
+    { "id": "L26-V028", "kana": "こっかいぎじどう", "kanji": "国会議事堂", "en": "the Diet Building", "pos": "noun" },
+    { "id": "L26-V029", "kana": "へいじつ", "kanji": "平日", "en": "weekday", "pos": "noun" },
+    { "id": "L26-V030", "kana": "よこ", "kanji": "横", "en": "side, beside", "pos": "noun" },
+    { "id": "L26-V031", "kana": "きょうみ", "kanji": "興味", "en": "interest", "pos": "noun", "note": "～に きょうみが あります = be interested in ～" },
+    { "id": "L26-V032", "kana": "～べん", "kanji": "～弁", "en": "～ dialect", "pos": "other", "note": "おおさかべん = Osaka dialect" },
+    { "id": "L26-V033", "kana": "～さま", "kanji": "～様", "en": "Mr./Ms. ～ (very polite)", "pos": "other", "note": "respectful form of ～さん, also used on envelopes" },
+    { "id": "L26-V034", "kana": "こんど", "kanji": "今度", "en": "next time, another time; this time", "pos": "adverb" },
+    { "id": "L26-V035", "kana": "ずいぶん", "en": "quite, very", "pos": "adverb", "note": "often shows the speaker is surprised" },
+    { "id": "L26-V036", "kana": "ちょくせつ", "kanji": "直接", "en": "directly", "pos": "adverb" },
+    { "id": "L26-V037", "kana": "いつでも", "en": "any time", "pos": "adverb" },
+    { "id": "L26-V038", "kana": "どこでも", "en": "anywhere", "pos": "adverb" },
+    { "id": "L26-V039", "kana": "だれでも", "en": "anybody", "pos": "adverb" },
+    { "id": "L26-V040", "kana": "なんでも", "kanji": "何でも", "en": "anything", "pos": "adverb" }
+  ],
+  "grammar": [
+    {
+      "id": "L26-G1",
+      "pattern": "plain form ＋ んです",
+      "meaning": "the thing is…; asking for or giving an explanation",
+      "explanation": "Add んです to the plain form to explain a situation, or to ask for an explanation of something you have seen or heard: どう したんですか. Verbs and い-adjectives attach directly (いくんです, いたいんです), but な-adjectives and nouns take な in the non-past: ひまなんです, やすみなんです. In questions it shows you've noticed something, so asking a neutral question with んですか for no reason can sound pushy. In reasons, んです already explains, so you don't need から: ねつが あるんです.",
+      "examples": [
+        { "jp": "どうしたんですか。財布をなくしたんです。", "kana": "どう したんですか。さいふを なくしたんです。", "en": "What's the matter? — I've lost my wallet." },
+        { "jp": "すてきなかばんですね。どこで買ったんですか。", "kana": "すてきな かばんですね。どこで かったんですか。", "en": "That's a lovely bag. Where did you buy it?" },
+        { "jp": "どうして参加しないんですか。運動が嫌いなんです。", "kana": "どうして さんかしないんですか。うんどうが きらいなんです。", "en": "Why aren't you taking part? — I don't like exercise." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "きぶんが わるいんですか。ええ、ねつが ＿＿んです。", "en": "Do you feel ill? — Yes, I have a fever.", "choices": ["あります", "ある", "あって"], "answer": 1, "explain": "んです follows the plain form, so あります becomes ある." },
+        { "type": "choice", "prompt": "どうして たべないんですか。さかなが きらい＿＿んです。", "en": "Why aren't you eating? — I don't like fish.", "choices": ["だ", "の", "な"], "answer": 2, "explain": "な-adjectives take な before んです." },
+        { "type": "choice", "prompt": "あしたは かいしゃへ いきません。＿＿んです。", "en": "I'm not going to the office tomorrow. It's my day off.", "choices": ["やすみな", "やすみだ", "やすみ"], "answer": 0, "explain": "Nouns also take な before んです." },
+        { "type": "choice", "prompt": "ずいぶん つかれて いますね。きのう ＿＿んですか。", "en": "You look very tired. Didn't you sleep last night?", "choices": ["ねませんでした", "ねなくて", "ねなかった"], "answer": 2, "explain": "The plain past negative of ねます is ねなかった." },
+        { "type": "input", "prompt": "どうして おくれたんですか。バスが ＿＿んです。（きませんでした）", "en": "Why were you late? — The bus didn't come.", "answer": "こなかった", "explain": "The plain past negative of きます is こなかった." },
+        { "type": "input", "prompt": "なにを ＿＿んですか。さいふを さがして いるんです。（さがして います）", "en": "What are you looking for? — I'm looking for my wallet.", "answer": "さがしている", "accepted": ["さがして いる", "さがしてる"], "explain": "The plain form of さがして います is さがして いる." }
+      ]
+    },
+    {
+      "id": "L26-G2",
+      "pattern": "～んですが、V-て いただけませんか",
+      "meaning": "(situation), so could you please V?",
+      "explanation": "Use ～んですが to set the scene before a request; here が is a soft lead-in, not \"but\". V-て いただけませんか is a very polite request, more polite than ～て ください or ～て くれませんか. Learners often say ～て いただきませんか, but the correct form is いただけませんか. The lead-in can also stand before other requests, invitations or questions.",
+      "examples": [
+        { "jp": "日本語で手紙を書いたんですが、ちょっと見ていただけませんか。", "kana": "にほんごで てがみを かいたんですが、ちょっと みて いただけませんか。", "en": "I've written a letter in Japanese. Could you take a quick look at it?" },
+        { "jp": "ボランティアに興味があるんですが、いい所を紹介していただけませんか。", "kana": "ボランティアに きょうみが あるんですが、いい ところを しょうかいして いただけませんか。", "en": "I'm interested in volunteering. Could you recommend a good place?" },
+        { "jp": "資料が足りないんですが、もう一枚コピーしていただけませんか。", "kana": "しりょうが たりないんですが、もう いちまい コピーして いただけませんか。", "en": "We're short of handouts. Could you make one more copy?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "かんじが わからないんですが、＿＿ いただけませんか。", "en": "I don't understand the kanji. Could you teach me?", "choices": ["おしえ", "おしえて", "おしえた"], "answer": 1, "explain": "いただけませんか follows the て-form." },
+        { "type": "choice", "prompt": "すみませんが、しゃしんを とって ＿＿。", "en": "Excuse me, could you take a photo for me?", "choices": ["いただけませんか", "いただきませんか", "あげませんか"], "answer": 0, "explain": "The polite request form is いただけませんか." },
+        { "type": "choice", "prompt": "ばしょが ＿＿んですが、ちずを かいて いただけませんか。", "en": "I don't know where the place is. Could you draw me a map?", "choices": ["わかりません", "わからなくて", "わからない"], "answer": 2, "explain": "んですが follows the plain form わからない." },
+        { "type": "choice", "prompt": "パソコンが うごかないんです＿＿、ちょっと みて いただけませんか。", "en": "My computer isn't working. Could you have a look?", "choices": ["が", "を", "は"], "answer": 0, "explain": "～んですが introduces the request softly." },
+        { "type": "input", "prompt": "ガスがいしゃに れんらくしたいんですが、でんわばんごうを ＿＿ いただけませんか。（しらべます）", "en": "I'd like to contact the gas company. Could you look up the phone number?", "answer": "しらべて", "explain": "しらべます is Group II, so its て-form is しらべて." },
+        { "type": "input", "prompt": "にもつが おもいんですが、ちょっと ＿＿ いただけませんか。（てつだいます）", "en": "The luggage is heavy. Could you give me a hand?", "answer": "てつだって", "explain": "てつだいます is Group I, so its て-form is てつだって." }
+      ]
+    },
+    {
+      "id": "L26-G3",
+      "pattern": "question word ＋ V-たら いいですか",
+      "meaning": "what/where/when/how should I V?",
+      "explanation": "Put a question word before V-たら いいですか to ask for advice or instructions about what to do. Make the form from the た-form plus ら: いく → いったら, する → したら. It pairs well with ～んですが: きっぷを かいたいんですが、どこで かったら いいですか. Reply with an instruction or suggestion, such as ～て ください.",
+      "examples": [
+        { "jp": "この瓶はどこに捨てたらいいですか。", "kana": "この びんは どこに すてたら いいですか。", "en": "Where should I throw away this bottle?" },
+        { "jp": "電車に間に合わなかったんですが、どうしたらいいですか。", "kana": "でんしゃに まに あわなかったんですが、どう したら いいですか。", "en": "I missed the train. What should I do?" },
+        { "jp": "参加したいんですが、だれに連絡したらいいですか。", "kana": "さんかしたいんですが、だれに れんらくしたら いいですか。", "en": "I'd like to take part. Who should I contact?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "さいふを ひろったんですが、どう ＿＿ いいですか。", "en": "I found a wallet. What should I do?", "choices": ["する", "したら", "して"], "answer": 1, "explain": "Use question word + V-たら いいですか." },
+        { "type": "choice", "prompt": "ごみは ＿＿ だしたら いいですか。かようびの あさ だして ください。", "en": "When should I put out the rubbish? — Please put it out on Tuesday morning.", "choices": ["だれが", "どこに", "いつ"], "answer": 2, "explain": "The answer gives a time, so the question word is いつ." },
+        { "type": "choice", "prompt": "こっかいぎじどうへ いきたいんですが、どこで ＿＿ いいですか。", "en": "I want to go to the Diet Building. Where should I get off?", "choices": ["おりたら", "おりるら", "おりてら"], "answer": 0, "explain": "おりた + ら gives おりたら." },
+        { "type": "choice", "prompt": "いすが ひとつ たりないんですが、どう したら ＿＿。", "en": "We're one chair short. What should I do?", "choices": ["ありますか", "いいですか", "しますか"], "answer": 1, "explain": "The set pattern is ～たら いいですか." },
+        { "type": "input", "prompt": "フリーマーケットに さんかしたいんですが、どこで ＿＿ いいですか。（もうしこみます）", "en": "I'd like to join the flea market. Where should I sign up?", "answer": "もうしこんだら", "explain": "もうしこみます → もうしこんだ → もうしこんだら." },
+        { "type": "input", "prompt": "なんじまでに ここへ ＿＿ いいですか。（きます）", "en": "By what time should I come here?", "answer": "きたら", "explain": "The た-form of きます is きた, so add ら: きたら." }
+      ]
+    },
+    {
+      "id": "L26-G4",
+      "pattern": "N は（object as topic）～",
+      "meaning": "as for N, … (object or が-noun moved to the front, often for contrast)",
+      "explanation": "A noun that would normally take を or が can become the topic with は. It moves to the front, and は replaces を or が: この しごとを やります → この しごとは わたしが やります. The same happens with すき, きらい, じょうず, できます and わかります: さかなは すきです. Two は phrases side by side show contrast: いぬは すきですが、ねこは きらいです. Never stack the particles as をは or がは.",
+      "examples": [
+        { "jp": "犬は好きですが、猫はあまり好きじゃありません。", "kana": "いぬは すきですが、ねこは あまり すきじゃ ありません。", "en": "I like dogs, but I'm not very fond of cats." },
+        { "jp": "この手紙は祖母が書きました。", "kana": "この てがみは そぼが かきました。", "en": "This letter was written by my grandmother." },
+        { "jp": "テニスはできますが、ゴルフはできません。", "kana": "テニスは できますが、ゴルフは できません。", "en": "I can play tennis, but I can't play golf." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ひらがなは わかりますが、かんじ＿＿ わかりません。", "en": "I understand hiragana, but not kanji.", "choices": ["を", "は", "に"], "answer": 1, "explain": "The two items are contrasted, so both take は." },
+        { "type": "choice", "prompt": "この しりょう＿＿ わたしが コピーします。", "en": "I'll copy these documents.", "choices": ["は", "をは", "が"], "answer": 0, "explain": "The object becomes the topic, and は replaces を." },
+        { "type": "choice", "prompt": "びんは ここに すてて ください。かん＿＿ あそこに すてて ください。", "en": "Please throw bottles away here. Throw cans away over there.", "choices": ["が", "で", "は"], "answer": 2, "explain": "Bottles and cans are contrasted, so use は for each." },
+        { "type": "choice", "prompt": "この しゃしんは ちち＿＿ とりました。", "en": "My father took this photo.", "choices": ["を", "が", "と"], "answer": 1, "explain": "The photo is the topic, and the person who did it takes が." },
+        { "type": "input", "prompt": "おちゃは のみますが、コーヒー＿＿ のみません。", "en": "I drink tea, but I don't drink coffee.", "answer": "は", "explain": "は marks each of the two contrasted objects." },
+        { "type": "input", "prompt": "ばんごはんは わたし＿＿ つくります。（I'll be the one to do it）", "en": "I'll make dinner.", "answer": "が", "explain": "Dinner is the topic; が picks out the person who does it." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "都", "meaning": "capital, metropolis", "on": ["ト", "ツ"], "kun": ["みやこ"], "words": [
+      { "word": "都合", "kana": "つごう", "en": "convenience, circumstances" },
+      { "word": "京都", "kana": "きょうと", "en": "Kyoto" },
+      { "word": "都市", "kana": "とし", "en": "city" }
+    ] },
+    { "char": "合", "meaning": "fit, match", "on": ["ゴウ", "ガッ"], "kun": ["あう", "あわせる"], "words": [
+      { "word": "間に合う", "kana": "まにあう", "en": "to be in time" },
+      { "word": "試合", "kana": "しあい", "en": "match, game" },
+      { "word": "都合", "kana": "つごう", "en": "convenience, circumstances" }
+    ] },
+    { "char": "味", "meaning": "taste, meaning", "on": ["ミ"], "kun": ["あじ"], "words": [
+      { "word": "興味", "kana": "きょうみ", "en": "interest" },
+      { "word": "趣味", "kana": "しゅみ", "en": "hobby" },
+      { "word": "味", "kana": "あじ", "en": "taste" }
+    ] },
+    { "char": "場", "meaning": "place", "on": ["ジョウ"], "kun": ["ば"], "words": [
+      { "word": "場所", "kana": "ばしょ", "en": "place, location" },
+      { "word": "売り場", "kana": "うりば", "en": "counter, sales area" },
+      { "word": "工場", "kana": "こうじょう", "en": "factory" }
+    ] },
+    { "char": "所", "meaning": "place", "on": ["ショ"], "kun": ["ところ"], "words": [
+      { "word": "場所", "kana": "ばしょ", "en": "place, location" },
+      { "word": "住所", "kana": "じゅうしょ", "en": "address" },
+      { "word": "所", "kana": "ところ", "en": "place" }
+    ] },
+    { "char": "参", "meaning": "take part; go (humble)", "on": ["サン"], "kun": ["まいる"], "words": [
+      { "word": "参加", "kana": "さんか", "en": "participation" },
+      { "word": "参る", "kana": "まいる", "en": "to go, to come (humble)" }
+    ] }
+  ]
+}

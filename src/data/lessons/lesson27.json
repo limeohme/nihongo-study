@@ -1,0 +1,197 @@
+{
+  "lesson": 27,
+  "title": "What You Can Do, See and Hear",
+  "vocab": [
+    { "id": "L27-V001", "kana": "かいます", "kanji": "飼います", "en": "keep (a pet), raise (an animal)", "pos": "verb1", "note": "same sound as 買います (buy)" },
+    { "id": "L27-V002", "kana": "はしります", "kanji": "走ります", "en": "run", "pos": "verb1", "note": "Group I: はしって, はしれます" },
+    { "id": "L27-V003", "kana": "みえます", "kanji": "見えます", "en": "be visible, can be seen", "pos": "verb2", "note": "～が みえます" },
+    { "id": "L27-V004", "kana": "きこえます", "kanji": "聞こえます", "en": "be audible, can be heard", "pos": "verb2", "note": "～が きこえます" },
+    { "id": "L27-V005", "cue": "えきまえに スーパーが ～", "kana": "できます", "en": "be built, be completed, come into being", "pos": "verb2", "note": "new meaning: えきまえに スーパーが できました" },
+    { "id": "L27-V006", "kana": "ひらきます", "kanji": "開きます", "en": "open, hold (a class, an event)", "pos": "verb1", "note": "きょうしつを ひらきます" },
+    { "id": "L27-V007", "kana": "たてます", "kanji": "建てます", "en": "build", "pos": "verb2" },
+    { "id": "L27-V008", "kana": "とびます", "kanji": "飛びます", "en": "fly", "pos": "verb1", "note": "そらを とびます" },
+    { "id": "L27-V009", "kana": "しんぱい", "kanji": "心配", "en": "worried, worrying", "pos": "na-adj", "note": "you already know the verb しんぱいします" },
+    { "id": "L27-V010", "kana": "だいすき", "kanji": "大好き", "en": "like very much, love", "pos": "na-adj" },
+    { "id": "L27-V011", "kana": "ふしぎ", "kanji": "不思議", "en": "mysterious, strange", "pos": "na-adj" },
+    { "id": "L27-V012", "kana": "すばらしい", "en": "wonderful", "pos": "i-adj" },
+    { "id": "L27-V013", "kana": "ペット", "en": "pet", "pos": "noun" },
+    { "id": "L27-V014", "kana": "とり", "kanji": "鳥", "en": "bird", "pos": "noun" },
+    { "id": "L27-V015", "kana": "こえ", "kanji": "声", "en": "voice, sound made by a living thing", "pos": "noun", "note": "おと is used for sounds of things" },
+    { "id": "L27-V016", "kana": "なみ", "kanji": "波", "en": "wave", "pos": "noun" },
+    { "id": "L27-V017", "kana": "はなび", "kanji": "花火", "en": "fireworks", "pos": "noun" },
+    { "id": "L27-V018", "kana": "そら", "kanji": "空", "en": "sky", "pos": "noun" },
+    { "id": "L27-V019", "kana": "みなと", "kanji": "港", "en": "harbor, port", "pos": "noun" },
+    { "id": "L27-V020", "kana": "どうぐ", "kanji": "道具", "en": "tool, equipment", "pos": "noun" },
+    { "id": "L27-V021", "kana": "クリーニング", "en": "(dry) cleaning, laundry service", "pos": "noun" },
+    { "id": "L27-V022", "kana": "いえ", "kanji": "家", "en": "house", "pos": "noun" },
+    { "id": "L27-V023", "kana": "マンション", "en": "apartment building, condominium", "pos": "noun", "note": "not a mansion!" },
+    { "id": "L27-V024", "kana": "キッチン", "en": "kitchen", "pos": "noun" },
+    { "id": "L27-V025", "kana": "～きょうしつ", "kanji": "～教室", "en": "～ class, ～ school", "pos": "other", "note": "りょうりきょうしつ = cooking class" },
+    { "id": "L27-V026", "kana": "パーティールーム", "en": "party room", "pos": "noun" },
+    { "id": "L27-V027", "kana": "ほんだな", "kanji": "本棚", "en": "bookshelf", "pos": "noun" },
+    { "id": "L27-V028", "kana": "にちようだいく", "kanji": "日曜大工", "en": "do-it-yourself carpentry", "pos": "noun" },
+    { "id": "L27-V029", "kana": "かた", "kanji": "方", "en": "person (polite)", "pos": "noun", "note": "polite for ひと" },
+    { "id": "L27-V030", "kana": "しゅじんこう", "kanji": "主人公", "en": "main character, hero", "pos": "noun" },
+    { "id": "L27-V031", "kana": "ロボット", "en": "robot", "pos": "noun" },
+    { "id": "L27-V032", "kana": "ポケット", "en": "pocket", "pos": "noun" },
+    { "id": "L27-V033", "kana": "じぶん", "kanji": "自分", "en": "oneself", "pos": "noun", "note": "you already know じぶんで (by oneself)" },
+    { "id": "L27-V034", "kana": "むかし", "kanji": "昔", "en": "long ago, the old days", "pos": "noun" },
+    { "id": "L27-V035", "kana": "～ご", "kanji": "～後", "en": "in ～, after ～ (time)", "pos": "other", "note": "いちねんご = a year from now" },
+    { "id": "L27-V036", "kana": "～しか", "en": "only ～, nothing but ～", "pos": "particle", "note": "always with a negative" },
+    { "id": "L27-V037", "kana": "ほかの", "en": "other", "pos": "other", "note": "comes before a noun: ほかの ひと" },
+    { "id": "L27-V038", "kana": "はっきり", "en": "clearly", "pos": "adverb" },
+    { "id": "L27-V039", "kana": "いつか", "en": "someday", "pos": "adverb" },
+    { "id": "L27-V040", "kana": "じゆうに", "kanji": "自由に", "en": "freely", "pos": "adverb" },
+    { "id": "L27-V041", "kana": "たとえば", "kanji": "例えば", "en": "for example", "pos": "adverb" }
+  ],
+  "grammar": [
+    {
+      "id": "L27-G1",
+      "pattern": "Potential form of verbs",
+      "meaning": "can V, be able to V",
+      "explanation": "Group I: change the い-row sound before ます to the え-row: かきます → かけます, のみます → のめます. Group II: replace ます with られます: たべます → たべられます. Group III: します → できます, きます → こられます. All potential verbs behave as Group II verbs, so the dictionary form is かける, the ない-form かけない and the て-form かけて. わかります already includes the idea of \"can\", so it has no potential form.",
+      "examples": [
+        { "jp": "マリアさんは漢字が五百ぐらい書けます。", "kana": "マリアさんは かんじが ごひゃくぐらい かけます。", "en": "Maria can write about five hundred kanji." },
+        { "jp": "このマンションではペットが飼えません。", "kana": "この マンションでは ペットが かえません。", "en": "You can't keep pets in this apartment building." },
+        { "jp": "明日、七時に来られますか。", "kana": "あした、しちじに こられますか。", "en": "Can you come at seven tomorrow?" }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "Make the potential form: およぎます → ＿＿", "en": "can swim", "answer": "およげます", "explain": "Group I: ぎ changes to げ." },
+        { "type": "input", "prompt": "Make the potential form: はしります → ＿＿", "en": "can run", "answer": "はしれます", "explain": "はしります is Group I, so り changes to れ." },
+        { "type": "input", "prompt": "Make the potential form: おぼえます → ＿＿", "en": "can memorize", "answer": "おぼえられます", "explain": "Group II: replace ます with られます." },
+        { "type": "input", "prompt": "Make the potential form: きます（come）→ ＿＿", "en": "can come", "answer": "こられます", "explain": "きます is irregular: こられます." },
+        { "type": "input", "prompt": "Make the potential form: うんてんします → ＿＿", "en": "can drive", "answer": "うんてんできます", "accepted": ["うんてん できます"], "explain": "します becomes できます." },
+        { "type": "choice", "prompt": "かいます（buy）の potential form は ＿＿です。", "en": "The potential form of \"buy\" is かえます.", "choices": ["かいられます", "かえます", "かわれます"], "answer": 1, "explain": "Group I: い changes to え." },
+        { "type": "choice", "prompt": "ひとりで きものが ＿＿か。", "en": "Can you put on a kimono by yourself?", "choices": ["きられます", "きれます", "きできます"], "answer": 0, "explain": "着ます (wear) is Group II, so it becomes きられます." },
+        { "type": "choice", "prompt": "きのうは あつくて、よく ＿＿。", "en": "It was hot last night, so I couldn't sleep well.", "choices": ["ねられないでした", "ねられませんでした", "ねりませんでした"], "answer": 1, "explain": "ねられます is Group II; its past negative is ねられませんでした." }
+      ]
+    },
+    {
+      "id": "L27-G2",
+      "pattern": "N が ＋ potential verb",
+      "meaning": "can V N; it is possible to V N (somewhere)",
+      "explanation": "The object of a potential verb normally takes が instead of を: にほんごを はなします → にほんごが はなせます. Other particles such as に, へ and で stay the same: ひとりで びょういんへ いけます. Potential verbs cover personal ability, and also what a place or situation allows: ここで きっぷが かえます. They mean the same as V-る ことが できます but are shorter and more common in conversation.",
+      "examples": [
+        { "jp": "わたしは少しピアノが弾けます。", "kana": "わたしは すこし ピアノが ひけます。", "en": "I can play the piano a little." },
+        { "jp": "この図書館では一人五冊まで借りられます。", "kana": "この としょかんでは ひとり ごさつまで かりられます。", "en": "At this library, each person can borrow up to five books." },
+        { "jp": "どこで安い本棚が買えますか。", "kana": "どこで やすい ほんだなが かえますか。", "en": "Where can I buy a cheap bookshelf?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "キムさんは にほんごの しんぶん＿＿ よめます。", "en": "Mr./Ms. Kim can read Japanese newspapers.", "choices": ["に", "が", "で"], "answer": 1, "explain": "The object of a potential verb takes が." },
+        { "type": "choice", "prompt": "コンビニで コンサートの チケットが ＿＿。", "en": "You can buy concert tickets at convenience stores.", "choices": ["かいます", "かって います", "かえます"], "answer": 2, "explain": "\"Can buy\" is the potential かえます." },
+        { "type": "choice", "prompt": "もう ひとりで くうこう＿＿ いけます。", "en": "I can go to the airport by myself now.", "choices": ["へ", "を", "が"], "answer": 0, "explain": "Only を changes to が; the direction particle へ stays." },
+        { "type": "choice", "prompt": "あしが いたくて、＿＿。", "en": "My foot hurts, so I can't walk.", "choices": ["あるかれません", "あるけません", "あるきられません"], "answer": 1, "explain": "あるきます is Group I: き → け." },
+        { "type": "input", "prompt": "おさけが ＿＿か。いいえ、ぜんぜん だめです。（のみます）", "en": "Can you drink alcohol? — No, not at all.", "answer": "のめます", "explain": "Group I: み changes to め." },
+        { "type": "input", "prompt": "ここから ふねに ＿＿か。（のります）", "en": "Can you get on the boat from here?", "answer": "のれます", "explain": "のります is Group I: り → れ." }
+      ]
+    },
+    {
+      "id": "L27-G3",
+      "pattern": "N が みえます／きこえます",
+      "meaning": "N can be seen / heard (naturally, without trying)",
+      "explanation": "みえます and きこえます mean that something comes into view or reaches your ears by itself: まどから うみが みえます. The potential forms みられます and きけます are different: they mean you have the chance to see or hear something when you want to, such as watching a film at a cinema. The thing seen or heard takes が. Learners often use みられます for a view from a window, but みえます is the right choice there.",
+      "examples": [
+        { "jp": "わたしの部屋から港が見えます。", "kana": "わたしの へやから みなとが みえます。", "en": "I can see the harbor from my room." },
+        { "jp": "朝、鳥の声が聞こえます。", "kana": "あさ、とりの こえが きこえます。", "en": "In the morning I can hear birds singing." },
+        { "jp": "インターネットで昔のドラマが見られます。", "kana": "インターネットで むかしの ドラマが みられます。", "en": "You can watch old dramas on the internet." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "やまの うえから まちが ＿＿。", "en": "You can see the town from the top of the mountain.", "choices": ["みえます", "みせます", "みます"], "answer": 0, "explain": "The town is naturally in view, so use みえます." },
+        { "type": "choice", "prompt": "よる、なみの おとが ＿＿。", "en": "At night you can hear the sound of the waves.", "choices": ["きけます", "ききます", "きこえます"], "answer": 2, "explain": "The sound reaches you naturally, so use きこえます." },
+        { "type": "choice", "prompt": "あの びじゅつかんで ゆうめいな えが ＿＿。", "en": "You can see famous pictures at that art museum.", "choices": ["みえられます", "みられます", "みります"], "answer": 1, "explain": "Having the opportunity to view something is みられます." },
+        { "type": "choice", "prompt": "となりの へやから こども＿＿ こえが きこえます。", "en": "I can hear a child's voice from the next room.", "choices": ["の", "を", "へ"], "answer": 0, "explain": "\"A child's voice\" is こどもの こえ." },
+        { "type": "input", "prompt": "めが わるいですから、ちいさい じが よく ＿＿。（can't see）", "en": "My eyesight is bad, so I can't see small letters well.", "answer": "みえません", "accepted": ["みえないです"], "explain": "Whether something is visible to your eyes is みえます／みえません." },
+        { "type": "input", "prompt": "すみません。でんわの こえが ＿＿。もう すこし おおきい こえで はなして ください。（can't hear）", "en": "Sorry, I can't hear you on the phone. Please speak a little louder.", "answer": "きこえません", "accepted": ["きこえないです"], "explain": "The voice is not reaching you, so きこえません." }
+      ]
+    },
+    {
+      "id": "L27-G4",
+      "pattern": "N が できます",
+      "meaning": "N is completed / is built / comes into being / is ready",
+      "explanation": "Besides \"can do\", できます means that something new comes into existence or is finished: a building, a shop, a meal, a photo, even a friend. The new thing takes が, and its location takes に: えきの まえに ホテルが できました. For something finished, use the past できました; for a future time, できます. Context tells you which meaning is intended.",
+      "examples": [
+        { "jp": "駅の隣に大きいスーパーができました。", "kana": "えきの となりに おおきい スーパーが できました。", "en": "A big supermarket has opened next to the station." },
+        { "jp": "晩ごはんができましたよ。", "kana": "ばんごはんが できましたよ。", "en": "Dinner's ready!" },
+        { "jp": "クリーニングはいつできますか。", "kana": "クリーニングは いつ できますか。", "en": "When will the cleaning be ready?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "うちの ちかく＿＿ あたらしい びょういんが できました。", "en": "A new hospital has been built near my house.", "choices": ["を", "に", "で"], "answer": 1, "explain": "The place where something comes into being takes に." },
+        { "type": "choice", "prompt": "ここに なにが ＿＿か。マンションが できます。", "en": "What's going to be built here? — An apartment building.", "choices": ["できます", "つくります", "たてます"], "answer": 0, "explain": "The new thing is the subject with が, so use できます." },
+        { "type": "choice", "prompt": "にほんで たくさん ともだち＿＿ できました。", "en": "I've made a lot of friends in Japan.", "choices": ["を", "に", "が"], "answer": 2, "explain": "What comes into being takes が." },
+        { "type": "choice", "prompt": "しゃしんは いつ できますか。＿＿ できます。", "en": "When will the photos be ready? — They'll be ready in an hour.", "choices": ["いちじかんまえに", "いちじかんごに", "いちじかんまで"], "answer": 1, "explain": "～ご means \"after ～\" from now." },
+        { "type": "input", "prompt": "レポートは もう ＿＿か。はい、きのう できました。", "en": "Is the report finished yet? — Yes, I finished it yesterday.", "answer": "できました", "explain": "もう with a completed event takes the past できました." },
+        { "type": "input", "prompt": "せんげつ、くうこうに あたらしい みせ＿＿ できました。", "en": "A new shop opened at the airport last month.", "answer": "が", "explain": "The new thing is the subject, so が." }
+      ]
+    },
+    {
+      "id": "L27-G5",
+      "pattern": "～しか ＋ negative",
+      "meaning": "only ～ (and that's less than expected)",
+      "explanation": "しか follows a noun or a quantity and always needs a negative verb, though the meaning is \"only\": ひらがなしか かけません (I can only write hiragana). It replaces が and を but comes after other particles: ここでしか かえません. だけ is neutral and goes with a positive verb: ひらがなだけ かけます. しか suggests the amount is small or not enough, so don't say しか あります.",
+      "examples": [
+        { "jp": "財布に百円しかありません。", "kana": "さいふに ひゃくえんしか ありません。", "en": "I only have a hundred yen in my wallet." },
+        { "jp": "昨日は四時間しか寝られませんでした。", "kana": "きのうは よじかんしか ねられませんでした。", "en": "I could only sleep four hours last night." },
+        { "jp": "この魚はこの海にしかいません。", "kana": "この さかなは この うみにしか いません。", "en": "This fish lives only in this sea." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "やすみは いちにちしか ＿＿。", "en": "I only have one day off.", "choices": ["あります", "ありました", "ありません"], "answer": 2, "explain": "しか always goes with a negative." },
+        { "type": "choice", "prompt": "クラスに おんなの ひとは ひとり＿＿ いません。", "en": "There's only one woman in the class.", "choices": ["だけ", "しか", "まで"], "answer": 1, "explain": "The verb is negative with the meaning \"only\", so use しか." },
+        { "type": "choice", "prompt": "けさは ぎゅうにゅう＿＿ のみました。", "en": "This morning I drank only milk.", "choices": ["だけ", "しか", "までに"], "answer": 0, "explain": "The verb is positive, so use だけ." },
+        { "type": "choice", "prompt": "ローマじ＿＿ よめません。", "en": "I can read only romaji.", "choices": ["がしか", "しかを", "しか"], "answer": 2, "explain": "しか replaces が and を." },
+        { "type": "input", "prompt": "じかんが じゅっぷん＿＿ ありません。いそぎましょう。", "en": "We only have ten minutes. Let's hurry.", "answer": "しか", "explain": "The amount is too small and the verb is negative: しか." },
+        { "type": "input", "prompt": "えいごしか ＿＿。（はなせます）", "en": "I can only speak English.", "answer": "はなせません", "accepted": ["はなせないです"], "explain": "しか needs the negative はなせません." }
+      ]
+    },
+    {
+      "id": "L27-G6",
+      "pattern": "N は ～が、N は ～ ／ N には・では・からは・にも・でも",
+      "meaning": "contrast with は, and は/も added after other particles",
+      "explanation": "は can mark two contrasted things: やまは みえますが、うみは みえません. When the contrasted or topic noun already has に, で, へ, から and so on, add は after that particle: うちでは, がっこうには. も works the same way for \"also\": ここでも, きょうとにも. In contrast to these, は and も replace が and を, so がは, をは and がも are wrong.",
+      "examples": [
+        { "jp": "昨日は富士山が見えましたが、今日は見えません。", "kana": "きのうは ふじさんが みえましたが、きょうは みえません。", "en": "I could see Mt. Fuji yesterday, but I can't today." },
+        { "jp": "うちでは英語を話しますが、会社では日本語を話します。", "kana": "うちでは えいごを はなしますが、かいしゃでは にほんごを はなします。", "en": "I speak English at home, but Japanese at work." },
+        { "jp": "この道具はスーパーでも買えます。", "kana": "この どうぐは スーパーでも かえます。", "en": "You can buy this tool at supermarkets, too." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしの がっこう＿＿ プールが ありません。", "en": "My school doesn't have a pool.", "choices": ["をは", "には", "がは"], "answer": 1, "explain": "The location に becomes a topic by adding は: には." },
+        { "type": "choice", "prompt": "ひらがなは かけますが、かんじ＿＿ かけません。", "en": "I can write hiragana, but I can't write kanji.", "choices": ["を", "も", "は"], "answer": 2, "explain": "Two contrasted things both take は." },
+        { "type": "choice", "prompt": "とうきょうに ともだちが います。きょうと＿＿ います。", "en": "I have friends in Tokyo. I have some in Kyoto, too.", "choices": ["にも", "もに", "がも"], "answer": 0, "explain": "も comes after the particle に." },
+        { "type": "choice", "prompt": "へやから やまが みえます。うみ＿＿ みえます。", "en": "I can see mountains from my room. I can see the sea, too.", "choices": ["がも", "も", "をも"], "answer": 1, "explain": "も replaces が." },
+        { "type": "input", "prompt": "うちで テレビを みます。でも、がっこう＿＿ みません。（contrast）", "en": "I watch TV at home, but I don't watch it at school.", "answer": "では", "explain": "The place of an action takes で; add は for contrast." },
+        { "type": "input", "prompt": "この きっぷは えきで かえます。コンビニ＿＿ かえます。（too）", "en": "You can buy this ticket at the station. You can buy it at convenience stores, too.", "answer": "でも", "explain": "\"At convenience stores, too\" is で + も." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "飼", "meaning": "keep (an animal)", "on": ["シ"], "kun": ["かう"], "words": [
+      { "word": "飼う", "kana": "かう", "en": "to keep (a pet)" },
+      { "word": "飼い主", "kana": "かいぬし", "en": "pet owner" }
+    ] },
+    { "char": "建", "meaning": "build", "on": ["ケン"], "kun": ["たてる", "たつ"], "words": [
+      { "word": "建てる", "kana": "たてる", "en": "to build" },
+      { "word": "建物", "kana": "たてもの", "en": "building" }
+    ] },
+    { "char": "空", "meaning": "sky, empty", "on": ["クウ"], "kun": ["そら", "あく", "から"], "words": [
+      { "word": "空", "kana": "そら", "en": "sky" },
+      { "word": "空港", "kana": "くうこう", "en": "airport" },
+      { "word": "空く", "kana": "あく", "en": "to become empty" }
+    ] },
+    { "char": "港", "meaning": "harbor", "on": ["コウ"], "kun": ["みなと"], "words": [
+      { "word": "港", "kana": "みなと", "en": "harbor, port" },
+      { "word": "空港", "kana": "くうこう", "en": "airport" }
+    ] },
+    { "char": "鳥", "meaning": "bird", "on": ["チョウ"], "kun": ["とり"], "words": [
+      { "word": "鳥", "kana": "とり", "en": "bird" },
+      { "word": "小鳥", "kana": "ことり", "en": "small bird" },
+      { "word": "白鳥", "kana": "はくちょう", "en": "swan" }
+    ] },
+    { "char": "夢", "meaning": "dream", "on": ["ム"], "kun": ["ゆめ"], "words": [
+      { "word": "夢", "kana": "ゆめ", "en": "dream" },
+      { "word": "夢中", "kana": "むちゅう", "en": "absorbed in, crazy about" }
+    ] },
+    { "char": "声", "meaning": "voice", "on": ["セイ"], "kun": ["こえ"], "words": [
+      { "word": "声", "kana": "こえ", "en": "voice" },
+      { "word": "音声", "kana": "おんせい", "en": "audio, sound of a voice" }
+    ] }
+  ]
+}

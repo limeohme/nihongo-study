@@ -1,0 +1,175 @@
+{
+  "lesson": 20,
+  "title": "Plain Style: Talking Casually",
+  "vocab": [
+    { "id": "L20-V001", "kana": "いります", "kanji": "要ります", "en": "to need (ビザが いります)", "pos": "verb1", "note": "group I despite the い-sound: いらない" },
+    { "id": "L20-V002", "kana": "しらべます", "kanji": "調べます", "en": "to check, to look up", "pos": "verb2" },
+    { "id": "L20-V003", "kana": "なおします", "kanji": "直します", "en": "to fix, to correct", "pos": "verb1" },
+    { "id": "L20-V004", "kana": "しゅうりします", "kanji": "修理します", "en": "to repair", "pos": "verb3" },
+    { "id": "L20-V005", "kana": "でんわします", "kanji": "電話します", "en": "to phone", "pos": "verb3" },
+    { "id": "L20-V006", "kana": "ぼく", "kanji": "僕", "en": "I (casual, used by men)", "pos": "pronoun" },
+    { "id": "L20-V007", "kana": "きみ", "kanji": "君", "en": "you (casual, to equals/juniors)", "pos": "pronoun" },
+    { "id": "L20-V008", "kana": "～くん", "kanji": "～君", "en": "Mr. ～ (casual, for boys/juniors)", "pos": "other" },
+    { "id": "L20-V009", "kana": "うん", "en": "yeah (casual はい)", "pos": "expression" },
+    { "id": "L20-V010", "kana": "ううん", "en": "nope (casual いいえ)", "pos": "expression" },
+    { "id": "L20-V011", "kana": "ことば", "kanji": "言葉", "en": "word, language", "pos": "noun" },
+    { "id": "L20-V012", "kana": "きもの", "kanji": "着物", "en": "kimono", "pos": "noun" },
+    { "id": "L20-V013", "kana": "ビザ", "en": "visa", "pos": "noun" },
+    { "id": "L20-V014", "kana": "はじめ", "kanji": "初め", "en": "beginning", "pos": "noun" },
+    { "id": "L20-V015", "kana": "おわり", "kanji": "終わり", "en": "end", "pos": "noun" },
+    { "id": "L20-V016", "kana": "こっち", "en": "this way (casual こちら)", "pos": "pronoun" },
+    { "id": "L20-V017", "kana": "そっち", "en": "that way (casual そちら)", "pos": "pronoun" },
+    { "id": "L20-V018", "kana": "あっち", "en": "that way over there (casual あちら)", "pos": "pronoun" },
+    { "id": "L20-V019", "kana": "どっち", "en": "which way, which one (casual どちら)", "pos": "pronoun" },
+    { "id": "L20-V020", "kana": "みんなで", "en": "all together", "pos": "adverb" },
+    { "id": "L20-V021", "kana": "～けど", "en": "～ but (casual が)", "pos": "particle" },
+    { "id": "L20-V022", "kana": "おなかが いっぱいです", "en": "I'm full", "pos": "expression" },
+    { "id": "L20-V023", "kana": "よかったら", "en": "if you like", "pos": "expression" },
+    { "id": "L20-V024", "kana": "いろいろ", "en": "various", "pos": "na-adj" }
+  ],
+  "grammar": [
+    {
+      "id": "L20-G1",
+      "pattern": "Polite style vs plain style",
+      "meaning": "Choosing ～です／～ます or plain forms depending on the listener",
+      "explanation": "Polite style (です／ます) is used with people you don't know well, superiors, customers and in most public situations. Plain style (dictionary form, ない-form, た-form, だ) is used with close friends, family and people younger than you, and also in diaries, notes and many written texts. Mixing the two randomly sounds odd, so pick one per conversation. When in doubt with adults, stay polite.",
+      "examples": [
+        { "jp": "あした 東京へ 行きます。　あした 東京へ 行く。", "kana": "あした とうきょうへ いきます。　あした とうきょうへ いく。", "en": "I'm going to Tokyo tomorrow. (polite / plain)" },
+        { "jp": "きのうは 寒かったです。　きのうは 寒かった。", "kana": "きのうは さむかったです。　きのうは さむかった。", "en": "It was cold yesterday. (polite / plain)" },
+        { "jp": "部長、コーヒーを 飲みますか。　太郎、コーヒー 飲む？", "kana": "ぶちょう、コーヒーを のみますか。　たろう、コーヒー のむ？", "en": "Would you like coffee, sir? / Taro, want some coffee?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "(to your boss) あした かいぎに ＿＿。", "en": "Will you attend the meeting tomorrow?", "choices": ["でる？", "でますか", "でるか", "でた？"], "answer": 1, "explain": "With a superior, use polite style." },
+        { "type": "choice", "prompt": "(to a close friend) あした ひま？…うん、＿＿。", "en": "Free tomorrow? …Yeah, I am.", "choices": ["ひまです", "ひまでございます", "ひまだよ", "ひまでした"], "answer": 2, "explain": "With a close friend, plain style is natural." },
+        { "type": "choice", "prompt": "Which situation normally calls for plain style?", "en": "Choose the plain-style situation.", "choices": ["Talking to a shop customer", "Writing in your diary", "Speaking to your teacher", "A job interview"], "answer": 1, "explain": "Diaries and notes are usually written in plain style." },
+        { "type": "input", "prompt": "Plain form of まちます", "en": "wait", "answer": "まつ", "explain": "The plain non-past is the dictionary form." },
+        { "type": "input", "prompt": "Plain form of いきませんでした", "en": "didn't go", "answer": "いかなかった", "explain": "Plain past negative: ない → なかった." },
+        { "type": "choice", "prompt": "(to a stranger on the street) すみません、えきは ＿＿。", "en": "Excuse me, where is the station?", "choices": ["どこ？", "どこですか", "どこだ", "どこだった"], "answer": 1, "explain": "With strangers, use polite style." }
+      ]
+    },
+    {
+      "id": "L20-G2",
+      "pattern": "Plain verb forms: V-dict ／ V-ない ／ V-た ／ V-なかった",
+      "meaning": "Non-past, negative, past and past negative in plain style",
+      "explanation": "Each polite form has a plain partner: ～ます → dictionary form (かく), ～ません → ない-form (かかない), ～ました → た-form (かいた), ～ませんでした → ～なかった (かかなかった). To make ～なかった, change the final い of the ない-form to かった. Remember あります → ある, but its negative is just ない (not あらない).",
+      "examples": [
+        { "jp": "あした 時間 ある？", "kana": "あした じかん ある？", "en": "Do you have time tomorrow?" },
+        { "jp": "きのう 宿題を しなかった。", "kana": "きのう しゅくだいを しなかった。", "en": "I didn't do my homework yesterday." },
+        { "jp": "ビザは いらない。", "kana": "ビザは いらない。", "en": "You don't need a visa." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "Plain form of のみました", "en": "drank", "answer": "のんだ", "explain": "ました → た-form: のんだ." },
+        { "type": "input", "prompt": "Plain form of たべません", "en": "don't eat", "answer": "たべない", "explain": "ません → ない-form." },
+        { "type": "input", "prompt": "Plain form of きませんでした (come)", "en": "didn't come", "answer": "こなかった", "explain": "こない → こなかった." },
+        { "type": "input", "prompt": "Plain form of あります", "en": "there is / have", "answer": "ある", "explain": "あります → ある." },
+        { "type": "input", "prompt": "Plain form of ありません", "en": "there isn't / don't have", "answer": "ない", "explain": "The negative of ある is simply ない." },
+        { "type": "input", "prompt": "Plain form of しらべました", "en": "looked up", "answer": "しらべた", "explain": "Group II: drop ます, add た." },
+        { "type": "choice", "prompt": "Plain form of いります (need)", "en": "need", "choices": ["いる", "いりる", "いいる", "いれる"], "answer": 0, "explain": "いります is group I: り → る, giving いる (same sound as いる 'to be')." },
+        { "type": "choice", "prompt": "Plain form of かいませんでした", "en": "didn't buy", "choices": ["かいなかった", "かわなかった", "かわないかった", "かあなかった"], "answer": 1, "explain": "かいます → かわない → かわなかった." }
+      ]
+    },
+    {
+      "id": "L20-G3",
+      "pattern": "い-adj plain forms: ～い ／ ～くない ／ ～かった ／ ～くなかった",
+      "meaning": "Plain non-past, negative, past and past negative of い-adjectives",
+      "explanation": "For い-adjectives, just drop です: さむいです → さむい, さむくないです → さむくない, さむかったです → さむかった, さむくなかったです → さむくなかった. Never add だ after an い-adjective (さむいだ is wrong). いい is irregular: よくない, よかった, よくなかった.",
+      "examples": [
+        { "jp": "この ケーキ、おいしい。", "kana": "この ケーキ、おいしい。", "en": "This cake is tasty." },
+        { "jp": "きのうの 映画、あまり おもしろくなかった。", "kana": "きのうの えいが、あまり おもしろくなかった。", "en": "Yesterday's movie wasn't very interesting." },
+        { "jp": "旅行、よかった？", "kana": "りょこう、よかった？", "en": "Was the trip good?" }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "Plain form of たかかったです", "en": "was expensive", "answer": "たかかった", "explain": "Just drop です." },
+        { "type": "input", "prompt": "Plain past of いい", "en": "was good", "answer": "よかった", "explain": "いい → よかった." },
+        { "type": "input", "prompt": "Plain negative of あつい", "en": "isn't hot", "answer": "あつくない", "explain": "い → くない." },
+        { "type": "choice", "prompt": "きょうは ＿＿。(to a friend: It's cold today.)", "en": "It's cold today.", "choices": ["さむいだ", "さむい", "さむだ", "さむいです だ"], "answer": 1, "explain": "い-adjectives don't take だ." },
+        { "type": "choice", "prompt": "テスト、＿＿？…ううん、むずかしくなかった。", "en": "Was the test hard? …No, it wasn't.", "choices": ["むずかしいだった", "むずかしかった", "むずかしくて", "むずかしい だ"], "answer": 1, "explain": "Plain past of an い-adjective: い → かった." },
+        { "type": "input", "prompt": "Plain past negative of いそがしい", "en": "wasn't busy", "answer": "いそがしくなかった", "explain": "い → くなかった." }
+      ]
+    },
+    {
+      "id": "L20-G4",
+      "pattern": "な-adj ／ N plain forms: ～だ ／ ～じゃない ／ ～だった ／ ～じゃなかった",
+      "meaning": "Plain non-past, negative, past and past negative of な-adjectives and nouns",
+      "explanation": "です becomes だ, じゃありません becomes じゃない, でした becomes だった and じゃありませんでした becomes じゃなかった. In writing, ではない／ではなかった are also used. In casual speech だ is often dropped at the end, especially in questions (ひま？) and for a softer tone. Don't forget that きれい and ゆうめい are な-adjectives: きれいだ, not きれいい.",
+      "examples": [
+        { "jp": "きょうは 休みだ。", "kana": "きょうは やすみだ。", "en": "Today is a day off." },
+        { "jp": "あの 店は あまり 有名じゃない。", "kana": "あの みせは あまり ゆうめいじゃない。", "en": "That shop isn't very famous." },
+        { "jp": "きのうは 雨だった。", "kana": "きのうは あめだった。", "en": "It rained yesterday." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "Plain form of しずかでした", "en": "was quiet", "answer": "しずかだった", "explain": "でした → だった." },
+        { "type": "input", "prompt": "Plain form of がくせいじゃありません", "en": "isn't a student", "answer": "がくせいじゃない", "accepted": ["がくせいではない"], "explain": "じゃありません → じゃない." },
+        { "type": "input", "prompt": "Plain form of ひまじゃありませんでした", "en": "wasn't free", "answer": "ひまじゃなかった", "accepted": ["ひまではなかった"], "explain": "じゃありませんでした → じゃなかった." },
+        { "type": "choice", "prompt": "この へやは ＿＿。(plain: This room is clean.)", "en": "This room is clean.", "choices": ["きれいだ", "きれいい", "きれくない", "きれかった"], "answer": 0, "explain": "きれい is a な-adjective, so it takes だ." },
+        { "type": "choice", "prompt": "きのう やすみ＿＿？…うん、やすみだった。", "en": "Were you off yesterday? …Yeah, I was.", "choices": ["かった", "だった", "でした か", "じゃない"], "answer": 1, "explain": "Plain past of a noun is だった." },
+        { "type": "input", "prompt": "Plain form of げんきです", "en": "is well", "answer": "げんきだ", "explain": "です → だ." }
+      ]
+    },
+    {
+      "id": "L20-G5",
+      "pattern": "Plain questions: …？ (no か, rising intonation)",
+      "meaning": "Asking questions in casual speech",
+      "explanation": "In plain style, questions usually drop か and are said with rising intonation: たべる？ (Will you eat?). With な-adjectives and nouns, だ is dropped too: ひま？ not ひまだ？. Adding か to a plain question (たべるか) sounds rough and is mostly used by men. Question words work the same way: どこ いく？",
+      "examples": [
+        { "jp": "あした パーティーに 来る？", "kana": "あした パーティーに くる？", "en": "Are you coming to the party tomorrow?" },
+        { "jp": "その 辞書、いい？", "kana": "その じしょ、いい？", "en": "Is that dictionary good?" },
+        { "jp": "どっちが 好き？", "kana": "どっちが すき？", "en": "Which one do you like?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "(to a friend) あした ＿＿", "en": "Are you free tomorrow?", "choices": ["ひまだ？", "ひま？", "ひまか？", "ひまですか？"], "answer": 1, "explain": "In plain questions with nouns/な-adjectives, だ is dropped." },
+        { "type": "choice", "prompt": "(to a friend) コーヒー ＿＿", "en": "Want some coffee?", "choices": ["のむ？", "のみますか？", "のむだ？", "のんで？"], "answer": 0, "explain": "A plain question uses the plain form with rising intonation." },
+        { "type": "input", "prompt": "きのう どこへ ＿＿？(いきます, plain past)", "en": "Where did you go yesterday?", "answer": "いった", "explain": "Plain past of いきます is いった." },
+        { "type": "choice", "prompt": "(to a friend) その きもの、＿＿", "en": "Is that kimono expensive?", "choices": ["たかいだ？", "たかい？", "たかいだか？", "たかく？"], "answer": 1, "explain": "い-adjective + rising intonation; no だ, no か." },
+        { "type": "input", "prompt": "えいが、＿＿？(おもしろい, plain past)", "en": "Was the movie interesting?", "answer": "おもしろかった", "explain": "い → かった." },
+        { "type": "choice", "prompt": "(to a friend) あの ひと、＿＿", "en": "Is that person a teacher?", "choices": ["せんせいだ？", "せんせいか？", "せんせい？", "せんせいの？"], "answer": 2, "explain": "Drop だ before the question intonation." }
+      ]
+    },
+    {
+      "id": "L20-G6",
+      "pattern": "Casual particle dropping; うん ／ ううん",
+      "meaning": "Leaving out は, を, が, へ in casual speech; casual yes/no",
+      "explanation": "In casual conversation, particles like は, が, を and へ are often dropped when the meaning is clear: ごはん たべた？, どこ いく？. Particles that carry important meaning, such as で, に (time/place), から and まで, are usually kept. Casual \"yes\" is うん (short, falling) and casual \"no\" is ううん (two short sounds). Don't use うん with superiors; use はい.",
+      "examples": [
+        { "jp": "ごはん 食べた？　うん、食べた。", "kana": "ごはん たべた？　うん、たべた。", "en": "Did you eat? …Yeah, I did." },
+        { "jp": "あした 学校 行く？　ううん、行かない。", "kana": "あした がっこう いく？　ううん、いかない。", "en": "Going to school tomorrow? …Nope, I'm not." },
+        { "jp": "ぼく、駅で 待つよ。", "kana": "ぼく、えきで まつよ。", "en": "I'll wait at the station." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ビール のむ？…＿＿、のむ。", "en": "Want a beer? …Yeah, I'll have one.", "choices": ["ううん", "うん", "いいえ", "はいです"], "answer": 1, "explain": "Casual yes is うん." },
+        { "type": "choice", "prompt": "テレビ みる？…＿＿、みない。", "en": "Gonna watch TV? …Nope, I'm not.", "choices": ["うん", "はい", "ううん", "ええ"], "answer": 2, "explain": "Casual no is ううん." },
+        { "type": "choice", "prompt": "Which particle is usually kept in casual speech?", "en": "Choose the particle that is not normally dropped.", "choices": ["を", "は", "で (place of action)", "が"], "answer": 2, "explain": "で carries meaning (where/how), so it is normally kept." },
+        { "type": "input", "prompt": "しゅくだい した？…ううん、＿＿。(plain past negative of します)", "en": "Did you do your homework? …No, I didn't.", "answer": "しなかった", "explain": "しない → しなかった." },
+        { "type": "choice", "prompt": "Casual version of 「どこへ いきますか。」", "en": "Where are you going?", "choices": ["どこ いく？", "どこ いくだ？", "どこへ いくか です", "どこ いきます？"], "answer": 0, "explain": "Drop へ, use the plain form and rising intonation." },
+        { "type": "input", "prompt": "きもの きた ことが ある？…＿＿、ない。(casual no)", "en": "Have you ever worn a kimono? …No, never.", "answer": "ううん", "explain": "ううん is the casual no." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "言", "meaning": "say, word", "on": ["ゲン", "ゴン"], "kun": ["い", "こと"], "words": [
+      { "word": "言葉", "kana": "ことば", "en": "word, language" },
+      { "word": "言います", "kana": "いいます", "en": "to say" }
+    ] },
+    { "char": "着", "meaning": "wear, arrive", "on": ["チャク"], "kun": ["き", "つ"], "words": [
+      { "word": "着物", "kana": "きもの", "en": "kimono" },
+      { "word": "着ます", "kana": "きます", "en": "to wear" },
+      { "word": "上着", "kana": "うわぎ", "en": "jacket" }
+    ] },
+    { "char": "調", "meaning": "investigate, tone", "on": ["チョウ"], "kun": ["しら"], "words": [
+      { "word": "調べます", "kana": "しらべます", "en": "to look up" },
+      { "word": "調子", "kana": "ちょうし", "en": "condition" }
+    ] },
+    { "char": "直", "meaning": "fix, straight", "on": ["チョク", "ジキ"], "kun": ["なお"], "words": [
+      { "word": "直します", "kana": "なおします", "en": "to fix" },
+      { "word": "正直", "kana": "しょうじき", "en": "honest" }
+    ] },
+    { "char": "初", "meaning": "first, beginning", "on": ["ショ"], "kun": ["はじ", "はつ"], "words": [
+      { "word": "初め", "kana": "はじめ", "en": "beginning" },
+      { "word": "初めて", "kana": "はじめて", "en": "for the first time" }
+    ] },
+    { "char": "終", "meaning": "end", "on": ["シュウ"], "kun": ["お"], "words": [
+      { "word": "終わり", "kana": "おわり", "en": "end" },
+      { "word": "終わります", "kana": "おわります", "en": "to end" }
+    ] }
+  ]
+}

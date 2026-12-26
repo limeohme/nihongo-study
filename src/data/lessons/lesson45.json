@@ -1,0 +1,143 @@
+{
+  "lesson": 45,
+  "title": "In Case Of … and Even Though …",
+  "vocab": [
+    { "id": "L45-V001", "kana": "しんじます", "kanji": "信じます", "en": "believe, trust", "pos": "verb2" },
+    { "id": "L45-V002", "kana": "おくります", "kanji": "贈ります", "en": "give as a gift, present", "pos": "verb1", "note": "Different kanji from 送ります (send)" },
+    { "id": "L45-V003", "kana": "キャンセルします", "en": "cancel", "pos": "verb3" },
+    { "id": "L45-V004", "kana": "しらせます", "kanji": "知らせます", "en": "inform, let know", "pos": "verb2" },
+    { "id": "L45-V005", "kana": "なります", "kanji": "鳴ります", "en": "ring, sound", "pos": "verb1", "note": "ベルが なります; different from なります (become)" },
+    { "id": "L45-V006", "kana": "セットします", "en": "set (an alarm)", "pos": "verb3" },
+    { "id": "L45-V007", "kana": "めが さめます", "kanji": "目が 覚めます", "en": "wake up", "pos": "verb2" },
+    { "id": "L45-V008", "kana": "ゆうしょうします", "kanji": "優勝します", "en": "win the championship", "pos": "verb3" },
+    { "id": "L45-V009", "kana": "ていでんします", "kanji": "停電します", "en": "have a power cut", "pos": "verb3" },
+    { "id": "L45-V010", "kana": "てん", "kanji": "点", "en": "point, score", "pos": "noun", "note": "Also a counter: 80てん" },
+    { "id": "L45-V011", "kana": "しょう", "kanji": "賞", "en": "prize, award", "pos": "noun" },
+    { "id": "L45-V012", "kana": "しょうきん", "kanji": "賞金", "en": "prize money", "pos": "noun" },
+    { "id": "L45-V013", "kana": "おくりもの", "kanji": "贈り物", "en": "gift", "pos": "noun" },
+    { "id": "L45-V014", "kana": "かかり", "kanji": "係", "en": "person in charge", "pos": "noun", "note": "～の かかり; as a suffix it is ～がかり (案内係)" },
+    { "id": "L45-V015", "kana": "かかりいん", "kanji": "係員", "en": "attendant, staff member in charge", "pos": "noun" },
+    { "id": "L45-V016", "kana": "ほしょうしょ", "kanji": "保証書", "en": "guarantee, warranty", "pos": "noun" },
+    { "id": "L45-V017", "kana": "りょうしゅうしょ", "kanji": "領収書", "en": "receipt", "pos": "noun" },
+    { "id": "L45-V018", "kana": "ちゅうし", "kanji": "中止", "en": "cancellation (of an event)", "pos": "noun" },
+    { "id": "L45-V019", "kana": "キャンプ", "en": "camping, camp", "pos": "noun" },
+    { "id": "L45-V020", "kana": "コース", "en": "course, route", "pos": "noun" },
+    { "id": "L45-V021", "kana": "スタート", "en": "start", "pos": "noun" },
+    { "id": "L45-V022", "kana": "めざましどけい", "kanji": "目覚まし時計", "en": "alarm clock", "pos": "noun" },
+    { "id": "L45-V023", "kana": "ベル", "en": "bell", "pos": "noun" },
+    { "id": "L45-V024", "kana": "うめ", "kanji": "梅", "en": "plum (tree, blossom)", "pos": "noun" },
+    { "id": "L45-V025", "kana": "なやみ", "kanji": "悩み", "en": "worry, trouble", "pos": "noun" },
+    { "id": "L45-V026", "kana": "ばあい", "kanji": "場合", "en": "case, situation", "pos": "noun" },
+    { "id": "L45-V027", "kana": "きゅうに", "kanji": "急に", "en": "suddenly", "pos": "adverb" },
+    { "id": "L45-V028", "kana": "ちゃんと", "en": "properly, as one should", "pos": "adverb" },
+    { "id": "L45-V029", "kana": "たのしみに して います", "kanji": "楽しみに して います", "en": "be looking forward to", "pos": "expression", "note": "～を たのしみに して います" },
+    { "id": "L45-V030", "kana": "いじょうです", "kanji": "以上です", "en": "That's all.", "pos": "expression", "note": "Said at the end of an explanation or order" }
+  ],
+  "grammar": [
+    {
+      "id": "L45-G1",
+      "pattern": "plain form ／ い-adj ／ な-adj な ／ N の ばあいは、～",
+      "meaning": "in the case that ～, if ～ happens",
+      "explanation": "ばあい is a noun, so what comes before it takes the noun-modifying form: おくれる ばあいは, おくれた ばあいは, わるい ばあいは, ひつような ばあいは, あめの ばあいは. The second half says what to do or what will happen. It suits rules, instructions and problems that might arise. Verbs may be in the dictionary form, the た-form or the ない-form.",
+      "examples": [
+        { "jp": "領収書がない場合は、係の人に言ってください。", "kana": "りょうしゅうしょが ない ばあいは、かかりの ひとに いって ください。", "en": "If you don't have the receipt, please tell the person in charge." },
+        { "jp": "雨の場合は、マラソンは中止です。", "kana": "あめの ばあいは、マラソンは ちゅうしです。", "en": "In case of rain, the marathon will be canceled." },
+        { "jp": "パスワードを忘れた場合は、このボタンを押してください。", "kana": "パスワードを わすれた ばあいは、この ボタンを おして ください。", "en": "If you've forgotten your password, please press this button." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "じしん＿＿ ばあいは、エレベーターを つかわないで ください。", "en": "In case of an earthquake, please don't use the elevator.", "choices": ["の", "な", "だ"], "answer": 0, "explain": "A noun connects to ばあい with の." },
+        { "type": "choice", "prompt": "ほしょうしょが ＿＿ ばあいは、おみせに でんわして ください。", "en": "If you need the warranty, please call the store.", "choices": ["ひつようの", "ひつよう", "ひつような"], "answer": 2, "explain": "A な-adjective keeps な before the noun ばあい." },
+        { "type": "choice", "prompt": "かいぎに ＿＿ ばあいは、しらせて ください。", "en": "If you can't make it to the meeting, please let us know.", "choices": ["でられなくて", "でられない", "でられません"], "answer": 1, "explain": "Use the plain form before ばあい." },
+        { "type": "choice", "prompt": "きゅうに ぐあいが ＿＿ ばあいは、かかりいんを よんで ください。", "en": "If you suddenly feel ill, please call an attendant.", "choices": ["わるく なって", "わるく なり", "わるく なった"], "answer": 2, "explain": "The た-form can come before ばあい for something that has happened by then." },
+        { "type": "input", "prompt": "かじ＿＿ ばあいは、この かいだんから にげて ください。", "en": "In case of fire, please escape by these stairs.", "answer": "の", "explain": "Noun + の + ばあい." },
+        { "type": "input", "prompt": "よやくを ＿＿ ばあいは、あしたまでに れんらくして ください。（キャンセルします → dictionary form）", "en": "If you are canceling your reservation, please contact us by tomorrow.", "answer": "キャンセルする", "accepted": ["きゃんせるする"], "explain": "The dictionary form of キャンセルします is キャンセルする." }
+      ]
+    },
+    {
+      "id": "L45-G2",
+      "pattern": "plain form のに、～",
+      "meaning": "even though ～ (surprise, disappointment, complaint)",
+      "explanation": "のに joins two facts when the result is the opposite of what you would expect, and it carries surprise, regret or annoyance: いっしょうけんめい べんきょうしたのに、てんが わるかったです. Use the plain form, but with な-adjectives and nouns change だ to な: ひまなのに, にちようびなのに. The second half must be a fact, so requests, invitations and intentions can't follow. Don't confuse it with のに \"for doing\" from Lesson 42.",
+      "examples": [
+        { "jp": "目覚まし時計をセットしたのに、鳴りませんでした。", "kana": "めざましどけいを セットしたのに、なりませんでした。", "en": "Even though I set the alarm clock, it didn't ring." },
+        { "jp": "今日は日曜日なのに、仕事をしなければなりません。", "kana": "きょうは にちようびなのに、しごとを しなければ なりません。", "en": "I have to work even though it's Sunday." },
+        { "jp": "この店はおいしくないのに、いつも込んでいます。", "kana": "この みせは おいしくないのに、いつも こんで います。", "en": "This restaurant is always crowded even though the food isn't good." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "やくそくを ＿＿のに、かれは きませんでした。", "en": "Even though he promised, he didn't come.", "choices": ["しました", "した", "して"], "answer": 1, "explain": "Use the plain form before のに." },
+        { "type": "choice", "prompt": "かれは ＿＿のに、よく はたらきます。", "en": "He works hard even though he is rich.", "choices": ["かねもちな", "かねもちの", "かねもち"], "answer": 0, "explain": "A noun takes な before のに." },
+        { "type": "choice", "prompt": "くすりを のんだのに、＿＿。", "en": "Even though I took medicine, my fever hasn't gone down.", "choices": ["ねつが さがりました", "はやく ねて ください", "ねつが さがりません"], "answer": 2, "explain": "のに needs an unexpected fact, and a request can't follow it." },
+        { "type": "choice", "prompt": "この へやは ＿＿のに、やちんが たかいです。", "en": "The rent is high even though this room is small.", "choices": ["せまい", "せまいな", "せまく"], "answer": 0, "explain": "An い-adjective goes directly before のに." },
+        { "type": "input", "prompt": "かのじょは うたが ＿＿のに、うたいません。（じょうず）", "en": "She doesn't sing even though she is good at it.", "answer": "じょうずな", "explain": "A な-adjective takes な before のに." },
+        { "type": "input", "prompt": "なんども ＿＿のに、また まちがえました。（れんしゅうします → plain past）", "en": "I got it wrong again even though I practiced many times.", "answer": "れんしゅうした", "explain": "The plain past of れんしゅうします is れんしゅうした." }
+      ]
+    },
+    {
+      "id": "L45-G3",
+      "pattern": "～のに ／ ～ても ／ ～が",
+      "meaning": "choosing between \"even though\", \"even if\" and \"but\"",
+      "explanation": "のに is about something real and shows feeling: あめが ふって いるのに、でかけました. ても can be about something that hasn't happened (even if): あめが ふっても、でかけます. が simply contrasts two statements without surprise, and anything can follow it, including requests: たかいですが、かって ください. So if the second half is a plan, request or invitation, のに is not possible; use ても or が.",
+      "examples": [
+        { "jp": "明日雨が降っても、キャンプに行きます。", "kana": "あした あめが ふっても、キャンプに いきます。", "en": "Even if it rains tomorrow, I'll go camping." },
+        { "jp": "雨が降っているのに、弟は傘を持たないで出かけました。", "kana": "あめが ふって いるのに、おとうとは かさを もたないで でかけました。", "en": "My little brother went out without an umbrella even though it's raining." },
+        { "jp": "少し難しいですが、やってみてください。", "kana": "すこし むずかしいですが、やって みて ください。", "en": "It's a little difficult, but please give it a try." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "もし しょうきんを ＿＿、しごとは やめません。", "en": "Even if I win the prize money, I won't quit my job.", "choices": ["もらったのに", "もらっても", "もらいましたが"], "answer": 1, "explain": "もし introduces something that hasn't happened, so use ても." },
+        { "type": "choice", "prompt": "すこし たかい＿＿、かって ください。", "en": "It's a little expensive, but please buy it.", "choices": ["のに", "ても", "ですが"], "answer": 2, "explain": "A request follows, so のに is impossible; ですが works." },
+        { "type": "choice", "prompt": "きのう 10じかんも ＿＿、まだ ねむいです。", "en": "I slept a whole ten hours yesterday, and yet I'm still sleepy.", "choices": ["ねたのに", "ねれば", "ねるなら"], "answer": 0, "explain": "This is a real fact with an unexpected result, so のに." },
+        { "type": "choice", "prompt": "あした いそがしくても、＿＿。", "en": "Even if I'm busy tomorrow, I'll come.", "choices": ["いきませんでした", "きます", "きました"], "answer": 1, "explain": "ても with あした talks about the future, so a future form follows." },
+        { "type": "input", "prompt": "いくら ＿＿、わかりません。（かんがえます → even if）", "en": "No matter how much I think about it, I don't understand.", "answer": "かんがえても", "explain": "いくら ～ても means \"no matter how much ～\"." },
+        { "type": "input", "prompt": "たくさん たべた＿＿、もう おなかが すきました。（surprise）", "en": "I'm already hungry even though I ate a lot.", "answer": "のに", "explain": "A real fact with a surprising result takes のに." }
+      ]
+    },
+    {
+      "id": "L45-G4",
+      "pattern": "～ばあいは ／ ～とき ／ ～たら",
+      "meaning": "one possible case vs a time vs \"if / when\"",
+      "explanation": "ばあいは picks out one possible situation and tells you how to deal with it, so it is common in notices and instructions. とき simply marks a time, and it can describe things that really happened or happen regularly: こどもの とき, きのう うちへ かえった とき. ばあい is not used for a single past event like that. たら is the everyday \"if / when\", and it fits personal plans: やすみに なったら、キャンプに いきます.",
+      "examples": [
+        { "jp": "電車が止まった場合は、バスを利用してください。", "kana": "でんしゃが とまった ばあいは、バスを りようして ください。", "en": "If the trains stop, please use the bus." },
+        { "jp": "子どものとき、よくこの川で泳ぎました。", "kana": "こどもの とき、よく この かわで およぎました。", "en": "When I was a child, I often swam in this river." },
+        { "jp": "結果がわかったら、すぐ知らせます。", "kana": "けっかが わかったら、すぐ しらせます。", "en": "I'll let you know as soon as I find out the result." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "きのう うちへ かえった ＿＿、だれも いませんでした。", "en": "When I got home yesterday, no one was there.", "choices": ["ばあいは", "とき", "なら"], "answer": 1, "explain": "This is a single past event, so とき." },
+        { "type": "choice", "prompt": "（おしらせ）ていでんの ＿＿、かかりいんが あんないします。", "en": "(Notice) In the event of a power cut, staff will guide you.", "choices": ["ばあいは", "たら", "のに"], "answer": 0, "explain": "A possible situation in a notice: noun + の ばあいは." },
+        { "type": "choice", "prompt": "なつやすみに ＿＿、キャンプに いきましょう。", "en": "When summer vacation comes, let's go camping.", "choices": ["なったのに", "なっても", "なったら"], "answer": 2, "explain": "For a personal plan after something happens, use たら." },
+        { "type": "choice", "prompt": "だいがくせいの ＿＿、この まちに すんで いました。", "en": "I lived in this town when I was a university student.", "choices": ["ばあいは", "とき", "たら"], "answer": 1, "explain": "A real period in the past is marked with とき." },
+        { "type": "input", "prompt": "ベルが ＿＿、きょうしつに はいって ください。（なります → たら）", "en": "When the bell rings, please go into the classroom.", "answer": "なったら", "explain": "なります (ring) is group I: なった → なったら." },
+        { "type": "input", "prompt": "まちがえた ＿＿は、もう いちど かいて ください。（in case）", "en": "If you make a mistake, please write it again.", "answer": "ばあい", "accepted": ["とき"], "explain": "た-form + ばあいは gives an instruction for a possible case." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "信", "meaning": "believe, trust", "on": ["シン"], "kun": [], "words": [
+      { "word": "信じます", "kana": "しんじます", "en": "believe" },
+      { "word": "信号", "kana": "しんごう", "en": "traffic light" },
+      { "word": "自信", "kana": "じしん", "en": "self-confidence" }
+    ] },
+    { "char": "贈", "meaning": "give a gift", "on": ["ゾウ"], "kun": ["おくる"], "words": [
+      { "word": "贈ります", "kana": "おくります", "en": "give as a gift" },
+      { "word": "贈り物", "kana": "おくりもの", "en": "gift" }
+    ] },
+    { "char": "賞", "meaning": "prize", "on": ["ショウ"], "kun": [], "words": [
+      { "word": "賞", "kana": "しょう", "en": "prize, award" },
+      { "word": "賞金", "kana": "しょうきん", "en": "prize money" }
+    ] },
+    { "char": "点", "meaning": "point, dot", "on": ["テン"], "kun": [], "words": [
+      { "word": "点", "kana": "てん", "en": "point, score" },
+      { "word": "交差点", "kana": "こうさてん", "en": "intersection" }
+    ] },
+    { "char": "違", "meaning": "differ", "on": ["イ"], "kun": ["ちがう", "ちがえる"], "words": [
+      { "word": "違います", "kana": "ちがいます", "en": "be different, be wrong" },
+      { "word": "間違えます", "kana": "まちがえます", "en": "make a mistake" },
+      { "word": "違反", "kana": "いはん", "en": "violation" }
+    ] },
+    { "char": "係", "meaning": "person in charge; relation", "on": ["ケイ"], "kun": ["かかり", "かかる"], "words": [
+      { "word": "係", "kana": "かかり", "en": "person in charge" },
+      { "word": "係員", "kana": "かかりいん", "en": "attendant" },
+      { "word": "関係", "kana": "かんけい", "en": "relationship" }
+    ] }
+  ]
+}

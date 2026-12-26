@@ -1,0 +1,198 @@
+{
+  "lesson": 5,
+  "title": "Going places",
+  "vocab": [
+    { "id": "L05-V001", "kana": "いきます", "kanji": "行きます", "en": "go", "pos": "verb1" },
+    { "id": "L05-V002", "kana": "きます", "kanji": "来ます", "en": "come", "pos": "verb3" },
+    { "id": "L05-V003", "kana": "かえります", "kanji": "帰ります", "en": "go home, return", "pos": "verb1" },
+    { "id": "L05-V004", "kana": "がっこう", "kanji": "学校", "en": "school", "pos": "noun" },
+    { "id": "L05-V005", "kana": "スーパー", "en": "supermarket", "pos": "noun" },
+    { "id": "L05-V006", "kana": "えき", "kanji": "駅", "en": "station", "pos": "noun" },
+    { "id": "L05-V007", "kana": "ひこうき", "kanji": "飛行機", "en": "airplane", "pos": "noun" },
+    { "id": "L05-V008", "kana": "ふね", "kanji": "船", "en": "ship, boat", "pos": "noun" },
+    { "id": "L05-V009", "kana": "でんしゃ", "kanji": "電車", "en": "train", "pos": "noun" },
+    { "id": "L05-V010", "kana": "ちかてつ", "kanji": "地下鉄", "en": "subway", "pos": "noun" },
+    { "id": "L05-V011", "kana": "しんかんせん", "kanji": "新幹線", "en": "Shinkansen, bullet train", "pos": "noun" },
+    { "id": "L05-V012", "kana": "バス", "en": "bus", "pos": "noun" },
+    { "id": "L05-V013", "kana": "タクシー", "en": "taxi", "pos": "noun" },
+    { "id": "L05-V014", "kana": "じてんしゃ", "kanji": "自転車", "en": "bicycle", "pos": "noun" },
+    { "id": "L05-V015", "kana": "あるいて", "kanji": "歩いて", "en": "on foot", "pos": "adverb", "note": "Used without で." },
+    { "id": "L05-V016", "kana": "ひと", "kanji": "人", "en": "person", "pos": "noun" },
+    { "id": "L05-V017", "kana": "ともだち", "kanji": "友達", "en": "friend", "pos": "noun" },
+    { "id": "L05-V018", "kana": "かれ", "kanji": "彼", "en": "he, boyfriend", "pos": "pronoun" },
+    { "id": "L05-V019", "kana": "かのじょ", "kanji": "彼女", "en": "she, girlfriend", "pos": "pronoun" },
+    { "id": "L05-V020", "kana": "かぞく", "kanji": "家族", "en": "family", "pos": "noun" },
+    { "id": "L05-V021", "kana": "ひとりで", "kanji": "一人で", "en": "alone, by oneself", "pos": "adverb" },
+    { "id": "L05-V022", "kana": "せんしゅう", "kanji": "先週", "en": "last week", "pos": "noun" },
+    { "id": "L05-V023", "kana": "こんしゅう", "kanji": "今週", "en": "this week", "pos": "noun" },
+    { "id": "L05-V024", "kana": "らいしゅう", "kanji": "来週", "en": "next week", "pos": "noun" },
+    { "id": "L05-V025", "kana": "せんげつ", "kanji": "先月", "en": "last month", "pos": "noun" },
+    { "id": "L05-V026", "kana": "こんげつ", "kanji": "今月", "en": "this month", "pos": "noun" },
+    { "id": "L05-V027", "kana": "らいげつ", "kanji": "来月", "en": "next month", "pos": "noun" },
+    { "id": "L05-V028", "kana": "きょねん", "kanji": "去年", "en": "last year", "pos": "noun" },
+    { "id": "L05-V029", "kana": "ことし", "kanji": "今年", "en": "this year", "pos": "noun" },
+    { "id": "L05-V030", "kana": "らいねん", "kanji": "来年", "en": "next year", "pos": "noun" },
+    { "id": "L05-V031", "kana": "～がつ", "kanji": "～月", "en": "month (of the year)", "pos": "counter", "note": "April しがつ, July しちがつ, September くがつ" },
+    { "id": "L05-V032", "kana": "なんがつ", "kanji": "何月", "en": "what month", "pos": "noun" },
+    { "id": "L05-V033", "kana": "～にち", "kanji": "～日", "en": "day of the month", "pos": "counter", "note": "1st–10th, 14th, 20th, 24th have special readings." },
+    { "id": "L05-V034", "kana": "なんにち", "kanji": "何日", "en": "what day of the month", "pos": "noun" },
+    { "id": "L05-V035", "kana": "ついたち", "kanji": "一日", "en": "the 1st (of the month)", "pos": "noun" },
+    { "id": "L05-V036", "kana": "ふつか", "kanji": "二日", "en": "the 2nd", "pos": "noun" },
+    { "id": "L05-V037", "kana": "みっか", "kanji": "三日", "en": "the 3rd", "pos": "noun" },
+    { "id": "L05-V038", "kana": "とおか", "kanji": "十日", "en": "the 10th", "pos": "noun" },
+    { "id": "L05-V039", "kana": "はつか", "kanji": "二十日", "en": "the 20th", "pos": "noun" },
+    { "id": "L05-V040", "kana": "いつ", "en": "when", "pos": "pronoun" },
+    { "id": "L05-V041", "kana": "たんじょうび", "kanji": "誕生日", "en": "birthday", "pos": "noun" },
+    { "id": "L05-V042", "kana": "ふつう", "kanji": "普通", "en": "local train (stops everywhere)", "pos": "noun" },
+    { "id": "L05-V043", "kana": "きゅうこう", "kanji": "急行", "en": "express train", "pos": "noun" },
+    { "id": "L05-V044", "kana": "とっきゅう", "kanji": "特急", "en": "limited express", "pos": "noun" },
+    { "id": "L05-V045", "kana": "つぎの", "kanji": "次の", "en": "next", "pos": "other" }
+  ],
+  "grammar": [
+    {
+      "id": "L05-G1",
+      "pattern": "place へ いきます／きます／かえります",
+      "meaning": "go / come / return to a place",
+      "explanation": "へ marks the direction or destination of movement and is pronounced \"e\", even though it is written with the kana へ. いきます is moving away from where you are, きます is coming toward where the speaker is, and かえります is going back home or to your own country. に can also be used for the destination. Don't use を with these verbs (×がっこうを いきます).",
+      "examples": [
+        { "jp": "明日 京都へ 行きます。", "kana": "あした きょうとへ いきます。", "en": "I'm going to Kyoto tomorrow." },
+        { "jp": "マリアさんは 来年 ブラジルへ 帰ります。", "kana": "マリアさんは らいねん ブラジルへ かえります。", "en": "Maria is going back to Brazil next year." },
+        { "jp": "リーさんは 昨日 学校へ 来ませんでした。", "kana": "リーさんは きのう がっこうへ きませんでした。", "en": "Mr. Lee didn't come to school yesterday." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "あした デパート＿＿ いきます。", "en": "I'll go to the department store tomorrow.", "choices": ["へ", "を", "の"], "answer": 0, "explain": "へ marks the destination." },
+        { "type": "choice", "prompt": "ろくじに うち＿＿ かえります。", "en": "I go home at six.", "choices": ["を", "へ", "は"], "answer": 1, "explain": "へ shows where you are going." },
+        { "type": "choice", "prompt": "(said in Japan) きょねん にほんへ ＿＿。", "en": "I came to Japan last year.", "choices": ["いきました", "かえりました", "きました"], "answer": 2, "explain": "The speaker is in Japan now, so it's \"came\": きました." },
+        { "type": "choice", "prompt": "トムさんは いつ アメリカへ ＿＿か。", "en": "When is Tom going back to America?", "choices": ["かえります", "きます", "いきます"], "answer": 0, "explain": "Going back to one's own country is かえります." },
+        { "type": "input", "prompt": "らいしゅう おおさか＿＿ いきます。", "en": "I'm going to Osaka next week.", "answer": "へ", "accepted": ["に"], "explain": "へ (or に) marks the destination." },
+        { "type": "input", "prompt": "きのう ごご じゅうじに うちへ かえり＿＿。", "en": "I went home at 10 p.m. yesterday.", "answer": "ました", "explain": "きのう is past, so ました." }
+      ]
+    },
+    {
+      "id": "L05-G2",
+      "pattern": "どこ［へ］も いきません",
+      "meaning": "don't go anywhere",
+      "explanation": "A question word + も + a negative verb means \"not ... any\": どこへも いきません (I don't go anywhere), だれも きません (Nobody comes). In どこへも the へ can be dropped. The verb must be negative; ×どこも いきました is wrong.",
+      "examples": [
+        { "jp": "日曜日 どこへも 行きませんでした。", "kana": "にちようび どこへも いきませんでした。", "en": "I didn't go anywhere on Sunday." },
+        { "jp": "明日 どこへ 行きますか。どこも 行きません。", "kana": "あした どこへ いきますか。どこも いきません。", "en": "Where are you going tomorrow? — I'm not going anywhere." },
+        { "jp": "今朝 だれも 来ませんでした。", "kana": "けさ だれも きませんでした。", "en": "Nobody came this morning." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "きのう どこへ いきましたか。＿＿。", "en": "Where did you go yesterday? — I didn't go anywhere.", "choices": ["どこへ いきました", "どこへも いきませんでした", "どこも いきました"], "answer": 1, "explain": "Question word + も + negative verb." },
+        { "type": "choice", "prompt": "らいしゅう どこ＿＿ いきません。", "en": "I'm not going anywhere next week.", "choices": ["も", "か", "の"], "answer": 0, "explain": "どこも + negative = nowhere." },
+        { "type": "choice", "prompt": "＿＿ きませんでした。", "en": "Nobody came.", "choices": ["だれ", "だれか", "だれも"], "answer": 2, "explain": "だれも + negative = nobody." },
+        { "type": "choice", "prompt": "どこも ＿＿。", "en": "I didn't go anywhere.", "choices": ["いきました", "いきませんでした", "いきます"], "answer": 1, "explain": "どこも needs a negative verb." },
+        { "type": "input", "prompt": "にちようび どこ＿＿ いきませんでした。", "en": "I didn't go anywhere on Sunday.", "answer": "も", "accepted": ["へも"], "explain": "どこ[へ]も + negative." },
+        { "type": "input", "prompt": "けさ だれ＿＿ きませんでした。", "en": "Nobody came this morning.", "answer": "も", "explain": "だれも + negative = nobody." }
+      ]
+    },
+    {
+      "id": "L05-G3",
+      "pattern": "transport で いきます",
+      "meaning": "go by (means of transport)",
+      "explanation": "で after a vehicle shows how you travel: でんしゃで いきます (go by train). \"On foot\" is あるいて, and it takes no で (×あるいてで). Ask the means of transport with なんで いきますか (なにで is also used).",
+      "examples": [
+        { "jp": "電車で 会社へ 行きます。", "kana": "でんしゃで かいしゃへ いきます。", "en": "I go to work by train." },
+        { "jp": "飛行機で 国へ 帰ります。", "kana": "ひこうきで くにへ かえります。", "en": "I'll go back to my country by plane." },
+        { "jp": "うちから 駅まで 歩いて 行きます。", "kana": "うちから えきまで あるいて いきます。", "en": "I walk from home to the station." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "バス＿＿ がっこうへ いきます。", "en": "I go to school by bus.", "choices": ["に", "で", "を"], "answer": 1, "explain": "で marks the means of transport." },
+        { "type": "choice", "prompt": "えきまで ＿＿ いきます。", "en": "I walk to the station.", "choices": ["あるいて", "あるいてで", "あるきで"], "answer": 0, "explain": "あるいて takes no で." },
+        { "type": "choice", "prompt": "＿＿で きょうとへ いきますか。しんかんせんで いきます。", "en": "How will you go to Kyoto? — By Shinkansen.", "choices": ["どこ", "だれ", "なん"], "answer": 2, "explain": "なんで asks the means of transport." },
+        { "type": "choice", "prompt": "タクシー＿＿ かえりました。", "en": "I went home by taxi.", "choices": ["で", "へ", "と"], "answer": 0, "explain": "Vehicle + で." },
+        { "type": "input", "prompt": "ちかてつ＿＿ いきます。", "en": "I'll go by subway.", "answer": "で", "explain": "で = by (transport)." },
+        { "type": "input", "prompt": "じてんしゃ＿＿ スーパーへ いきます。", "en": "I go to the supermarket by bicycle.", "answer": "で", "explain": "で = by (transport)." }
+      ]
+    },
+    {
+      "id": "L05-G4",
+      "pattern": "person と V",
+      "meaning": "do V with (a person)",
+      "explanation": "と after a person means \"together with\": ともだちと いきます (go with a friend). Ask \"with whom?\" with だれと. When you do something alone, say ひとりで, not ×ひとりと.",
+      "examples": [
+        { "jp": "友達と デパートへ 行きます。", "kana": "ともだちと デパートへ いきます。", "en": "I'm going to the department store with a friend." },
+        { "jp": "家族と 日本へ 来ました。", "kana": "かぞくと にほんへ きました。", "en": "I came to Japan with my family." },
+        { "jp": "一人で うちへ 帰りました。", "kana": "ひとりで うちへ かえりました。", "en": "I went home alone." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "かぞく＿＿ きょうとへ いきます。", "en": "I'm going to Kyoto with my family.", "choices": ["で", "と", "へ"], "answer": 1, "explain": "Person + と = with." },
+        { "type": "choice", "prompt": "＿＿ いきました。", "en": "I went alone.", "choices": ["ひとりで", "ひとりと", "ひとりに"], "answer": 0, "explain": "\"Alone\" is ひとりで." },
+        { "type": "choice", "prompt": "＿＿と いきますか。ともだちと いきます。", "en": "Who are you going with? — With a friend.", "choices": ["どこ", "なん", "だれ"], "answer": 2, "explain": "だれと = with whom." },
+        { "type": "choice", "prompt": "＿＿", "en": "I came to Japan with my family by plane.", "choices": ["かぞくで ひこうきと にほんへ きました。", "かぞくと ひこうきで にほんへ きました。", "かぞくと ひこうきと にほんへ きました。"], "answer": 1, "explain": "Person + と, vehicle + で." },
+        { "type": "input", "prompt": "ともだち＿＿ デパートへ いきました。", "en": "I went to the department store with a friend.", "answer": "と", "explain": "と = with (a person)." },
+        { "type": "input", "prompt": "きのう ＿＿と がっこうへ きましたか。キムさんと きました。", "en": "Who did you come to school with yesterday? — With Ms. Kim.", "answer": "だれ", "explain": "だれと asks \"with whom\"." }
+      ]
+    },
+    {
+      "id": "L05-G5",
+      "pattern": "いつ / ～がつ～にち",
+      "meaning": "when; months and dates",
+      "explanation": "いつ asks \"when\" and never takes に. For dates, say the month (number + がつ) and then the day (number + にち); watch しがつ (April), しちがつ (July), くがつ (September). The days 1st–10th, 14th, 20th and 24th have special readings such as ついたち, ふつか, とおか, はつか. A specific date takes に before the verb, but words like らいしゅう or きょねん do not.",
+      "examples": [
+        { "jp": "いつ 日本へ 来ましたか。去年の 4月に 来ました。", "kana": "いつ にほんへ きましたか。きょねんの しがつに きました。", "en": "When did you come to Japan? — I came in April last year." },
+        { "jp": "誕生日は いつですか。7月9日です。", "kana": "たんじょうびは いつですか。しちがつ ここのかです。", "en": "When is your birthday? — July 9th." },
+        { "jp": "来月の 2日に 国へ 帰ります。", "kana": "らいげつの ふつかに くにへ かえります。", "en": "I'll go back to my country on the 2nd of next month." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "＿＿ きょうとへ いきますか。らいしゅう いきます。", "en": "When are you going to Kyoto? — Next week.", "choices": ["いつ", "どこ", "だれ"], "answer": 0, "explain": "いつ asks \"when\"." },
+        { "type": "choice", "prompt": "＿＿ (April)", "en": "April", "choices": ["しがつ", "よんがつ", "よがつ"], "answer": 0, "explain": "April is しがつ." },
+        { "type": "choice", "prompt": "＿＿ (the 1st of the month)", "en": "the first (day of the month)", "choices": ["いちにち", "ひとつ", "ついたち"], "answer": 2, "explain": "The 1st is ついたち; いちにち means \"one day\"." },
+        { "type": "choice", "prompt": "たんじょうびは ＿＿ですか。", "en": "When is your birthday?", "choices": ["なんじ", "いつ", "どこ"], "answer": 1, "explain": "いつ = when." },
+        { "type": "input", "prompt": "たんじょうびは ＿＿がつ とおかです。(September 10)", "en": "My birthday is September 10th.", "answer": "く", "explain": "September is くがつ." },
+        { "type": "input", "prompt": "＿＿ にほんへ きましたか。せんげつ きました。", "en": "When did you come to Japan? — Last month.", "answer": "いつ", "explain": "いつ asks \"when\" and takes no に." }
+      ]
+    },
+    {
+      "id": "L05-G6",
+      "pattern": "～よ / そうですね",
+      "meaning": "よ: telling the listener something new; そうですね: agreeing",
+      "explanation": "よ at the end of a sentence tells the listener something you think they don't know, or stresses your point; using it too often can sound pushy. そうですね shows agreement or sympathy with something you both know. Don't confuse it with そうですか, which means \"Oh, I see\" when you hear new information.",
+      "examples": [
+        { "jp": "この 電車は 京都へ 行きますか。いいえ、行きませんよ。次の 電車ですよ。", "kana": "この でんしゃは きょうとへ いきますか。いいえ、いきませんよ。つぎの でんしゃですよ。", "en": "Does this train go to Kyoto? — No, it doesn't. It's the next one." },
+        { "jp": "明日は 休みですね。そうですね。", "kana": "あしたは やすみですね。そうですね。", "en": "Tomorrow's a day off, isn't it? — Yes, that's right." },
+        { "jp": "試験は 大変ですね。そうですね。", "kana": "しけんは たいへんですね。そうですね。", "en": "Exams are tough, aren't they? — They sure are." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この バスは えきへ いきますか。いいえ、いきません＿＿。", "en": "Does this bus go to the station? — No, it doesn't (just so you know).", "choices": ["よ", "か", "も"], "answer": 0, "explain": "よ gives the listener new information." },
+        { "type": "choice", "prompt": "きょうは どようびですね。＿＿。", "en": "Today is Saturday, isn't it? — Yes, it is.", "choices": ["そうですか", "そうですね", "ちがいますか"], "answer": 1, "explain": "そうですね agrees with shared knowledge." },
+        { "type": "choice", "prompt": "あの でんしゃは とっきゅうです。＿＿。", "en": "That train is a limited express. — Oh, I see.", "choices": ["そうですよ", "そうですね", "そうですか"], "answer": 2, "explain": "そうですか reacts to new information." },
+        { "type": "choice", "prompt": "つぎの でんしゃは きゅうこうです＿＿。", "en": "The next train is an express, you know.", "choices": ["か", "よ", "と"], "answer": 1, "explain": "よ tells the listener something they may not know." },
+        { "type": "input", "prompt": "ひこうきは じゅうじですか。いいえ、じゅういちじです＿＿。", "en": "Is the flight at ten? — No, it's at eleven (I'm telling you).", "answer": "よ", "explain": "よ corrects or informs the listener." },
+        { "type": "input", "prompt": "きょうは たいへんですね。そう＿＿ね。", "en": "Today has been tough, hasn't it? — It sure has.", "answer": "です", "explain": "そうですね = I agree." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "行", "meaning": "go", "on": ["コウ", "ギョウ"], "kun": ["いく", "おこなう"], "words": [
+      { "word": "行きます", "kana": "いきます", "en": "go" },
+      { "word": "銀行", "kana": "ぎんこう", "en": "bank" },
+      { "word": "飛行機", "kana": "ひこうき", "en": "airplane" }
+    ] },
+    { "char": "来", "meaning": "come", "on": ["ライ"], "kun": ["くる"], "words": [
+      { "word": "来ます", "kana": "きます", "en": "come" },
+      { "word": "来週", "kana": "らいしゅう", "en": "next week" },
+      { "word": "来年", "kana": "らいねん", "en": "next year" }
+    ] },
+    { "char": "年", "meaning": "year", "on": ["ネン"], "kun": ["とし"], "words": [
+      { "word": "去年", "kana": "きょねん", "en": "last year" },
+      { "word": "今年", "kana": "ことし", "en": "this year" },
+      { "word": "来年", "kana": "らいねん", "en": "next year" }
+    ] },
+    { "char": "月", "meaning": "moon, month", "on": ["ゲツ", "ガツ"], "kun": ["つき"], "words": [
+      { "word": "月曜日", "kana": "げつようび", "en": "Monday" },
+      { "word": "来月", "kana": "らいげつ", "en": "next month" },
+      { "word": "四月", "kana": "しがつ", "en": "April" }
+    ] },
+    { "char": "電", "meaning": "electricity", "on": ["デン"], "kun": [], "words": [
+      { "word": "電車", "kana": "でんしゃ", "en": "train" },
+      { "word": "電話", "kana": "でんわ", "en": "telephone" }
+    ] },
+    { "char": "週", "meaning": "week", "on": ["シュウ"], "kun": [], "words": [
+      { "word": "先週", "kana": "せんしゅう", "en": "last week" },
+      { "word": "今週", "kana": "こんしゅう", "en": "this week" },
+      { "word": "来週", "kana": "らいしゅう", "en": "next week" }
+    ] }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "lesson": 19,
+  "title": "The た-form: Experiences & Change",
+  "vocab": [
+    { "id": "L19-V001", "kana": "のぼります", "kanji": "登ります", "en": "to climb", "pos": "verb1", "note": "やまに のぼります" },
+    { "id": "L19-V002", "kana": "とまります", "kanji": "泊まります", "en": "to stay (at a hotel)", "pos": "verb1", "note": "ホテルに とまります" },
+    { "id": "L19-V003", "kana": "そうじします", "kanji": "掃除します", "en": "to clean (a room)", "pos": "verb3" },
+    { "id": "L19-V004", "kana": "せんたくします", "kanji": "洗濯します", "en": "to do laundry", "pos": "verb3" },
+    { "id": "L19-V005", "kana": "なります", "en": "to become", "pos": "verb1" },
+    { "id": "L19-V006", "kana": "ねむい", "kanji": "眠い", "en": "sleepy", "pos": "i-adj" },
+    { "id": "L19-V007", "kana": "つよい", "kanji": "強い", "en": "strong", "pos": "i-adj" },
+    { "id": "L19-V008", "kana": "よわい", "kanji": "弱い", "en": "weak", "pos": "i-adj" },
+    { "id": "L19-V009", "kana": "れんしゅう", "kanji": "練習", "en": "practice", "pos": "noun", "note": "れんしゅうします = to practice" },
+    { "id": "L19-V010", "kana": "ゴルフ", "en": "golf", "pos": "noun" },
+    { "id": "L19-V011", "kana": "すもう", "kanji": "相撲", "en": "sumo wrestling", "pos": "noun" },
+    { "id": "L19-V012", "kana": "おちゃ", "kanji": "お茶", "en": "tea ceremony; green tea", "pos": "noun" },
+    { "id": "L19-V013", "kana": "ひ", "kanji": "日", "en": "day, date", "pos": "noun" },
+    { "id": "L19-V014", "kana": "ちょうし", "kanji": "調子", "en": "condition", "pos": "noun", "note": "ちょうしが いい／わるい" },
+    { "id": "L19-V015", "kana": "いちど", "kanji": "一度", "en": "once", "pos": "noun" },
+    { "id": "L19-V016", "kana": "いちども", "kanji": "一度も", "en": "never, not once (+ negative)", "pos": "adverb" },
+    { "id": "L19-V017", "kana": "だんだん", "en": "gradually", "pos": "adverb" },
+    { "id": "L19-V018", "kana": "もうすぐ", "en": "soon", "pos": "adverb" },
+    { "id": "L19-V019", "kana": "おかげさまで", "en": "Thanks to you (I'm fine)", "pos": "expression" },
+    { "id": "L19-V020", "kana": "でも", "en": "but", "pos": "conjunction" },
+    { "id": "L19-V021", "kana": "かんぱい", "kanji": "乾杯", "en": "Cheers!", "pos": "expression" },
+    { "id": "L19-V022", "kana": "ダイエット", "en": "diet", "pos": "noun", "note": "ダイエットを します" },
+    { "id": "L19-V023", "kana": "むり", "kanji": "無理", "en": "impossible, excessive", "pos": "na-adj", "note": "むりを します = overdo it" },
+    { "id": "L19-V024", "kana": "からだに いい", "kanji": "体に いい", "en": "good for your health", "pos": "expression" },
+    { "id": "L19-V025", "kana": "ケーキ", "en": "cake", "pos": "noun" },
+    { "id": "L19-V026", "kana": "～かい", "kanji": "～回", "en": "～ times", "pos": "counter" },
+    { "id": "L19-V027", "kana": "ほんとうに", "kanji": "本当に", "en": "really, truly", "pos": "adverb" },
+    { "id": "L19-V028", "kana": "ふじさん", "kanji": "富士山", "en": "Mt. Fuji", "pos": "noun" },
+    { "id": "L19-V029", "kana": "りょかん", "kanji": "旅館", "en": "Japanese-style inn", "pos": "noun" },
+    { "id": "L19-V030", "kana": "じょうず", "kanji": "上手", "en": "good at, skillful", "pos": "na-adj" },
+    { "id": "L19-V031", "kana": "あたたかい", "kanji": "暖かい", "en": "warm", "pos": "i-adj" },
+    { "id": "L19-V032", "kana": "おおぜい", "kanji": "大勢", "en": "many (people)", "pos": "adverb" }
+  ],
+  "grammar": [
+    {
+      "id": "L19-G1",
+      "pattern": "V-た (た-form)",
+      "meaning": "The plain past form of verbs",
+      "explanation": "Make the た-form exactly like the て-form, but with た／だ instead of て／で. Group I: い・ち・り → った (かいます → かった), み・び・に → んだ (のみます → のんだ), き → いた, ぎ → いだ, し → した; the exception is いきます → いった. Group II: drop ます and add た (たべます → たべた). Group III: します → した, きます → きた. If you know the て-form, you know the た-form.",
+      "examples": [
+        { "jp": "きのう 部屋を 掃除した。", "kana": "きのう へやを そうじした。", "en": "I cleaned my room yesterday." },
+        { "jp": "友達と 映画を 見た。", "kana": "ともだちと えいがを みた。", "en": "I watched a movie with a friend." },
+        { "jp": "先週 京都の 旅館に 泊まった。", "kana": "せんしゅう きょうとの りょかんに とまった。", "en": "Last week I stayed at an inn in Kyoto." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "Make the た-form: のぼります", "en": "climb → climbed", "answer": "のぼった", "explain": "Group I: り → った." },
+        { "type": "input", "prompt": "Make the た-form: よみます", "en": "read → read (past)", "answer": "よんだ", "explain": "Group I: み → んだ." },
+        { "type": "input", "prompt": "Make the た-form: かきます", "en": "write → wrote", "answer": "かいた", "explain": "Group I: き → いた." },
+        { "type": "input", "prompt": "Make the た-form: いきます", "en": "go → went", "answer": "いった", "explain": "いきます is the exception: いった, not いいた." },
+        { "type": "input", "prompt": "Make the た-form: おきます", "en": "get up → got up", "answer": "おきた", "explain": "おきます is group II: drop ます, add た." },
+        { "type": "input", "prompt": "Make the た-form: およぎます", "en": "swim → swam", "answer": "およいだ", "explain": "Group I: ぎ → いだ." },
+        { "type": "choice", "prompt": "Which is the た-form of はなします?", "en": "speak → spoke", "choices": ["はなった", "はなして", "はなした", "はないた"], "answer": 2, "explain": "し → した." },
+        { "type": "choice", "prompt": "Which is the た-form of きます (come)?", "en": "come → came", "choices": ["きた", "こた", "くた", "いた"], "answer": 0, "explain": "きます → きた (same as て-form きて)." }
+      ]
+    },
+    {
+      "id": "L19-G2",
+      "pattern": "V-た ことが あります",
+      "meaning": "Have done V before (experience)",
+      "explanation": "Use the た-form + ことが あります to talk about something you have experienced at some point in your life. It is not used for things done just recently or routinely: \"I ate sushi yesterday\" is simply すしを たべました. The negative is ～た ことが ありません, often with いちども (never once). Questions use ～た ことが ありますか.",
+      "examples": [
+        { "jp": "富士山に 登った ことが あります。", "kana": "ふじさんに のぼった ことが あります。", "en": "I have climbed Mt. Fuji." },
+        { "jp": "すもうを 見た ことが ありますか。", "kana": "すもうを みた ことが ありますか。", "en": "Have you ever seen sumo?" },
+        { "jp": "わたしは 一度も 旅館に 泊まった ことが ありません。", "kana": "わたしは いちども りょかんに とまった ことが ありません。", "en": "I have never once stayed at a Japanese inn." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "うまに ＿＿ ことが あります。(のります)", "en": "I have ridden a horse.", "answer": "のった", "explain": "のります → のった." },
+        { "type": "choice", "prompt": "にほんの おちゃを ＿＿ ことが ありますか。", "en": "Have you ever had Japanese tea?", "choices": ["のむ", "のんだ", "のみた", "のんで"], "answer": 1, "explain": "Experience uses the た-form: のんだ." },
+        { "type": "choice", "prompt": "いちども ゴルフを した ことが ＿＿。", "en": "I've never once played golf.", "choices": ["あります", "ありません", "いません", "します"], "answer": 1, "explain": "いちども requires a negative ending." },
+        { "type": "input", "prompt": "ほっかいどうへ ＿＿ ことが あります。(いきます)", "en": "I have been to Hokkaido.", "answer": "いった", "explain": "いきます → いった." },
+        { "type": "choice", "prompt": "きのう すしを ＿＿。", "en": "I ate sushi yesterday.", "choices": ["たべた ことが あります", "たべました", "たべる ことが あります", "たべて あります"], "answer": 1, "explain": "A specific recent event is just the past tense, not an experience." },
+        { "type": "input", "prompt": "にほんの うたを ＿＿ ことが ありますか。(うたいます)", "en": "Have you ever sung a Japanese song?", "answer": "うたった", "explain": "うたいます → うたった." }
+      ]
+    },
+    {
+      "id": "L19-G3",
+      "pattern": "V1-たり、V2-たり します",
+      "meaning": "Do things like V1 and V2 (non-exhaustive list)",
+      "explanation": "Add り to the た-form of each verb and end with します: そうじしたり、せんたくしたり します. It gives a few examples of activities without listing everything, unlike V-て、V-て, which lists actions in strict order. The tense goes on the final します (しました for the past). Don't forget the final します; ending a sentence with ～たり alone is incomplete.",
+      "examples": [
+        { "jp": "日曜日は 掃除したり、洗濯したり します。", "kana": "にちようびは そうじしたり、せんたくしたり します。", "en": "On Sundays I do things like cleaning and laundry." },
+        { "jp": "夏休みは 山に 登ったり、海で 泳いだり しました。", "kana": "なつやすみは やまに のぼったり、うみで およいだり しました。", "en": "During summer vacation I climbed mountains, swam in the sea, and so on." },
+        { "jp": "パーティーで 歌を 歌ったり、ダンスを したり しました。", "kana": "パーティーで うたを うたったり、ダンスを したり しました。", "en": "At the party we sang songs, danced and so on." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "やすみの ひは ほんを ＿＿、おんがくを きいたり します。(よみます)", "en": "On my days off I read books, listen to music and so on.", "answer": "よんだり", "explain": "よみます → よんだ → よんだり." },
+        { "type": "input", "prompt": "テニスを したり、ともだちに ＿＿ します。(あいます)", "en": "I play tennis, meet friends and so on.", "answer": "あったり", "explain": "あいます → あった → あったり." },
+        { "type": "choice", "prompt": "きのうは かいものしたり、えいがを みたり ＿＿。", "en": "Yesterday I went shopping, saw a movie and so on.", "choices": ["します", "しました", "しません", "した"], "answer": 1, "explain": "The tense is shown on the final します: しました." },
+        { "type": "choice", "prompt": "こうえんで ＿＿、しゃしんを とったり します。", "en": "In the park I walk, take photos and so on.", "choices": ["さんぽして", "さんぽしたり", "さんぽする", "さんぽしたら"], "answer": 1, "explain": "Each listed verb takes ～たり." },
+        { "type": "input", "prompt": "うちで テレビを ＿＿、ねたり します。(みます)", "en": "At home I watch TV, sleep and so on.", "answer": "みたり", "explain": "みます → みた → みたり." },
+        { "type": "choice", "prompt": "きょうとで おてらを ＿＿、おいしい ものを たべたり しました。", "en": "In Kyoto I visited temples, ate delicious food and so on.", "choices": ["みたり", "みったり", "みて", "みり"], "answer": 0, "explain": "みます is group II → みたり." }
+      ]
+    },
+    {
+      "id": "L19-G4",
+      "pattern": "い-adj（～い）→ ～く なります ／ な-adj・N → ～に なります",
+      "meaning": "To become (adj / N)",
+      "explanation": "なります describes a change of state. For い-adjectives, change the final い to く: さむい → さむく なります; いい becomes よく なります. For な-adjectives and nouns, add に: じょうずに なります, いしゃに なります. A common mistake is さむいに なります or げんきく なります. The past なりました often means \"has become\".",
+      "examples": [
+        { "jp": "だんだん 暖かく なりました。", "kana": "だんだん あたたかく なりました。", "en": "It has gradually become warm." },
+        { "jp": "練習して、日本語が 上手に なりました。", "kana": "れんしゅうして、にほんごが じょうずに なりました。", "en": "I practiced and my Japanese got better." },
+        { "jp": "もうすぐ 25歳に なります。", "kana": "もうすぐ にじゅうごさいに なります。", "en": "I'll soon turn twenty-five." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "くすりを のんで、からだの ちょうしが ＿＿ なりました。(いい)", "en": "I took medicine and my condition got better.", "answer": "よく", "explain": "いい is irregular: よく なります." },
+        { "type": "input", "prompt": "へやが ＿＿ なりました。(きれい)", "en": "The room became clean.", "answer": "きれいに", "explain": "きれい is a な-adjective (despite ending in い), so add に." },
+        { "type": "choice", "prompt": "ゆうがた ＿＿ なりました。", "en": "It got dark in the evening.", "choices": ["くらいに", "くらく", "くらいく", "くらくて"], "answer": 1, "explain": "い-adjective: くらい → くらく なります." },
+        { "type": "choice", "prompt": "おとうとは せんせい＿＿ なりました。", "en": "My younger brother became a teacher.", "choices": ["く", "が", "に", "を"], "answer": 2, "explain": "Nouns take に before なります." },
+        { "type": "input", "prompt": "まいにち れんしゅうして、からだが ＿＿ なりました。(つよい)", "en": "I practiced every day and my body became strong.", "answer": "つよく", "explain": "つよい → つよく." },
+        { "type": "choice", "prompt": "ねつが さがって、＿＿ なりました。", "en": "My fever went down and I got well.", "choices": ["げんきく", "げんきに", "げんきで", "げんき"], "answer": 1, "explain": "げんき is a な-adjective, so げんきに なります." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "登", "meaning": "climb", "on": ["トウ", "ト"], "kun": ["のぼ"], "words": [
+      { "word": "登ります", "kana": "のぼります", "en": "to climb" },
+      { "word": "登山", "kana": "とざん", "en": "mountain climbing" }
+    ] },
+    { "char": "泊", "meaning": "stay overnight", "on": ["ハク"], "kun": ["と"], "words": [
+      { "word": "泊まります", "kana": "とまります", "en": "to stay (overnight)" },
+      { "word": "一泊", "kana": "いっぱく", "en": "one night's stay" }
+    ] },
+    { "char": "強", "meaning": "strong", "on": ["キョウ"], "kun": ["つよ"], "words": [
+      { "word": "強い", "kana": "つよい", "en": "strong" },
+      { "word": "勉強", "kana": "べんきょう", "en": "study" }
+    ] },
+    { "char": "弱", "meaning": "weak", "on": ["ジャク"], "kun": ["よわ"], "words": [
+      { "word": "弱い", "kana": "よわい", "en": "weak" },
+      { "word": "弱点", "kana": "じゃくてん", "en": "weak point" }
+    ] },
+    { "char": "練", "meaning": "practice, train", "on": ["レン"], "kun": ["ね"], "words": [
+      { "word": "練習", "kana": "れんしゅう", "en": "practice" },
+      { "word": "練習します", "kana": "れんしゅうします", "en": "to practice" }
+    ] },
+    { "char": "習", "meaning": "learn", "on": ["シュウ"], "kun": ["なら"], "words": [
+      { "word": "習います", "kana": "ならいます", "en": "to learn" },
+      { "word": "練習", "kana": "れんしゅう", "en": "practice" }
+    ] }
+  ]
+}

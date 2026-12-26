@@ -1,0 +1,174 @@
+{
+  "lesson": 35,
+  "title": "Conditions and Recommendations",
+  "vocab": [
+    { "id": "L35-V001", "kana": "さきます", "kanji": "咲きます", "en": "bloom", "pos": "verb1", "note": "はなが さきます" },
+    { "id": "L35-V002", "kana": "かわります", "kanji": "変わります", "en": "change (intransitive)", "pos": "verb1", "note": "いろが かわります. Transitive partner: かえます." },
+    { "id": "L35-V003", "kana": "こまります", "kanji": "困ります", "en": "be in trouble, have a problem", "pos": "verb1" },
+    { "id": "L35-V004", "kana": "ちょうじょう", "kanji": "頂上", "en": "summit, top (of a mountain)", "pos": "noun" },
+    { "id": "L35-V005", "cue": "でんわが ～", "kana": "かかります", "en": "come in (phone call)", "pos": "verb1", "note": "でんわが かかります. In Book I, かかります was \"take (time, money)\"." },
+    { "id": "L35-V006", "kana": "なかよくします", "kanji": "仲よくします", "en": "get along well, be friends", "pos": "verb3" },
+    { "id": "L35-V007", "kana": "らく", "kanji": "楽", "en": "comfortable, easy", "pos": "na-adj" },
+    { "id": "L35-V008", "kana": "ただしい", "kanji": "正しい", "en": "correct, right", "pos": "i-adj" },
+    { "id": "L35-V009", "kana": "めずらしい", "kanji": "珍しい", "en": "rare, unusual", "pos": "i-adj" },
+    { "id": "L35-V010", "kana": "むこう", "kanji": "向こう", "en": "over there, the other side", "pos": "noun" },
+    { "id": "L35-V011", "kana": "しま", "kanji": "島", "en": "island", "pos": "noun" },
+    { "id": "L35-V012", "kana": "むら", "kanji": "村", "en": "village", "pos": "noun" },
+    { "id": "L35-V013", "kana": "ふなびん", "kanji": "船便", "en": "sea mail", "pos": "noun" },
+    { "id": "L35-V014", "kana": "きんじょ", "kanji": "近所", "en": "neighborhood", "pos": "noun" },
+    { "id": "L35-V015", "kana": "おくじょう", "kanji": "屋上", "en": "rooftop", "pos": "noun" },
+    { "id": "L35-V016", "kana": "かいがい", "kanji": "海外", "en": "overseas", "pos": "noun" },
+    { "id": "L35-V017", "kana": "かいがん", "kanji": "海岸", "en": "coast, seashore", "pos": "noun" },
+    { "id": "L35-V018", "kana": "やまのぼり", "kanji": "山登り", "en": "mountain climbing", "pos": "noun" },
+    { "id": "L35-V019", "kana": "ハイキング", "en": "hiking", "pos": "noun" },
+    { "id": "L35-V020", "kana": "スキーじょう", "kanji": "スキー場", "en": "ski resort", "pos": "noun" },
+    { "id": "L35-V021", "kana": "やこうバス", "kanji": "夜行バス", "en": "overnight bus", "pos": "noun" },
+    { "id": "L35-V022", "kana": "きかい", "kanji": "機会", "en": "opportunity, chance", "pos": "noun", "note": "Same sound as きかい (機械, machine)." },
+    { "id": "L35-V023", "kana": "きょか", "kanji": "許可", "en": "permission", "pos": "noun" },
+    { "id": "L35-V024", "kana": "まる", "kanji": "丸", "en": "circle", "pos": "noun", "note": "まるを つけます = circle (an answer)" },
+    { "id": "L35-V025", "kana": "そうさ", "kanji": "操作", "en": "operation (of a machine)", "pos": "noun" },
+    { "id": "L35-V026", "kana": "ほうほう", "kanji": "方法", "en": "method, way", "pos": "noun" },
+    { "id": "L35-V027", "kana": "せつび", "kanji": "設備", "en": "facilities, equipment", "pos": "noun" },
+    { "id": "L35-V028", "kana": "カーテン", "en": "curtain", "pos": "noun" },
+    { "id": "L35-V029", "kana": "ひも", "en": "string, cord", "pos": "noun" },
+    { "id": "L35-V030", "kana": "ふた", "en": "lid, cover", "pos": "noun" },
+    { "id": "L35-V031", "kana": "は", "kanji": "葉", "en": "leaf", "pos": "noun", "note": "Same sound as は (歯, tooth)." },
+    { "id": "L35-V032", "kana": "きょく", "kanji": "曲", "en": "piece of music, song", "pos": "noun" },
+    { "id": "L35-V033", "kana": "たのしみ", "kanji": "楽しみ", "en": "pleasure, something to look forward to", "pos": "noun" },
+    { "id": "L35-V034", "kana": "ことわざ", "en": "proverb", "pos": "noun" },
+    { "id": "L35-V035", "kana": "もっと", "en": "more", "pos": "adverb" },
+    { "id": "L35-V036", "kana": "はじめに", "kanji": "初めに", "en": "first, to begin with", "pos": "adverb" }
+  ],
+  "grammar": [
+    {
+      "id": "L35-G1",
+      "pattern": "Conditional form (ば-form)",
+      "meaning": "the \"if\" form of verbs, adjectives and nouns",
+      "explanation": "Group I: change the い-row sound before ます to the え-row and add ば (いきます → いけば). Group II: replace ます with れば (たべます → たべれば). Group III: します → すれば, きます → くれば. い-adjectives change い to ければ (たかい → たかければ; いい → よければ), and ない likewise becomes なければ (いかない → いかなければ). な-adjectives and nouns simply add なら (ひまなら, あめなら).",
+      "examples": [
+        { "jp": "春になれば、桜が咲きます。", "kana": "はるに なれば、さくらが さきます。", "en": "When spring comes, the cherry blossoms bloom." },
+        { "jp": "安ければ、買います。", "kana": "やすければ、かいます。", "en": "If it's cheap, I'll buy it." },
+        { "jp": "雨なら、ハイキングは中止です。", "kana": "あめなら、ハイキングは ちゅうしです。", "en": "If it rains, the hike is canceled." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "Make the ば-form: よみます → ＿＿", "en": "if (you) read", "answer": "よめば", "explain": "Group I: み → め + ば." },
+        { "type": "input", "prompt": "Make the ば-form: ひろいます → ＿＿", "en": "if (you) pick it up", "answer": "ひろえば", "explain": "Group I: い → え + ば." },
+        { "type": "input", "prompt": "Make the ば-form: しらべます → ＿＿", "en": "if (you) look it up", "answer": "しらべれば", "explain": "Group II: replace ます with れば." },
+        { "type": "input", "prompt": "Make the ば-form: します → ＿＿", "en": "if (you) do", "answer": "すれば", "explain": "します is irregular: すれば." },
+        { "type": "input", "prompt": "Make the ば-form: めずらしい → ＿＿", "en": "if it's rare", "answer": "めずらしければ", "explain": "い-adjectives: い → ければ." },
+        { "type": "input", "prompt": "Make the ば-form: いそがない → ＿＿", "en": "if (you) don't hurry", "answer": "いそがなければ", "explain": "ない → なければ." },
+        { "type": "choice", "prompt": "てんきが いい → てんきが ＿＿", "en": "if the weather is good", "choices": ["いければ", "いいければ", "よければ"], "answer": 2, "explain": "いい is irregular and conjugates from よい: よければ." },
+        { "type": "choice", "prompt": "ひまです → ＿＿", "en": "if (you're) free", "choices": ["ひまなら", "ひまければ", "ひまれば"], "answer": 0, "explain": "な-adjectives add なら to the stem." }
+      ]
+    },
+    {
+      "id": "L35-G2",
+      "pattern": "～ば／～なければ、～",
+      "meaning": "if (the condition is met), then…",
+      "explanation": "～ば states the condition needed for a result: ボタンを おせば、ふたが あきます. If the condition is an action and both halves have the same subject, the second half can't be a request, wish, invitation or command; use たら there: えきに ついたら、でんわして ください. That limit disappears if the condition is a state (やすければ、かって ください) or the subjects differ. Compared with と, which describes automatic or habitual results and never allows requests, ～ば focuses on what is required.",
+      "examples": [
+        { "jp": "許可をもらえば、ここで写真が撮れます。", "kana": "きょかを もらえば、ここで しゃしんが とれます。", "en": "If you get permission, you can take photos here." },
+        { "jp": "急がなければ、バスに間に合いませんよ。", "kana": "いそがなければ、バスに まにあいませんよ。", "en": "If you don't hurry, you won't be in time for the bus." },
+        { "jp": "都合がよければ、いっしょに行きませんか。", "kana": "つごうが よければ、いっしょに いきませんか。", "en": "If it's convenient for you, would you like to go together?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この ひもを ＿＿、カーテンが あきます。", "en": "If you pull this cord, the curtain opens.", "choices": ["ひけば", "ひくば", "ひければ"], "answer": 0, "explain": "ひきます is group I: き → け + ば." },
+        { "type": "choice", "prompt": "くうこうに ＿＿、でんわして ください。", "en": "Please call me when you arrive at the airport.", "choices": ["つけば", "つくと", "ついたら"], "answer": 2, "explain": "The condition is an action and a request follows, so only たら works." },
+        { "type": "choice", "prompt": "めがねを ＿＿、じが よめません。", "en": "If I don't put on my glasses, I can't read the letters.", "choices": ["かけば", "かけなければ", "かければ"], "answer": 1, "explain": "The result is negative, so the condition is \"if I don't\": かけなければ." },
+        { "type": "choice", "prompt": "＿＿、もう すこし やすく して ください。", "en": "If it's possible, please make it a little cheaper.", "choices": ["できれば", "できば", "できるば"], "answer": 0, "explain": "できます is group II: できれば. It is a state, so a request can follow." },
+        { "type": "input", "prompt": "ふねに ＿＿、しままで さんじゅっぷんで いけます。（のります）", "en": "If you take the boat, you can get to the island in thirty minutes.", "answer": "のれば", "explain": "Group I: り → れ + ば." },
+        { "type": "input", "prompt": "あした てんきが ＿＿、やまのぼりに いきます。（いいです）", "en": "If the weather is good tomorrow, I'll go mountain climbing.", "answer": "よければ", "explain": "いい → よければ." }
+      ]
+    },
+    {
+      "id": "L35-G3",
+      "pattern": "question word ＋ V-ば いいですか",
+      "meaning": "what/how/when should I…?",
+      "explanation": "Use this to ask for instructions or advice about the right thing to do: どう すれば いいですか (What should I do?). It is very close to ～たら いいですか from Lesson 26, and the two can usually be swapped. Answer with ～て ください, or with ～ば いいです (\"all you need to do is…\"). Remember that the question needs a question word; without one, say ～ても いいですか to ask permission.",
+      "examples": [
+        { "jp": "財布を拾ったんですが、どうすればいいですか。", "kana": "さいふを ひろったんですが、どう すれば いいですか。", "en": "I've picked up a wallet. What should I do?" },
+        { "jp": "本を借りたいんですが、だれに言えばいいですか。", "kana": "ほんを かりたいんですが、だれに いえば いいですか。", "en": "I'd like to borrow a book. Who should I speak to?" },
+        { "jp": "何時までに来ればいいですか。", "kana": "なんじまでに くれば いいですか。", "en": "By what time should I come?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "みちが わからないんですが、だれに ＿＿ いいですか。", "en": "I don't know the way. Who should I ask?", "choices": ["きいて", "きけば", "きくば"], "answer": 1, "explain": "ききます → きけば; the question asks for advice." },
+        { "type": "choice", "prompt": "きかいの そうさが わかりません。＿＿ すれば いいですか。", "en": "I don't know how to operate the machine. What should I do?", "choices": ["どう", "どこ", "どの"], "answer": 0, "explain": "どう すれば いいですか is the set phrase for \"What should I do?\"" },
+        { "type": "choice", "prompt": "おんせんへ いきたいんですが、どこで バスに ＿＿ いいですか。", "en": "I want to go to a hot spring. Where should I get on the bus?", "choices": ["のりば", "のるば", "のれば"], "answer": 2, "explain": "のります is group I: り → れ + ば." },
+        { "type": "choice", "prompt": "この しょるいは いつまでに ＿＿ いいですか。", "en": "By when should I hand in this document?", "choices": ["だすれば", "だせば", "だしれば"], "answer": 1, "explain": "だします is group I: し → せ + ば." },
+        { "type": "input", "prompt": "ゆうびんきょくへ いきたいんですが、どこで ＿＿ いいですか。（おります, get off）", "en": "I want to go to the post office. Where should I get off?", "answer": "おりれば", "explain": "おります (get off) is group II, so おりれば." },
+        { "type": "input", "prompt": "あした なんじに ＿＿ いいですか。（きます, come）", "en": "What time should I come tomorrow?", "answer": "くれば", "explain": "きます (come) is irregular: くれば." }
+      ]
+    },
+    {
+      "id": "L35-G4",
+      "pattern": "N なら、～",
+      "meaning": "if it's N you're talking about, …",
+      "explanation": "Besides being the ば-form of nouns, なら picks up a topic someone has just raised and gives advice or information about it. If someone says they want to visit a hot spring, you can answer おんせんなら、はこねが いいですよ. Add なら directly to the noun, without だ or の. Don't use と or ば for this kind of recommendation.",
+      "examples": [
+        { "jp": "温泉に行きたいんですが。温泉なら、箱根がいいですよ。", "kana": "おんせんに いきたいんですが。おんせんなら、はこねが いいですよ。", "en": "I'd like to go to a hot spring. — If it's hot springs you want, Hakone is good." },
+        { "jp": "パソコンなら、駅前の店が安いです。", "kana": "パソコンなら、えきまえの みせが やすいです。", "en": "If you're after a computer, the shop in front of the station is cheap." },
+        { "jp": "木村さんなら、屋上にいますよ。", "kana": "きむらさんなら、おくじょうに いますよ。", "en": "If you're looking for Kimura, they're on the rooftop." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "スキーに いきたいんですが。…スキー＿＿、ほっかいどうが いいですよ。", "en": "I'd like to go skiing. — If it's skiing, Hokkaido is good.", "choices": ["なら", "と", "ければ"], "answer": 0, "explain": "なら takes up the topic and gives a recommendation." },
+        { "type": "choice", "prompt": "カメラを かいたいんですが。…カメラ＿＿、あの みせが いいですよ。", "en": "I want to buy a camera. — If it's a camera you want, that shop is good.", "choices": ["だなら", "のなら", "なら"], "answer": 2, "explain": "なら attaches directly to the noun, without だ." },
+        { "type": "choice", "prompt": "リーさんは どこですか。…＿＿、しょくどうに いますよ。", "en": "Where is Lee? — If it's Lee you're looking for, they're in the cafeteria.", "choices": ["リーさんと", "リーさんなら", "リーさんを"], "answer": 1, "explain": "Pick up the person just mentioned with なら." },
+        { "type": "choice", "prompt": "しずかな うみへ いきたいんですが。…＿＿なら、この しまが いいですよ。", "en": "I want to go to a quiet beach. — For a quiet sea, this island is good.", "choices": ["しずかな うみ", "しずかな うみだ", "しずかな うみの"], "answer": 0, "explain": "A noun phrase goes directly before なら." },
+        { "type": "input", "prompt": "さくらを みたいんですが。…さくら＿＿、うえのこうえんが いいですよ。", "en": "I'd like to see cherry blossoms. — For cherry blossoms, Ueno Park is good.", "answer": "なら", "explain": "Noun + なら recommends something about the topic." },
+        { "type": "input", "prompt": "やすい ホテルを しりませんか。…ホテル＿＿、えきの ちかくに いい ところが ありますよ。", "en": "Do you know a cheap hotel? — If it's a hotel you need, there's a good place near the station.", "answer": "なら", "explain": "なら picks up the topic ホテル." }
+      ]
+    },
+    {
+      "id": "L35-G5",
+      "pattern": "～ば ～ほど、～",
+      "meaning": "the more…, the more…",
+      "explanation": "Say the same word twice: first in the ば-form, then in the dictionary form + ほど. Verbs: きけば きくほど; い-adjectives: やすければ やすいほど; な-adjectives: べんりなら べんりなほど (keep な before ほど). The second half shows the result that changes in proportion, often with ～く／に なります. Both parts must be the same word, so don't mix two different ones.",
+      "examples": [
+        { "jp": "この曲は聞けば聞くほど好きになります。", "kana": "この きょくは きけば きくほど すきに なります。", "en": "The more I listen to this piece, the more I like it." },
+        { "jp": "駅に近ければ近いほど、家賃は高いです。", "kana": "えきに ちかければ ちかいほど、やちんは たかいです。", "en": "The closer it is to the station, the higher the rent." },
+        { "jp": "操作は簡単なら簡単なほどいいです。", "kana": "そうさは かんたんなら かんたんなほど いいです。", "en": "The simpler it is to operate, the better." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "にほんごは べんきょうすれば ＿＿ほど おもしろく なります。", "en": "The more you study Japanese, the more interesting it gets.", "choices": ["べんきょうして", "べんきょうした", "べんきょうする"], "answer": 2, "explain": "Use the dictionary form before ほど." },
+        { "type": "choice", "prompt": "りょこうの にもつは ＿＿ かるいほど いいです。", "en": "The lighter your travel luggage, the better.", "choices": ["かるければ", "かるいば", "かるくれば"], "answer": 0, "explain": "い-adjectives: かるい → かるければ." },
+        { "type": "choice", "prompt": "まちは にぎやかなら ＿＿ほど たのしいです。", "en": "The livelier a town is, the more fun it is.", "choices": ["にぎやかだ", "にぎやかな", "にぎやかに"], "answer": 1, "explain": "な-adjectives keep な before ほど." },
+        { "type": "choice", "prompt": "かんがえれば かんがえる＿＿ わからなく なります。", "en": "The more I think about it, the less I understand.", "choices": ["ほど", "だけに", "しか"], "answer": 0, "explain": "The pattern is ～ば ～ほど." },
+        { "type": "input", "prompt": "れんしゅうは おおければ ＿＿ほど いいです。", "en": "The more practice, the better.", "answer": "おおい", "explain": "Repeat the adjective in its dictionary form: おおい." },
+        { "type": "input", "prompt": "この ほんは ＿＿ よむほど おもしろいです。（よみます）", "en": "The more I read this book, the more interesting it is.", "answer": "よめば", "explain": "The first part is the ば-form: よめば." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "咲", "meaning": "bloom", "on": [], "kun": ["さく"], "words": [
+      { "word": "咲く", "kana": "さく", "en": "to bloom" },
+      { "word": "遅咲き", "kana": "おそざき", "en": "late-blooming" }
+    ] },
+    { "char": "困", "meaning": "be in trouble", "on": ["コン"], "kun": ["こまる"], "words": [
+      { "word": "困る", "kana": "こまる", "en": "to be in trouble" },
+      { "word": "困難", "kana": "こんなん", "en": "difficulty" }
+    ] },
+    { "char": "拾", "meaning": "pick up", "on": ["シュウ", "ジュウ"], "kun": ["ひろう"], "words": [
+      { "word": "拾う", "kana": "ひろう", "en": "to pick up" },
+      { "word": "拾い物", "kana": "ひろいもの", "en": "something found; a bargain" }
+    ] },
+    { "char": "島", "meaning": "island", "on": ["トウ"], "kun": ["しま"], "words": [
+      { "word": "島", "kana": "しま", "en": "island" },
+      { "word": "半島", "kana": "はんとう", "en": "peninsula" },
+      { "word": "広島", "kana": "ひろしま", "en": "Hiroshima" }
+    ] },
+    { "char": "村", "meaning": "village", "on": ["ソン"], "kun": ["むら"], "words": [
+      { "word": "村", "kana": "むら", "en": "village" },
+      { "word": "村長", "kana": "そんちょう", "en": "village mayor" }
+    ] },
+    { "char": "海", "meaning": "sea", "on": ["カイ"], "kun": ["うみ"], "words": [
+      { "word": "海", "kana": "うみ", "en": "sea" },
+      { "word": "海外", "kana": "かいがい", "en": "overseas" },
+      { "word": "海岸", "kana": "かいがん", "en": "coast, seashore" }
+    ] },
+    { "char": "近", "meaning": "near", "on": ["キン"], "kun": ["ちかい"], "words": [
+      { "word": "近い", "kana": "ちかい", "en": "near" },
+      { "word": "近所", "kana": "きんじょ", "en": "neighborhood" },
+      { "word": "最近", "kana": "さいきん", "en": "recently" }
+    ] }
+  ]
+}

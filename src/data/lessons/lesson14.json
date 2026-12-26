@@ -1,0 +1,177 @@
+{
+  "lesson": 14,
+  "title": "The て-form and requests",
+  "vocab": [
+    { "id": "L14-V001", "kana": "つけます", "en": "turn on (a light, AC)", "pos": "verb2" },
+    { "id": "L14-V002", "kana": "けします", "kanji": "消します", "en": "turn off; erase", "pos": "verb1" },
+    { "id": "L14-V003", "kana": "あけます", "kanji": "開けます", "en": "open", "pos": "verb2" },
+    { "id": "L14-V004", "kana": "しめます", "kanji": "閉めます", "en": "close, shut", "pos": "verb2" },
+    { "id": "L14-V005", "kana": "いそぎます", "kanji": "急ぎます", "en": "hurry", "pos": "verb1" },
+    { "id": "L14-V006", "kana": "まちます", "kanji": "待ちます", "en": "wait", "pos": "verb1" },
+    { "id": "L14-V007", "kana": "もちます", "kanji": "持ちます", "en": "hold, carry", "pos": "verb1" },
+    { "id": "L14-V008", "kana": "とります", "kanji": "取ります", "en": "take; pass (the salt)", "pos": "verb1" },
+    { "id": "L14-V009", "kana": "てつだいます", "kanji": "手伝います", "en": "help (with a task)", "pos": "verb1" },
+    { "id": "L14-V010", "kana": "よびます", "kanji": "呼びます", "en": "call (a taxi, a person)", "pos": "verb1" },
+    { "id": "L14-V011", "kana": "はなします", "kanji": "話します", "en": "speak, talk", "pos": "verb1" },
+    { "id": "L14-V012", "kana": "つかいます", "kanji": "使います", "en": "use", "pos": "verb1" },
+    { "id": "L14-V013", "kana": "とめます", "kanji": "止めます", "en": "stop; park (a car)", "pos": "verb2" },
+    { "id": "L14-V014", "kana": "みせます", "kanji": "見せます", "en": "show", "pos": "verb2" },
+    { "id": "L14-V015", "kana": "おしえます", "kanji": "教えます", "en": "tell (an address, a number)", "pos": "verb2", "note": "じゅうしょを おしえます" },
+    { "id": "L14-V016", "kana": "すわります", "kanji": "座ります", "en": "sit down", "pos": "verb1" },
+    { "id": "L14-V017", "kana": "たちます", "kanji": "立ちます", "en": "stand up", "pos": "verb1" },
+    { "id": "L14-V018", "kana": "ふります", "kanji": "降ります", "en": "fall (rain, snow)", "pos": "verb1", "note": "あめが ふります" },
+    { "id": "L14-V019", "kana": "コピーします", "en": "copy", "pos": "verb3" },
+    { "id": "L14-V020", "kana": "まがります", "kanji": "曲がります", "en": "turn (right/left)", "pos": "verb1", "note": "みぎへ まがります" },
+    { "id": "L14-V021", "kana": "でんき", "kanji": "電気", "en": "light; electricity", "pos": "noun" },
+    { "id": "L14-V022", "kana": "エアコン", "en": "air conditioner", "pos": "noun" },
+    { "id": "L14-V023", "kana": "パスポート", "en": "passport", "pos": "noun" },
+    { "id": "L14-V024", "kana": "なまえ", "kanji": "名前", "en": "name", "pos": "noun" },
+    { "id": "L14-V025", "kana": "じゅうしょ", "kanji": "住所", "en": "address", "pos": "noun" },
+    { "id": "L14-V026", "kana": "ちず", "kanji": "地図", "en": "map", "pos": "noun" },
+    { "id": "L14-V027", "kana": "しお", "kanji": "塩", "en": "salt", "pos": "noun" },
+    { "id": "L14-V028", "kana": "さとう", "kanji": "砂糖", "en": "sugar", "pos": "noun" },
+    { "id": "L14-V029", "kana": "もんだい", "kanji": "問題", "en": "question, problem", "pos": "noun" },
+    { "id": "L14-V030", "kana": "こたえ", "kanji": "答え", "en": "answer", "pos": "noun" },
+    { "id": "L14-V031", "kana": "よみかた", "kanji": "読み方", "en": "way of reading", "pos": "noun" },
+    { "id": "L14-V032", "kana": "～かた", "kanji": "～方", "en": "how to ～, way of ～ing", "pos": "other", "note": "ます-stem + かた" },
+    { "id": "L14-V033", "kana": "まっすぐ", "en": "straight", "pos": "adverb" },
+    { "id": "L14-V034", "kana": "ゆっくり", "en": "slowly, leisurely", "pos": "adverb" },
+    { "id": "L14-V035", "kana": "すぐ", "en": "immediately, right away", "pos": "adverb" },
+    { "id": "L14-V036", "kana": "また", "en": "again", "pos": "adverb" },
+    { "id": "L14-V037", "kana": "あとで", "en": "later", "pos": "adverb" },
+    { "id": "L14-V038", "kana": "もう すこし", "kanji": "もう少し", "en": "a little more", "pos": "adverb" },
+    { "id": "L14-V039", "kana": "みぎ", "kanji": "右", "en": "right (side)", "pos": "noun" },
+    { "id": "L14-V040", "kana": "ひだり", "kanji": "左", "en": "left (side)", "pos": "noun" },
+    { "id": "L14-V041", "kana": "しんごう", "kanji": "信号", "en": "traffic light", "pos": "noun" },
+    { "id": "L14-V042", "kana": "にもつ", "kanji": "荷物", "en": "luggage, baggage", "pos": "noun" }
+  ],
+  "grammar": [
+    {
+      "id": "L14-G1",
+      "pattern": "Verb groups and the て-form",
+      "meaning": "How to make the て-form of any verb.",
+      "explanation": "Group I verbs have an い-row sound before ます (かきます, のみます); Group II verbs mostly have an え-row sound (たべます, みせます) plus some い-row verbs such as みます, います, おきます, かります, あびます; Group III is します and きます. Group I rules: い・ち・り → って (かいます → かって, まちます → まって, とります → とって); み・び・に → んで (のみます → のんで, よびます → よんで, しにます → しんで); き → いて (かきます → かいて); ぎ → いで (いそぎます → いそいで); し → して (はなします → はなして). The one exception is いきます → いって. Group II: drop ます and add て (たべます → たべて); Group III: します → して, きます → きて. Careful: かえります, はいります and きります look like Group II but are Group I (かえって, はいって).",
+      "examples": [
+        { "jp": "ちょっと 待って ください。", "kana": "ちょっと まって ください。", "en": "Please wait a moment." },
+        { "jp": "窓を 開けて ください。", "kana": "まどを あけて ください。", "en": "Please open the window." },
+        { "jp": "今 手紙を 書いて います。", "kana": "いま てがみを かいて います。", "en": "I'm writing a letter now." }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "Make the て-form: かきます → ＿＿", "en": "write", "answer": "かいて", "explain": "き → いて." },
+        { "type": "input", "prompt": "Make the て-form: よびます → ＿＿", "en": "call", "answer": "よんで", "explain": "び → んで." },
+        { "type": "input", "prompt": "Make the て-form: まちます → ＿＿", "en": "wait", "answer": "まって", "explain": "ち → って." },
+        { "type": "input", "prompt": "Make the て-form: いそぎます → ＿＿", "en": "hurry", "answer": "いそいで", "explain": "ぎ → いで." },
+        { "type": "input", "prompt": "Make the て-form: はなします → ＿＿", "en": "speak", "answer": "はなして", "explain": "し → して." },
+        { "type": "input", "prompt": "Make the て-form: いきます → ＿＿", "en": "go", "answer": "いって", "explain": "いきます is the exception: いって, not いいて." },
+        { "type": "choice", "prompt": "＿＿ is a Group II verb.", "en": "Which one is a Group II verb?", "choices": ["かえります", "みせます", "はいります", "すわります"], "answer": 1, "explain": "みせます has え before ます; the others are Group I." },
+        { "type": "choice", "prompt": "来ます → ＿＿", "en": "come (て-form)", "choices": ["こて", "きて", "きって"], "answer": 1, "explain": "Group III: きます → きて." }
+      ]
+    },
+    {
+      "id": "L14-G2",
+      "pattern": "V-て ください",
+      "meaning": "'Please do ～' (polite request or instruction).",
+      "explanation": "Add ください to the て-form to ask someone to do something: まって ください (please wait). It is polite, but it is still a direct request, so to soften it add すみませんが in front. It is also used for instructions and invitations (どうぞ すわって ください). The most common mistake is attaching ください to the ます-form; always use the て-form.",
+      "examples": [
+        { "jp": "すみませんが、塩を 取って ください。", "kana": "すみませんが、しおを とって ください。", "en": "Excuse me, could you pass the salt, please?" },
+        { "jp": "もう 少し ゆっくり 話して ください。", "kana": "もう すこし ゆっくり はなして ください。", "en": "Please speak a little more slowly." },
+        { "jp": "ここに 住所と 名前を 書いて ください。", "kana": "ここに じゅうしょと なまえを かいて ください。", "en": "Please write your address and name here." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "すみませんが、ドアを ＿＿ ください。", "en": "Excuse me, please open the door.", "choices": ["あけて", "あいて", "あけって"], "answer": 0, "explain": "Group II: あけます → あけて." },
+        { "type": "choice", "prompt": "ちょっと ＿＿ ください。", "en": "Please wait a moment.", "choices": ["まちて", "まって", "まんで"], "answer": 1, "explain": "ち → って: まって." },
+        { "type": "choice", "prompt": "どうぞ ここに ＿＿ ください。", "en": "Please have a seat here.", "choices": ["すわりて", "すわんで", "すわって"], "answer": 2, "explain": "り → って: すわって." },
+        { "type": "choice", "prompt": "つぎの しんごうを みぎへ ＿＿ ください。", "en": "Please turn right at the next traffic light.", "choices": ["まがいて", "まがって", "まがんで"], "answer": 1, "explain": "まがります is Group I: り → って." },
+        { "type": "input", "prompt": "でんきを ＿＿ ください。（けします）", "en": "Please turn off the light.", "answer": "けして", "explain": "し → して." },
+        { "type": "input", "prompt": "この かんじの よみかたを ＿＿ ください。（おしえます）", "en": "Please tell me how to read this kanji.", "answer": "おしえて", "explain": "Group II: drop ます, add て." }
+      ]
+    },
+    {
+      "id": "L14-G3",
+      "pattern": "V-て います（action in progress）",
+      "meaning": "'Be doing ～' right now.",
+      "explanation": "て-form + います shows an action that is in progress: いま ごはんを たべて います (I'm eating now). The negative is ～て いません and the question ～て いますか. Don't use the plain ます-form for 'right now' when you mean an ongoing action. In casual speech the い is often dropped, but keep it in polite speech.",
+      "examples": [
+        { "jp": "今 雨が 降って います。", "kana": "いま あめが ふって います。", "en": "It's raining now." },
+        { "jp": "ミラーさんは 今 電話を かけて います。", "kana": "ミラーさんは いま でんわを かけて います。", "en": "Mr. Miller is on the phone right now." },
+        { "jp": "何を して いますか。…新聞を 読んで います。", "kana": "なにを して いますか。しんぶんを よんで います。", "en": "What are you doing? — I'm reading the newspaper." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "A：いま なにを して いますか。 B：てがみを ＿＿ います。", "en": "What are you doing now? — I'm writing a letter.", "choices": ["かきて", "かいて", "かって"], "answer": 1, "explain": "かきます → かいて." },
+        { "type": "choice", "prompt": "いま あめが ＿＿ います。", "en": "It's raining now.", "choices": ["ふりて", "ふんで", "ふって"], "answer": 2, "explain": "ふります → ふって." },
+        { "type": "choice", "prompt": "こどもたちは こうえんで ＿＿ います。", "en": "The children are playing in the park.", "choices": ["あそんで", "あそって", "あそびて"], "answer": 0, "explain": "び → んで: あそんで." },
+        { "type": "choice", "prompt": "A：たなかさんは どこですか。 B：ロビーで ＿＿。", "en": "Where is Mr. Tanaka? — He's waiting in the lobby.", "choices": ["まちます", "まって います", "まちて います"], "answer": 1, "explain": "Ongoing action: て-form + います." },
+        { "type": "input", "prompt": "いま おんがくを ＿＿ います。（ききます）", "en": "I'm listening to music now.", "answer": "きいて", "explain": "き → いて." },
+        { "type": "input", "prompt": "いま しりょうを ＿＿ います。（コピーします）", "en": "I'm copying the documents now.", "answer": "コピーして", "accepted": ["こぴーして"], "explain": "Group III: します → して." }
+      ]
+    },
+    {
+      "id": "L14-G4",
+      "pattern": "V-ましょうか",
+      "meaning": "'Shall I ～?' — offering to do something for someone.",
+      "explanation": "Change ます to ましょうか to offer help: にもつを もちましょうか (Shall I carry your bag?). Accept with ええ、おねがいします, or decline politely with いいえ、けっこうです. Don't confuse it with ～ませんか, which invites the listener to do something together, or ～てください, which asks the listener to do it.",
+      "examples": [
+        { "jp": "荷物を 持ちましょうか。…すみません。お願いします。", "kana": "にもつを もちましょうか。すみません。おねがいします。", "en": "Shall I carry your bags? — Thank you, please." },
+        { "jp": "タクシーを 呼びましょうか。…いいえ、けっこうです。", "kana": "タクシーを よびましょうか。いいえ、けっこうです。", "en": "Shall I call a taxi? — No, thank you." },
+        { "jp": "暑いですね。窓を 開けましょうか。", "kana": "あついですね。まどを あけましょうか。", "en": "It's hot, isn't it? Shall I open the window?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "にもつが おおいですね。ひとつ ＿＿。", "en": "You have a lot of bags. Shall I carry one?", "choices": ["もちましょうか", "もちませんか", "もって ください"], "answer": 0, "explain": "～ましょうか offers to do something." },
+        { "type": "choice", "prompt": "A：かさを かしましょうか。 B：＿＿。", "en": "Shall I lend you an umbrella? — Yes, please.", "choices": ["はい、かしましょう", "ええ、おねがいします", "いいえ、かしません"], "answer": 1, "explain": "Accept an offer with ええ、おねがいします." },
+        { "type": "choice", "prompt": "さむいですね。エアコンを ＿＿。", "en": "It's cold. Shall I turn on the heater/AC?", "choices": ["つけて ください", "つけませんでした", "つけましょうか"], "answer": 2, "explain": "Offering: ～ましょうか." },
+        { "type": "choice", "prompt": "A：ちずを かきましょうか。 B：いいえ、＿＿。", "en": "Shall I draw you a map? — No, that's all right.", "choices": ["おねがいします", "けっこうです", "すみません"], "answer": 1, "explain": "Decline an offer politely with けっこうです." },
+        { "type": "input", "prompt": "タクシーを ＿＿か。（よびます）", "en": "Shall I call a taxi?", "answer": "よびましょう", "explain": "よびます → よびましょうか." },
+        { "type": "input", "prompt": "この しりょうを ＿＿か。（コピーします）", "en": "Shall I copy these documents?", "answer": "コピーしましょう", "accepted": ["こぴーしましょう"], "explain": "コピーします → コピーしましょうか." }
+      ]
+    },
+    {
+      "id": "L14-G5",
+      "pattern": "N が V（describing what you see or hear）",
+      "meaning": "が marks the subject when describing a scene or natural phenomenon as it is.",
+      "explanation": "When you report something you notice happening — rain falling, a bus arriving, children playing — the subject takes が, not は. You are simply describing the scene, not talking about a topic. Saying あめは ふって います sounds like you are contrasting rain with something else. So: あ、ゆきが ふって います.",
+      "examples": [
+        { "jp": "あ、雪が 降って いますね。", "kana": "あ、ゆきが ふって いますね。", "en": "Oh, it's snowing." },
+        { "jp": "外で 子どもが 遊んで います。", "kana": "そとで こどもが あそんで います。", "en": "Children are playing outside." },
+        { "jp": "あ、バスが 来ましたよ。", "kana": "あ、バスが きましたよ。", "en": "Oh, the bus has come." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "あ、あめ＿＿ ふって いますね。", "en": "Oh, it's raining.", "choices": ["は", "が", "を"], "answer": 1, "explain": "Describing a natural phenomenon: が." },
+        { "type": "choice", "prompt": "そとで こども＿＿ あそんで います。", "en": "Children are playing outside.", "choices": ["を", "が", "に"], "answer": 1, "explain": "Describing a scene you see: が." },
+        { "type": "choice", "prompt": "みて ください。あそこで ひと＿＿ まって います。", "en": "Look. Someone is waiting over there.", "choices": ["が", "を", "に"], "answer": 0, "explain": "The person doing the action you observe takes が." },
+        { "type": "choice", "prompt": "あ、タクシー＿＿ きましたよ。", "en": "Oh, the taxi has come.", "choices": ["は", "を", "が"], "answer": 2, "explain": "Reporting what you just noticed: が." },
+        { "type": "input", "prompt": "あ、ゆき＿＿ ふって います。", "en": "Oh, it's snowing.", "answer": "が", "explain": "Natural phenomenon: が." },
+        { "type": "input", "prompt": "みて ください。そとで いぬ＿＿ あそんで います。", "en": "Look. A dog is playing outside.", "answer": "が", "explain": "Describing what you see: が." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "待", "meaning": "wait", "on": ["タイ"], "kun": ["まつ"], "words": [
+      { "word": "待ちます", "kana": "まちます", "en": "wait" },
+      { "word": "招待", "kana": "しょうたい", "en": "invitation" }
+    ] },
+    { "char": "持", "meaning": "hold", "on": ["ジ"], "kun": ["もつ"], "words": [
+      { "word": "持ちます", "kana": "もちます", "en": "hold, carry" },
+      { "word": "気持ち", "kana": "きもち", "en": "feeling" }
+    ] },
+    { "char": "使", "meaning": "use", "on": ["シ"], "kun": ["つかう"], "words": [
+      { "word": "使います", "kana": "つかいます", "en": "use" },
+      { "word": "使い方", "kana": "つかいかた", "en": "how to use" },
+      { "word": "大使館", "kana": "たいしかん", "en": "embassy" }
+    ] },
+    { "char": "急", "meaning": "hurry; sudden", "on": ["キュウ"], "kun": ["いそぐ"], "words": [
+      { "word": "急ぎます", "kana": "いそぎます", "en": "hurry" },
+      { "word": "急行", "kana": "きゅうこう", "en": "express (train)" },
+      { "word": "特急", "kana": "とっきゅう", "en": "limited express" }
+    ] },
+    { "char": "右", "meaning": "right", "on": ["ウ", "ユウ"], "kun": ["みぎ"], "words": [
+      { "word": "右", "kana": "みぎ", "en": "right" },
+      { "word": "右手", "kana": "みぎて", "en": "right hand" },
+      { "word": "左右", "kana": "さゆう", "en": "left and right" }
+    ] },
+    { "char": "左", "meaning": "left", "on": ["サ"], "kun": ["ひだり"], "words": [
+      { "word": "左", "kana": "ひだり", "en": "left" },
+      { "word": "左手", "kana": "ひだりて", "en": "left hand" },
+      { "word": "左右", "kana": "さゆう", "en": "left and right" }
+    ] }
+  ]
+}

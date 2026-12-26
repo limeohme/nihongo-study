@@ -1,0 +1,170 @@
+{
+  "lesson": 39,
+  "title": "Causes and Reasons",
+  "vocab": [
+    { "id": "L39-V001", "kana": "こたえます", "kanji": "答えます", "en": "answer", "pos": "verb2", "note": "しつもんに こたえます" },
+    { "id": "L39-V002", "kana": "たおれます", "kanji": "倒れます", "en": "fall over, collapse", "pos": "verb2" },
+    { "id": "L39-V003", "kana": "しにます", "kanji": "死にます", "en": "die", "pos": "verb1", "note": "なくなります is more polite for people" },
+    { "id": "L39-V004", "kana": "びっくりします", "en": "be surprised", "pos": "verb3" },
+    { "id": "L39-V005", "kana": "がっかりします", "en": "be disappointed", "pos": "verb3" },
+    { "id": "L39-V006", "kana": "あんしんします", "kanji": "安心します", "en": "be relieved", "pos": "verb3" },
+    { "id": "L39-V007", "kana": "けんかします", "en": "quarrel, fight", "pos": "verb3" },
+    { "id": "L39-V008", "kana": "りこんします", "kanji": "離婚します", "en": "divorce", "pos": "verb3" },
+    { "id": "L39-V009", "kana": "ぶつかります", "en": "bump into, collide", "pos": "verb1", "note": "くるまに ぶつかります" },
+    { "id": "L39-V010", "kana": "とおります", "kanji": "通ります", "en": "pass along", "pos": "verb1", "note": "みちを とおります" },
+    { "id": "L39-V011", "kana": "ふくざつ", "kanji": "複雑", "en": "complicated", "pos": "na-adj" },
+    { "id": "L39-V012", "kana": "じゃま", "kanji": "邪魔", "en": "in the way, a nuisance", "pos": "na-adj" },
+    { "id": "L39-V013", "kana": "きたない", "kanji": "汚い", "en": "dirty", "pos": "i-adj" },
+    { "id": "L39-V014", "kana": "うれしい", "en": "glad, happy", "pos": "i-adj" },
+    { "id": "L39-V015", "kana": "かなしい", "kanji": "悲しい", "en": "sad", "pos": "i-adj" },
+    { "id": "L39-V016", "kana": "はずかしい", "kanji": "恥ずかしい", "en": "embarrassed, ashamed", "pos": "i-adj" },
+    { "id": "L39-V017", "kana": "じしん", "kanji": "地震", "en": "earthquake", "pos": "noun" },
+    { "id": "L39-V018", "kana": "つなみ", "kanji": "津波", "en": "tsunami", "pos": "noun" },
+    { "id": "L39-V019", "kana": "かみなり", "kanji": "雷", "en": "thunder, lightning", "pos": "noun" },
+    { "id": "L39-V020", "kana": "かじ", "kanji": "火事", "en": "fire (accident)", "pos": "noun" },
+    { "id": "L39-V021", "kana": "じこ", "kanji": "事故", "en": "accident", "pos": "noun" },
+    { "id": "L39-V022", "kana": "ていでん", "kanji": "停電", "en": "power cut", "pos": "noun" },
+    { "id": "L39-V023", "kana": "あせ", "kanji": "汗", "en": "sweat", "pos": "noun", "note": "あせを かきます = to sweat" },
+    { "id": "L39-V024", "kana": "せっけん", "en": "soap", "pos": "noun" },
+    { "id": "L39-V025", "kana": "タオル", "en": "towel", "pos": "noun" },
+    { "id": "L39-V026", "kana": "おとな", "kanji": "大人", "en": "adult", "pos": "noun" },
+    { "id": "L39-V027", "kana": "おみあい", "kanji": "お見合い", "en": "arranged meeting with a marriage prospect", "pos": "noun" },
+    { "id": "L39-V028", "kana": "でんわだい", "kanji": "電話代", "en": "phone bill", "pos": "noun", "note": "～だい = charge for ～" },
+    { "id": "L39-V029", "kana": "フロント", "en": "front desk", "pos": "noun" },
+    { "id": "L39-V030", "kana": "～ごうしつ", "kanji": "～号室", "en": "room number -", "pos": "counter" },
+    { "id": "L39-V031", "kana": "トラック", "en": "truck", "pos": "noun" },
+    { "id": "L39-V032", "kana": "とちゅうで", "kanji": "途中で", "en": "on the way, in the middle", "pos": "adverb" },
+    { "id": "L39-V033", "kana": "おさきに しつれいします。", "kanji": "お先に 失礼します。", "en": "Excuse me for leaving before you.", "pos": "expression" },
+    { "id": "L39-V034", "kana": "おつかれさまでした。", "kanji": "お疲れさまでした。", "en": "Good work today. (to a coworker leaving)", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L39-G1",
+      "pattern": "V て / V なくて / い-adj くて / な-adj で、～",
+      "meaning": "because of ..., (feeling, inability or state)",
+      "explanation": "The て-form can show a cause when the second part is something you don't control: a feeling (うれしい, びっくりします, あんしんします), a potential negative (ねられません, わかりません) or a state (たいへんです). Forms: きいて, いなくて, たかくて, ふくざつで. The second part can't be a request, invitation, order or intention; use ～から for those. The cause must also come first in time.",
+      "examples": [
+        { "jp": "母の元気な声を聞いて、安心しました。", "kana": "ははの げんきな こえを きいて、あんしんしました。", "en": "I was relieved to hear my mother's cheerful voice." },
+        { "jp": "友達がパーティーに来なくて、がっかりしました。", "kana": "ともだちが パーティーに こなくて、がっかりしました。", "en": "I was disappointed that my friend didn't come to the party." },
+        { "jp": "この問題は複雑で、よくわかりません。", "kana": "この もんだいは ふくざつで、よく わかりません。", "en": "This problem is complicated, and I don't really understand it." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "じしんの ニュースを ＿＿、びっくりしました。", "en": "I was shocked to see the news of the earthquake.", "choices": ["みて", "みたり", "みながら"], "answer": 0, "explain": "The て-form gives the cause of the feeling." },
+        { "type": "choice", "prompt": "かぞくに ＿＿、さびしいです。", "en": "I'm lonely because I can't see my family.", "choices": ["あえないで", "あえなくて", "あえなく"], "answer": 1, "explain": "A negative cause takes ～なくて, not ～ないで." },
+        { "type": "choice", "prompt": "うるさいですから、テレビを ＿＿。", "en": "It's noisy, so please turn off the TV.", "choices": ["けせません", "けして こまりました", "けして ください"], "answer": 2, "explain": "A request can follow ～から; it could not follow うるさくて." },
+        { "type": "choice", "prompt": "この にもつは ＿＿、ひとりで もてません。", "en": "This luggage is heavy, and I can't carry it alone.", "choices": ["おもいで", "おもくて", "おもいくて"], "answer": 1, "explain": "い-adjectives change い to くて: おもくて." },
+        { "type": "input", "prompt": "しけんに ごうかく＿＿、うれしいです。（します）", "en": "I'm happy that I passed the exam.", "answer": "して", "explain": "The て-form of します is して." },
+        { "type": "input", "prompt": "この みちは くるまが ＿＿、あぶないです。（おおい）", "en": "This road is dangerous because there are a lot of cars.", "answer": "おおくて", "explain": "おおい → おおくて." }
+      ]
+    },
+    {
+      "id": "L39-G2",
+      "pattern": "N で、～",
+      "meaning": "because of N",
+      "explanation": "Nouns naming events or natural phenomena, such as じしん, かじ, じこ, たいふう, ゆき and びょうき, take で to show the cause of what follows. As with ～て, the second part describes a result, not a request or intention. This is the same particle で you know from means and place, so check the noun: じこで is \"because of an accident\", but でんしゃで is \"by train\".",
+      "examples": [
+        { "jp": "大雪で飛行機が飛びませんでした。", "kana": "おおゆきで ひこうきが とびませんでした。", "en": "The planes didn't fly because of heavy snow." },
+        { "jp": "地震で古い建物が倒れました。", "kana": "じしんで ふるい たてものが たおれました。", "en": "An old building collapsed in the earthquake." },
+        { "jp": "停電でエレベーターが止まりました。", "kana": "ていでんで エレベーターが とまりました。", "en": "The elevator stopped because of a power cut." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "かじ＿＿ みせが やけました。", "en": "The shop burned down in a fire.", "choices": ["を", "に", "で"], "answer": 2, "explain": "で marks an event as the cause." },
+        { "type": "choice", "prompt": "じこ＿＿ でんしゃが おくれました。", "en": "The train was late because of an accident.", "choices": ["で", "へ", "を"], "answer": 0, "explain": "じこ is the cause of the delay, so で." },
+        { "type": "choice", "prompt": "びょうきで りょこうに ＿＿。", "en": "I couldn't go on the trip because of illness.", "choices": ["いって ください", "いけませんでした", "いきましょう"], "answer": 1, "explain": "After a cause with で, state a result, not a request or suggestion." },
+        { "type": "choice", "prompt": "つなみ＿＿ おおぜいの ひとが しにました。", "en": "Many people died in the tsunami.", "choices": ["が", "で", "を"], "answer": 1, "explain": "The tsunami is the cause, so で." },
+        { "type": "input", "prompt": "かみなり＿＿ ていでんしました。", "en": "The power went out because of lightning.", "answer": "で", "explain": "A natural phenomenon as cause takes で." },
+        { "type": "input", "prompt": "たいふう＿＿ きが たおれました。", "en": "A tree fell because of the typhoon.", "answer": "で", "explain": "たいふうで = because of the typhoon." }
+      ]
+    },
+    {
+      "id": "L39-G3",
+      "pattern": "plain form ので、～",
+      "meaning": "because / so ... (polite, objective)",
+      "explanation": "ので gives a reason in a soft, matter-of-fact way, so it is ideal for excuses and for asking permission. It follows the plain form: あるので, いかないので, きたので, いたいので. Nouns and な-adjectives take な: びょうきなので, ひまなので. A frequent mistake is だので; the present form is always なので. In very polite speech you'll also hear ～ますので.",
+      "examples": [
+        { "jp": "気分が悪いので、先に帰ってもいいですか。", "kana": "きぶんが わるいので、さきに かえっても いいですか。", "en": "I'm not feeling well, so may I go home early?" },
+        { "jp": "明日は出張なので、会議に出られません。", "kana": "あしたは しゅっちょうなので、かいぎに でられません。", "en": "I'm on a business trip tomorrow, so I can't attend the meeting." },
+        { "jp": "バスが来なかったので、タクシーで来ました。", "kana": "バスが こなかったので、タクシーで きました。", "en": "The bus didn't come, so I came by taxi." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "きょうは こどもの たんじょうび＿＿、はやく かえります。", "en": "It's my child's birthday today, so I'm going home early.", "choices": ["ので", "だので", "なので"], "answer": 2, "explain": "A noun takes な before ので." },
+        { "type": "choice", "prompt": "ようじが ＿＿ ので、おさきに しつれいします。", "en": "I have something to do, so please excuse me for leaving first.", "choices": ["ある", "あって", "あり"], "answer": 0, "explain": "ので follows the plain form ある." },
+        { "type": "choice", "prompt": "この へやは ＿＿ ので、よく べんきょうできます。", "en": "This room is quiet, so I can study well.", "choices": ["しずか", "しずかな", "しずかだ"], "answer": 1, "explain": "な-adjectives keep な before ので." },
+        { "type": "choice", "prompt": "あたまが ＿＿、やすんでも いいですか。", "en": "I have a headache, so may I take the day off?", "choices": ["いたいので", "いたいなので", "いたいだので"], "answer": 0, "explain": "い-adjectives attach directly to ので." },
+        { "type": "input", "prompt": "でんしゃが ＿＿ので、おくれました。（とまりました）", "en": "The train stopped, so I was late.", "answer": "とまった", "explain": "The plain past of とまりました is とまった." },
+        { "type": "input", "prompt": "あしたは ひま＿＿ので、てつだえますよ。", "en": "I'm free tomorrow, so I can help you.", "answer": "な", "explain": "ひま is a な-adjective: ひまなので." }
+      ]
+    },
+    {
+      "id": "L39-G4",
+      "pattern": "V dictionary / N の 途中で、～",
+      "meaning": "on the way to ..., in the middle of ...",
+      "explanation": "とちゅうで marks a point partway through a journey or activity where something happens. Use the dictionary form of a verb (くる とちゅうで) or N の (かいぎの とちゅうで). The verb stays in the dictionary form even in a past sentence, because the trip or activity wasn't finished at that point. とちゅうで can also stand alone: とちゅうで やめました.",
+      "examples": [
+        { "jp": "駅へ行く途中で、財布を拾いました。", "kana": "えきへ いく とちゅうで、さいふを ひろいました。", "en": "I found a wallet on my way to the station." },
+        { "jp": "映画の途中で寝てしまいました。", "kana": "えいがの とちゅうで ねて しまいました。", "en": "I fell asleep in the middle of the movie." },
+        { "jp": "会社から帰る途中で、部長に会いました。", "kana": "かいしゃから かえる とちゅうで、ぶちょうに あいました。", "en": "I ran into the manager on my way home from work." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ここへ ＿＿ とちゅうで、じこを みました。", "en": "I saw an accident on my way here.", "choices": ["きた", "きて", "くる"], "answer": 2, "explain": "Use the dictionary form, even though the main verb is past." },
+        { "type": "choice", "prompt": "かいぎ＿＿ とちゅうで、でんわが ありました。", "en": "There was a phone call in the middle of the meeting.", "choices": ["の", "な", "で"], "answer": 0, "explain": "A noun takes の before とちゅうで." },
+        { "type": "choice", "prompt": "うちへ かえる ＿＿、パンを かいました。", "en": "I bought bread on my way home.", "choices": ["あとで", "とちゅうで", "ながら"], "answer": 1, "explain": "とちゅうで means partway through the trip; あとで would need かえった." },
+        { "type": "choice", "prompt": "さんぽの とちゅう＿＿、あめが ふりました。", "en": "It rained in the middle of my walk.", "choices": ["を", "が", "で"], "answer": 2, "explain": "The set phrase is とちゅうで." },
+        { "type": "input", "prompt": "がっこうへ ＿＿ とちゅうで、せんせいに あいました。（いきます）", "en": "I met my teacher on the way to school.", "answer": "いく", "explain": "The dictionary form of いきます is いく." },
+        { "type": "input", "prompt": "しあい＿＿ とちゅうで、けがを しました。", "en": "I got injured in the middle of the match.", "answer": "の", "explain": "Noun + の + とちゅうで." }
+      ]
+    },
+    {
+      "id": "L39-G5",
+      "pattern": "～ので vs ～から vs ～て",
+      "meaning": "choosing the right way to give a reason",
+      "explanation": "～から states your own reason strongly and works with anything after it, including orders and invitations; it can follow polite or plain forms. ～ので is softer and more objective, so it is better for apologies and polite requests, but it sounds weak before blunt commands. ～て simply links a cause to a natural result and can't be followed by requests, suggestions or intentions. Form check with a noun: やすみだから, やすみなので, やすみで.",
+      "examples": [
+        { "jp": "危ないから、入るな。", "kana": "あぶないから、はいるな。", "en": "It's dangerous, so keep out!" },
+        { "jp": "すみません。よく聞こえないので、もう一度お願いします。", "kana": "すみません。よく きこえないので、もう いちど おねがいします。", "en": "Sorry, I can't hear you well, so could you say that again?" },
+        { "jp": "コーヒーが熱くて、飲めません。", "kana": "コーヒーが あつくて、のめません。", "en": "The coffee is so hot that I can't drink it." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "＿＿、まどを あけて ください。", "en": "It's hot, so please open the window.", "choices": ["あつくて", "あついで", "あついから"], "answer": 2, "explain": "A request can't follow ～て, so use から." },
+        { "type": "choice", "prompt": "あしたは にちようび＿＿、ゆっくり ねよう。", "en": "Tomorrow is Sunday, so let's sleep in.", "choices": ["だから", "なから", "だので"], "answer": 0, "explain": "In plain speech a noun takes だ before から." },
+        { "type": "choice", "prompt": "じかんが ＿＿、タクシーで いきましょう。", "en": "There's no time, so let's go by taxi.", "choices": ["なくて", "ないから", "ないで"], "answer": 1, "explain": "ましょう is a suggestion, so ～なくて can't be used." },
+        { "type": "choice", "prompt": "てがみを ＿＿、かなしく なりました。", "en": "I became sad when I read the letter.", "choices": ["よんで", "よむので", "よもう"], "answer": 0, "explain": "A cause leading naturally to a feeling uses the て-form." },
+        { "type": "input", "prompt": "すみません。びょうき＿＿ので、きょうは やすみます。", "en": "I'm sorry. I'm ill, so I'll take today off.", "answer": "な", "explain": "Noun + な + ので." },
+        { "type": "input", "prompt": "この くつは ＿＿、はけません。（ちいさい → て-form）", "en": "These shoes are too small for me to wear.", "answer": "ちいさくて", "explain": "ちいさい → ちいさくて, followed by an inability." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "答", "meaning": "answer", "on": ["トウ"], "kun": ["こたえる", "こたえ"], "words": [
+      { "word": "答える", "kana": "こたえる", "en": "to answer" },
+      { "word": "答え", "kana": "こたえ", "en": "an answer" }
+    ] },
+    { "char": "倒", "meaning": "fall over, topple", "on": ["トウ"], "kun": ["たおれる", "たおす"], "words": [
+      { "word": "倒れる", "kana": "たおれる", "en": "to fall over, to collapse" },
+      { "word": "倒す", "kana": "たおす", "en": "to knock down" }
+    ] },
+    { "char": "死", "meaning": "death, die", "on": ["シ"], "kun": ["しぬ"], "words": [
+      { "word": "死ぬ", "kana": "しぬ", "en": "to die" },
+      { "word": "死", "kana": "し", "en": "death" }
+    ] },
+    { "char": "地", "meaning": "ground, land", "on": ["チ", "ジ"], "kun": [], "words": [
+      { "word": "地震", "kana": "じしん", "en": "earthquake" },
+      { "word": "地図", "kana": "ちず", "en": "map" },
+      { "word": "地下鉄", "kana": "ちかてつ", "en": "subway" }
+    ] },
+    { "char": "震", "meaning": "shake, quake", "on": ["シン"], "kun": ["ふるえる"], "words": [
+      { "word": "地震", "kana": "じしん", "en": "earthquake" },
+      { "word": "震える", "kana": "ふるえる", "en": "to tremble" }
+    ] },
+    { "char": "火", "meaning": "fire", "on": ["カ"], "kun": ["ひ"], "words": [
+      { "word": "火", "kana": "ひ", "en": "fire, flame" },
+      { "word": "火事", "kana": "かじ", "en": "fire (accident)" },
+      { "word": "火曜日", "kana": "かようび", "en": "Tuesday" }
+    ] },
+    { "char": "事", "meaning": "matter, thing", "on": ["ジ"], "kun": ["こと"], "words": [
+      { "word": "事故", "kana": "じこ", "en": "accident" },
+      { "word": "仕事", "kana": "しごと", "en": "work, job" },
+      { "word": "食事", "kana": "しょくじ", "en": "meal" }
+    ] }
+  ]
+}

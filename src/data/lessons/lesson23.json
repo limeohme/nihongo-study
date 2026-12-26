@@ -1,0 +1,167 @@
+{
+  "lesson": 23,
+  "title": "When, Directions and Machines",
+  "vocab": [
+    { "id": "L23-V001", "kana": "ききます", "kanji": "聞きます", "en": "ask (a person)", "pos": "verb1", "note": "せんせいに ききます" },
+    { "id": "L23-V002", "kana": "まわします", "kanji": "回します", "en": "turn (a knob, dial)", "pos": "verb1" },
+    { "id": "L23-V003", "kana": "ひきます", "kanji": "引きます", "en": "pull", "pos": "verb1" },
+    { "id": "L23-V004", "kana": "かえます", "kanji": "変えます", "en": "change", "pos": "verb2" },
+    { "id": "L23-V005", "kana": "さわります", "kanji": "触ります", "en": "touch", "pos": "verb1", "note": "ドアに さわります" },
+    { "id": "L23-V006", "kana": "でます", "kanji": "出ます", "en": "come out (change, hot water)", "pos": "verb2", "note": "おつりが でます" },
+    { "id": "L23-V007", "kana": "あるきます", "kanji": "歩きます", "en": "walk", "pos": "verb1" },
+    { "id": "L23-V008", "kana": "わたります", "kanji": "渡ります", "en": "cross (a bridge, road)", "pos": "verb1" },
+    { "id": "L23-V009", "kana": "まがります", "kanji": "曲がります", "en": "turn (right/left)", "pos": "verb1" },
+    { "id": "L23-V010", "kana": "さびしい", "kanji": "寂しい", "en": "lonely", "pos": "i-adj" },
+    { "id": "L23-V011", "kana": "ねむい", "kanji": "眠い", "en": "sleepy", "pos": "i-adj" },
+    { "id": "L23-V012", "kana": "おゆ", "kanji": "お湯", "en": "hot water", "pos": "noun" },
+    { "id": "L23-V013", "kana": "おと", "kanji": "音", "en": "sound", "pos": "noun" },
+    { "id": "L23-V014", "kana": "サイズ", "en": "size", "pos": "noun" },
+    { "id": "L23-V015", "kana": "こしょう", "kanji": "故障", "en": "breakdown, malfunction", "pos": "noun", "note": "こしょうします = break down" },
+    { "id": "L23-V016", "kana": "おつり", "kanji": "お釣り", "en": "change (money)", "pos": "noun" },
+    { "id": "L23-V017", "kana": "ボタン", "en": "button", "pos": "noun" },
+    { "id": "L23-V018", "kana": "スイッチ", "en": "switch", "pos": "noun" },
+    { "id": "L23-V019", "kana": "つまみ", "en": "knob, dial", "pos": "noun" },
+    { "id": "L23-V020", "kana": "きかい", "kanji": "機械", "en": "machine", "pos": "noun" },
+    { "id": "L23-V021", "kana": "でんき", "kanji": "電気", "en": "light, electricity", "pos": "noun" },
+    { "id": "L23-V022", "kana": "みち", "kanji": "道", "en": "road, way", "pos": "noun" },
+    { "id": "L23-V023", "kana": "こうさてん", "kanji": "交差点", "en": "intersection", "pos": "noun" },
+    { "id": "L23-V024", "kana": "しんごう", "kanji": "信号", "en": "traffic light", "pos": "noun" },
+    { "id": "L23-V025", "kana": "かど", "kanji": "角", "en": "corner", "pos": "noun" },
+    { "id": "L23-V026", "kana": "はし", "kanji": "橋", "en": "bridge", "pos": "noun" },
+    { "id": "L23-V027", "kana": "おうだんほどう", "kanji": "横断歩道", "en": "pedestrian crossing", "pos": "noun" },
+    { "id": "L23-V028", "kana": "つきあたり", "kanji": "突き当たり", "en": "end of the street", "pos": "noun" },
+    { "id": "L23-V029", "kana": "ちゅうしゃじょう", "kanji": "駐車場", "en": "parking lot", "pos": "noun" },
+    { "id": "L23-V030", "kana": "たてもの", "kanji": "建物", "en": "building", "pos": "noun" },
+    { "id": "L23-V031", "kana": "みぎがわ", "kanji": "右側", "en": "right side", "pos": "noun" },
+    { "id": "L23-V032", "kana": "ひだりがわ", "kanji": "左側", "en": "left side", "pos": "noun" },
+    { "id": "L23-V033", "kana": "なんかいも", "kanji": "何回も", "en": "many times", "pos": "adverb" },
+    { "id": "L23-V034", "kana": "～め", "kanji": "～目", "en": "-th (ordinal), e.g. ふたつめ", "pos": "counter" }
+  ],
+  "grammar": [
+    {
+      "id": "L23-G1",
+      "pattern": "V-dict／V-ない／い-adj／な-adj な／N の ＋ とき、～",
+      "meaning": "when ～, at the time of ～",
+      "explanation": "とき means \"time\", and the word before it connects the same way it would to any noun. Verbs and い-adjectives use plain form (かりる とき, ねむい とき); な-adjectives keep な (ひまな とき); nouns take の (こどもの とき). A common mistake is ひまの とき or こどもな とき. The part after とき is the main sentence.",
+      "examples": [
+        { "jp": "図書館で本を借りるとき、カードが要ります。", "kana": "としょかんで ほんを かりる とき、カードが いります。", "en": "When you borrow books at the library, you need a card." },
+        { "jp": "暇なとき、よくマンガを読みます。", "kana": "ひまな とき、よく マンガを よみます。", "en": "When I'm free, I often read manga." },
+        { "jp": "子どものとき、よく川で泳ぎました。", "kana": "こどもの とき、よく かわで およぎました。", "en": "When I was a child, I often swam in the river." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ひま＿＿ とき、なにを しますか。", "en": "What do you do when you're free?", "choices": ["な", "の", "だ"], "answer": 0, "explain": "な-adjectives keep な before とき." },
+        { "type": "choice", "prompt": "こども＿＿ とき、どこに すんで いましたか。", "en": "Where did you live when you were a child?", "choices": ["な", "だ", "の"], "answer": 2, "explain": "Nouns connect to とき with の." },
+        { "type": "choice", "prompt": "＿＿ とき、コートを きます。", "en": "When it's cold, I wear a coat.", "choices": ["さむいな", "さむい", "さむいの"], "answer": 1, "explain": "い-adjectives go directly before とき." },
+        { "type": "choice", "prompt": "ことばの いみが ＿＿ とき、じしょで しらべます。", "en": "When I don't know a word's meaning, I look it up in a dictionary.", "choices": ["わからない", "わかります", "わからなくて"], "answer": 0, "explain": "Use the plain ない-form before とき." },
+        { "type": "input", "prompt": "あたまが ＿＿ とき、この くすりを のんで ください。（いたいです）", "en": "Please take this medicine when you have a headache.", "answer": "いたい", "explain": "い-adjectives drop です before とき." },
+        { "type": "input", "prompt": "さびしい とき や ひま＿＿ とき、ともだちに でんわします。", "en": "When I'm lonely or free, I call a friend.", "answer": "な", "explain": "ひま is a な-adjective, so it's ひまな とき." }
+      ]
+    },
+    {
+      "id": "L23-G2",
+      "pattern": "V-dict とき vs V-た とき",
+      "meaning": "before/while doing V vs after V is done",
+      "explanation": "The verb form before とき shows timing. V-dict とき means the main action happens before V is completed (on the way, or just before). V-た とき means it happens after V is completed. くにへ かえる とき かばんを かいました = I bought a bag before going home (here); くにへ かえった とき かばんを かいました = I bought it after I got home.",
+      "examples": [
+        { "jp": "国へ帰るとき、かばんを買いました。", "kana": "くにへ かえる とき、かばんを かいました。", "en": "I bought a bag before going back to my country." },
+        { "jp": "国へ帰ったとき、かばんを買いました。", "kana": "くにへ かえった とき、かばんを かいました。", "en": "I bought a bag when I was back in my country." },
+        { "jp": "家を出るとき、「行ってきます」と言います。", "kana": "うちを でる とき、いってきますと いいます。", "en": "When leaving home, we say \"I'm off\"." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "うちへ ＿＿ とき、「ただいま」と いいます。", "en": "When you get home, you say \"I'm home\".", "choices": ["かえる", "かえった", "かえって"], "answer": 1, "explain": "You say ただいま after arriving, so use the た-form." },
+        { "type": "choice", "prompt": "うちを ＿＿ とき、でんきを けします。", "en": "When I leave the house, I turn off the lights.", "choices": ["でる", "でた", "でて"], "answer": 0, "explain": "You switch off the lights before you've left, so use the dictionary form." },
+        { "type": "choice", "prompt": "にほんへ ＿＿ とき、ひこうきの なかで えいがを みました。", "en": "On the way to Japan, I watched a movie on the plane.", "choices": ["いった", "いって", "いく"], "answer": 2, "explain": "It happened before arriving, so use the dictionary form." },
+        { "type": "choice", "prompt": "ごはんを ＿＿ とき、「ごちそうさまでした」と いいます。", "en": "When you've finished eating, you say \"gochisousama deshita\".", "choices": ["たべた", "たべる", "たべて"], "answer": 0, "explain": "It's said after eating, so use the た-form." },
+        { "type": "input", "prompt": "パリへ ＿＿ とき、この コートを かいました。（いきます、in Paris）", "en": "I bought this coat when I went to Paris.", "answer": "いった", "explain": "You bought it after arriving in Paris, so use the た-form." },
+        { "type": "input", "prompt": "しょくじを ＿＿ とき、「いただきます」と いいます。（します、before eating）", "en": "Before eating a meal, you say \"itadakimasu\".", "answer": "する", "explain": "It's said before the meal, so use the dictionary form." }
+      ]
+    },
+    {
+      "id": "L23-G3",
+      "pattern": "V-dict と、～",
+      "meaning": "when/if you V, ～ (always or automatically) happens",
+      "explanation": "V-dict と links an action to a result that follows naturally every time. It's used for how machines work, giving directions, and facts of nature. The second part must be something that just happens — it cannot be a request, invitation or wish such as ～て ください or ～ましょう (use ～たら from Lesson 25 for those).",
+      "examples": [
+        { "jp": "このボタンを押すと、お釣りが出ます。", "kana": "この ボタンを おすと、おつりが でます。", "en": "If you press this button, your change comes out." },
+        { "jp": "この道をまっすぐ行くと、左に銀行があります。", "kana": "この みちを まっすぐ いくと、ひだりに ぎんこうが あります。", "en": "Go straight along this road and there's a bank on the left." },
+        { "jp": "春になると、桜が咲きます。", "kana": "はるに なると、さくらが さきます。", "en": "When spring comes, the cherry trees bloom." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この つまみを みぎへ ＿＿と、おとが おおきく なります。", "en": "If you turn this knob to the right, the sound gets louder.", "choices": ["まわす", "まわした", "まわして"], "answer": 0, "explain": "と follows the dictionary form." },
+        { "type": "choice", "prompt": "あの かどを ひだりへ まがる＿＿、ゆうびんきょくが あります。", "en": "Turn left at that corner and there's a post office.", "choices": ["とき", "と", "を"], "answer": 1, "explain": "For directions, V-dict と shows what you'll find next." },
+        { "type": "choice", "prompt": "ふゆに ＿＿と、ゆきが ふります。", "en": "When winter comes, it snows.", "choices": ["なります", "なって", "なる"], "answer": 2, "explain": "Use the dictionary form before と." },
+        { "type": "choice", "prompt": "この ボタンを おすと、＿＿。", "en": "If you press this button, tea comes out.", "choices": ["まどを あけて ください", "おちゃが でます", "でんわを かけましょう"], "answer": 1, "explain": "After と you need an automatic result, not a request or suggestion." },
+        { "type": "input", "prompt": "この スイッチを ＿＿と、でんきが つきます。（おします）", "en": "If you press this switch, the light comes on.", "answer": "おす", "explain": "Dictionary form of おします is おす." },
+        { "type": "input", "prompt": "この みちを まっすぐ いく＿＿、こうえんが あります。", "en": "If you go straight down this road, there's a park.", "answer": "と", "explain": "V-dict と is the standard pattern for directions." }
+      ]
+    },
+    {
+      "id": "L23-G4",
+      "pattern": "N が adj／V（describing what you notice）",
+      "meaning": "N is ～ — reporting a state you see, hear or feel",
+      "explanation": "When you describe something you have just noticed with your senses — a sound, the weather, a machine not working — mark the thing with が, not は. あれ？ でんきが つきません sounds like a fresh observation. Using は would sound like you're comparing or talking about a known topic.",
+      "examples": [
+        { "jp": "あれ？電気がつきません。", "kana": "あれ？ でんきが つきません。", "en": "Huh? The light won't come on." },
+        { "jp": "外が暗くなりました。", "kana": "そとが くらく なりました。", "en": "It's gotten dark outside." },
+        { "jp": "すみません、お湯が出ませんよ。", "kana": "すみません、おゆが でませんよ。", "en": "Excuse me, there's no hot water coming out." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "あ、でんしゃ＿＿ きましたよ。", "en": "Oh, the train has come.", "choices": ["が", "を", "で"], "answer": 0, "explain": "A newly noticed event takes が." },
+        { "type": "choice", "prompt": "あれ？ この きかい、おつり＿＿ でません。", "en": "Huh? This machine isn't giving change.", "choices": ["を", "が", "で"], "answer": 1, "explain": "でます is intransitive and the thing noticed takes が." },
+        { "type": "choice", "prompt": "そと＿＿ さむく なりましたね。", "en": "It's gotten cold outside, hasn't it?", "choices": ["を", "に", "が"], "answer": 2, "explain": "Describing an observed change: そとが." },
+        { "type": "choice", "prompt": "この ラジオ、おと＿＿ ちいさいですね。", "en": "This radio's sound is quiet, isn't it?", "choices": ["が", "を", "に"], "answer": 0, "explain": "The quality you notice is marked with が." },
+        { "type": "input", "prompt": "あ、ゆき＿＿ ふって いますよ。", "en": "Oh, it's snowing!", "answer": "が", "explain": "A newly noticed state takes が." },
+        { "type": "input", "prompt": "あれ？ でんき＿＿ つきません。こしょうですか。", "en": "Huh? The light won't come on. Is it broken?", "answer": "が", "explain": "The thing that isn't working is marked with が." }
+      ]
+    },
+    {
+      "id": "L23-G5",
+      "pattern": "place を わたります／まがります／あるきます／さんぽします",
+      "meaning": "move through, along or across a place",
+      "explanation": "With verbs of movement, を marks the space you pass through, along or across: はしを わたります (cross the bridge), かどを まがります (turn at the corner), こうえんを さんぽします (walk around the park). This を is not an object marker — it shows the route. The direction you turn is shown with へ or に: みぎへ まがります.",
+      "examples": [
+        { "jp": "橋を渡ると、駅があります。", "kana": "はしを わたると、えきが あります。", "en": "Cross the bridge and there's the station." },
+        { "jp": "次の交差点を右へ曲がってください。", "kana": "つぎの こうさてんを みぎへ まがって ください。", "en": "Please turn right at the next intersection." },
+        { "jp": "毎朝公園を散歩します。", "kana": "まいあさ こうえんを さんぽします。", "en": "I take a walk in the park every morning." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "みち＿＿ わたる とき、くるまに きを つけて ください。", "en": "Be careful of cars when crossing the road.", "choices": ["を", "に", "で"], "answer": 0, "explain": "The place you cross is marked with を." },
+        { "type": "choice", "prompt": "あの しんごう＿＿ ひだりへ まがって ください。", "en": "Please turn left at that traffic light.", "choices": ["に", "を", "で"], "answer": 1, "explain": "The point where you turn takes を." },
+        { "type": "choice", "prompt": "まいばん いぬと こうえん＿＿ さんぽします。", "en": "Every evening I walk around the park with my dog.", "choices": ["が", "を", "に"], "answer": 1, "explain": "The area you walk through takes を." },
+        { "type": "choice", "prompt": "はし＿＿ わたると、すぐ がっこうです。", "en": "Cross the bridge and the school is right there.", "choices": ["で", "が", "を"], "answer": 2, "explain": "わたります takes を for the thing crossed." },
+        { "type": "input", "prompt": "ふたつめの かど＿＿ みぎへ まがって ください。", "en": "Please turn right at the second corner.", "answer": "を", "explain": "The corner you turn at is marked with を." },
+        { "type": "input", "prompt": "この はしを ＿＿と、えきが みえます。（わたります）", "en": "When you cross this bridge, you can see the station.", "answer": "わたる", "explain": "Dictionary form わたる + と." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "道", "meaning": "road, way", "on": ["ドウ"], "kun": ["みち"], "words": [
+      { "word": "道", "kana": "みち", "en": "road" },
+      { "word": "歩道", "kana": "ほどう", "en": "sidewalk" },
+      { "word": "水道", "kana": "すいどう", "en": "water supply" }
+    ] },
+    { "char": "歩", "meaning": "walk", "on": ["ホ", "ブ"], "kun": ["ある(く)", "あゆ(む)"], "words": [
+      { "word": "歩く", "kana": "あるく", "en": "to walk" },
+      { "word": "散歩", "kana": "さんぽ", "en": "a walk, stroll" },
+      { "word": "歩道", "kana": "ほどう", "en": "sidewalk" }
+    ] },
+    { "char": "渡", "meaning": "cross, hand over", "on": ["ト"], "kun": ["わた(る)", "わた(す)"], "words": [
+      { "word": "渡る", "kana": "わたる", "en": "to cross" },
+      { "word": "渡す", "kana": "わたす", "en": "to hand over" }
+    ] },
+    { "char": "曲", "meaning": "bend; tune", "on": ["キョク"], "kun": ["ま(がる)", "ま(げる)"], "words": [
+      { "word": "曲がる", "kana": "まがる", "en": "to turn, to bend" },
+      { "word": "曲", "kana": "きょく", "en": "piece of music" }
+    ] },
+    { "char": "回", "meaning": "turn; times", "on": ["カイ"], "kun": ["まわ(す)", "まわ(る)"], "words": [
+      { "word": "回す", "kana": "まわす", "en": "to turn" },
+      { "word": "何回", "kana": "なんかい", "en": "how many times" },
+      { "word": "今回", "kana": "こんかい", "en": "this time" }
+    ] },
+    { "char": "変", "meaning": "change; strange", "on": ["ヘン"], "kun": ["か(える)", "か(わる)"], "words": [
+      { "word": "変える", "kana": "かえる", "en": "to change" },
+      { "word": "大変", "kana": "たいへん", "en": "hard, terrible" },
+      { "word": "変", "kana": "へん", "en": "strange" }
+    ] }
+  ]
+}

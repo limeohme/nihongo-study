@@ -1,0 +1,169 @@
+{
+  "lesson": 36,
+  "title": "Goals, Habits and Changes",
+  "vocab": [
+    { "id": "L36-V001", "kana": "とどきます", "kanji": "届きます", "en": "arrive, be delivered", "pos": "verb1", "note": "にもつが とどきます (intransitive)" },
+    { "id": "L36-V002", "kana": "なれます", "kanji": "慣れます", "en": "get used to", "pos": "verb2", "note": "しごとに なれます" },
+    { "id": "L36-V003", "kana": "うちます", "kanji": "打ちます", "en": "type; hit", "pos": "verb1", "note": "メールを うちます" },
+    { "id": "L36-V004", "kana": "ちょきんします", "kanji": "貯金します", "en": "save money", "pos": "verb3" },
+    { "id": "L36-V005", "kana": "すぎます", "kanji": "過ぎます", "en": "pass, go past", "pos": "verb2", "note": "７じを すぎます" },
+    { "id": "L36-V006", "kana": "かたい", "kanji": "硬い", "en": "hard, tough", "pos": "i-adj" },
+    { "id": "L36-V007", "kana": "やわらかい", "kanji": "軟らかい", "en": "soft, tender", "pos": "i-adj", "note": "also written 柔らかい" },
+    { "id": "L36-V008", "kana": "とくべつ", "kanji": "特別", "en": "special", "pos": "na-adj", "note": "adverb: とくべつに" },
+    { "id": "L36-V009", "kana": "あんぜん", "kanji": "安全", "en": "safe", "pos": "na-adj" },
+    { "id": "L36-V010", "kana": "じょうぶ", "kanji": "丈夫", "en": "strong, sturdy, healthy", "pos": "na-adj" },
+    { "id": "L36-V011", "kana": "たいじゅう", "kanji": "体重", "en": "body weight", "pos": "noun" },
+    { "id": "L36-V012", "kana": "せいせき", "kanji": "成績", "en": "grades, results", "pos": "noun" },
+    { "id": "L36-V013", "kana": "うんどう", "kanji": "運動", "en": "physical exercise", "pos": "noun", "note": "うんどうします = to exercise" },
+    { "id": "L36-V014", "kana": "すいえい", "kanji": "水泳", "en": "swimming", "pos": "noun" },
+    { "id": "L36-V015", "kana": "じゅうどう", "kanji": "柔道", "en": "judo", "pos": "noun" },
+    { "id": "L36-V016", "kana": "きろく", "kanji": "記録", "en": "record", "pos": "noun" },
+    { "id": "L36-V017", "kana": "そくど", "kanji": "速度", "en": "speed", "pos": "noun" },
+    { "id": "L36-V018", "kana": "こうそくどうろ", "kanji": "高速道路", "en": "expressway", "pos": "noun" },
+    { "id": "L36-V019", "kana": "そくたつ", "kanji": "速達", "en": "express mail", "pos": "noun" },
+    { "id": "L36-V020", "kana": "ラッシュ", "en": "rush hour", "pos": "noun" },
+    { "id": "L36-V021", "kana": "なまやさい", "kanji": "生野菜", "en": "raw vegetables", "pos": "noun" },
+    { "id": "L36-V022", "kana": "あぶら", "kanji": "油", "en": "oil, fat", "pos": "noun" },
+    { "id": "L36-V023", "kana": "カロリー", "en": "calorie", "pos": "noun" },
+    { "id": "L36-V024", "kana": "ビタミン", "en": "vitamin", "pos": "noun" },
+    { "id": "L36-V025", "kana": "すいみん", "kanji": "睡眠", "en": "sleep", "pos": "noun" },
+    { "id": "L36-V026", "kana": "よる おそく", "kanji": "夜 遅く", "en": "late at night", "pos": "adverb" },
+    { "id": "L36-V027", "kana": "けさ はやく", "kanji": "今朝 早く", "en": "early this morning", "pos": "adverb" },
+    { "id": "L36-V028", "kana": "かならず", "kanji": "必ず", "en": "without fail, always", "pos": "adverb" },
+    { "id": "L36-V029", "kana": "ぜったいに", "kanji": "絶対に", "en": "absolutely; (with negative) never", "pos": "adverb" },
+    { "id": "L36-V030", "kana": "できるだけ", "en": "as much as possible", "pos": "adverb" },
+    { "id": "L36-V031", "kana": "ほとんど", "en": "almost all; (with negative) hardly", "pos": "adverb" },
+    { "id": "L36-V032", "kana": "やっと", "en": "at last, finally", "pos": "adverb" },
+    { "id": "L36-V033", "kana": "このごろ", "kanji": "この頃", "en": "these days", "pos": "adverb" },
+    { "id": "L36-V034", "kana": "～キロ", "en": "- kilometers; - kilograms", "pos": "counter" }
+  ],
+  "grammar": [
+    {
+      "id": "L36-G1",
+      "pattern": "V dictionary / V ない ように、V2",
+      "meaning": "do V2 so that V happens (or doesn't happen)",
+      "explanation": "Before ように you state the result you are aiming for; after it, the action you take to get there. The first verb is one you can't simply decide to do: a potential verb (はなせる), a non-volitional verb (わかる, とどく, なれる), or a ない-form (わすれない). A verb you directly control, such as かう, does not normally go before ように when both actions are yours. Don't use the ます-form or た-form before ように here.",
+      "examples": [
+        { "jp": "後ろの人にも見えるように、大きい字で書きました。", "kana": "うしろの ひとにも みえるように、おおきい じで かきました。", "en": "I wrote in big letters so that people at the back could see too." },
+        { "jp": "ギターが弾けるように、毎晩練習しています。", "kana": "ギターが ひけるように、まいばん れんしゅうして います。", "en": "I practice every night so that I can play the guitar." },
+        { "jp": "約束を忘れないように、手帳に書いておきます。", "kana": "やくそくを わすれないように、てちょうに かいて おきます。", "en": "I'll write it in my planner so I don't forget the appointment." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "かんじが ＿＿ ように、まいにち べんきょうして います。", "en": "I study every day so that I can read kanji.", "choices": ["よみます", "よめる", "よんだ"], "answer": 1, "explain": "The goal is an ability, so use the potential dictionary form よめる." },
+        { "type": "choice", "prompt": "かぜを ＿＿ ように、コートを きます。", "en": "I'll wear a coat so I don't catch a cold.", "choices": ["ひかない", "ひかなくて", "ひきません"], "answer": 0, "explain": "For a result you want to avoid, use the plain ない-form + ように." },
+        { "type": "choice", "prompt": "にもつが あした ＿＿ ように、そくたつで おくりました。", "en": "I sent the package by express so that it would arrive tomorrow.", "choices": ["とどいて", "とどき", "とどく"], "answer": 2, "explain": "とどきます is non-volitional; its dictionary form とどく goes before ように." },
+        { "type": "choice", "prompt": "こどもにも わかる＿＿、やさしい ことばで はなします。", "en": "I speak in easy words so that children can understand too.", "choices": ["ながら", "ように", "まえに"], "answer": 1, "explain": "ように marks the result you are aiming for." },
+        { "type": "input", "prompt": "はやく ＿＿ ように、まいにち プールで れんしゅうします。（およぎます → can swim）", "en": "I practice in the pool every day so that I can swim fast.", "answer": "およげる", "explain": "The potential of およぎます is およげます, dictionary form およげる." },
+        { "type": "input", "prompt": "でんしゃに ＿＿ ように、はやく うちを でました。（おくれます → not be late）", "en": "I left home early so I wouldn't be late for the train.", "answer": "おくれない", "explain": "おくれます is Group II, so the ない-form is おくれない." }
+      ]
+    },
+    {
+      "id": "L36-G2",
+      "pattern": "V dictionary ように なります",
+      "meaning": "come to V; reach the point where one can V / does V",
+      "explanation": "This describes a gradual change into a new state. With a potential verb it means you became able to do something: およげるように なりました. With an ordinary verb it means a new habit or situation started: やさいを たべるように なりました. To ask, say ～ように なりましたか. If the answer is no, say いいえ、まだ ～ません (まだ およげません), not なりませんでした.",
+      "examples": [
+        { "jp": "やっと日本語で電話がかけられるようになりました。", "kana": "やっと にほんごで でんわが かけられるように なりました。", "en": "I've finally become able to make phone calls in Japanese." },
+        { "jp": "子どもが生まれてから、早く帰るようになりました。", "kana": "こどもが うまれてから、はやく かえるように なりました。", "en": "Since our child was born, I've started going home early." },
+        { "jp": "毎日練習すれば、上手に泳げるようになりますよ。", "kana": "まいにち れんしゅうすれば、じょうずに およげるように なりますよ。", "en": "If you practice every day, you'll become able to swim well." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "１０キロ ＿＿ ように なりました。", "en": "I've become able to run 10 kilometers.", "choices": ["はしり", "はしって", "はしれる"], "answer": 2, "explain": "Use the potential dictionary form はしれる before ように なりました." },
+        { "type": "choice", "prompt": "にほんの しんぶんが よめる＿＿ なりました。", "en": "I've become able to read Japanese newspapers.", "choices": ["ように", "ことに", "のを"], "answer": 0, "explain": "Gaining an ability is V potential + ように なります." },
+        { "type": "choice", "prompt": "もう くるまが うんてんできるように なりましたか。…いいえ、まだ ＿＿。", "en": "Can you drive a car now? — No, not yet.", "choices": ["できました", "できません", "なりました"], "answer": 1, "explain": "The negative answer is まだ + the negative potential: まだ できません." },
+        { "type": "choice", "prompt": "けっこんしてから、じぶんで りょうりを ＿＿ ように なりました。", "en": "Since getting married, I've started cooking for myself.", "choices": ["つくる", "つくった", "つくります"], "answer": 0, "explain": "A new habit uses the plain dictionary form + ように なりました." },
+        { "type": "input", "prompt": "じてんしゃに ＿＿ ように なりました。（のります → can ride）", "en": "I've become able to ride a bicycle.", "answer": "のれる", "explain": "のります is Group I: the potential is のれます, dictionary form のれる." },
+        { "type": "input", "prompt": "このごろ なまやさいを ＿＿ ように なりました。（たべます → habit）", "en": "These days I've started eating raw vegetables.", "answer": "たべる", "explain": "For a new habit, use the ordinary dictionary form たべる." }
+      ]
+    },
+    {
+      "id": "L36-G3",
+      "pattern": "V なく なります",
+      "meaning": "stop being able to V; no longer V",
+      "explanation": "This is the opposite of ～ように なります: something you could do or used to do is no longer so. Take the ない-form, change ない to なく, and add なります: のめない → のめなく なります, のまない → のまなく なります. It is most common with potential verbs. Don't confuse it with ～なくても いいです (don't have to).",
+      "examples": [
+        { "jp": "目が悪くなって、小さい字が読めなくなりました。", "kana": "めが わるく なって、ちいさい じが よめなく なりました。", "en": "My eyesight got worse, and I can no longer read small letters." },
+        { "jp": "仕事が忙しくなって、友達に会えなくなりました。", "kana": "しごとが いそがしく なって、ともだちに あえなく なりました。", "en": "Work got busy, and I've become unable to see my friends." },
+        { "jp": "妹は最近ピアノを弾かなくなりました。", "kana": "いもうとは さいきん ピアノを ひかなく なりました。", "en": "My little sister no longer plays the piano these days." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "あしが いたくて、＿＿ なりました。", "en": "My leg hurts, and I can no longer walk.", "choices": ["あるけない", "あるけなく", "あるけなくて"], "answer": 1, "explain": "Change ない to なく before なります: あるけなく なりました." },
+        { "type": "choice", "prompt": "ひっこしを してから、かれは ここへ ＿＿ なりました。", "en": "Since moving, he no longer comes here.", "choices": ["こなく", "きなく", "くなく"], "answer": 0, "explain": "The ない-form of きます is こない, so it becomes こなく." },
+        { "type": "choice", "prompt": "おなかが いっぱいで、もう ＿＿。", "en": "I'm full and can't eat any more now.", "choices": ["たべられるように なりました", "たべなくても いいです", "たべられなく なりました"], "answer": 2, "explain": "Losing the ability is potential ない-form + なく なりました." },
+        { "type": "choice", "prompt": "としを とって、はやく はしれ＿＿ なりました。", "en": "I've got older and can't run fast any more.", "choices": ["なくて", "ないに", "ないで", "なく"], "answer": 3, "explain": "はしれない → はしれなく なりました." },
+        { "type": "input", "prompt": "のどが いたくて、うたが ＿＿ なりました。（うたいます → can't sing）", "en": "My throat hurts, and I've become unable to sing.", "answer": "うたえなく", "explain": "うたいます → うたえない (can't sing) → うたえなく." },
+        { "type": "input", "prompt": "ちちは たばこを ＿＿ なりました。（すいます → no longer smokes）", "en": "My father no longer smokes.", "answer": "すわなく", "explain": "すいます → すわない → すわなく; the い-row sound changes to わ." }
+      ]
+    },
+    {
+      "id": "L36-G4",
+      "pattern": "V dictionary / V ない ように して います",
+      "meaning": "make a point of (not) doing V as a habit",
+      "explanation": "Use this for something you consciously try to do, or avoid, on a regular basis. Unlike ～ように なります, which describes a change that came about, ～ように して います stresses your own continuing effort. The verb before it is the plain dictionary form or ない-form. Words like できるだけ, まいにち and かならず often appear with it.",
+      "examples": [
+        { "jp": "運動が足りませんから、駅まで歩くようにしています。", "kana": "うんどうが たりませんから、えきまで あるくように して います。", "en": "I don't get enough exercise, so I make a point of walking to the station." },
+        { "jp": "夜遅く食べないようにしています。", "kana": "よる おそく たべないように して います。", "en": "I try not to eat late at night." },
+        { "jp": "毎月三万円貯金するようにしています。", "kana": "まいつき さんまんえん ちょきんするように して います。", "en": "I make sure to save 30,000 yen every month." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "まいにち ８じかん ＿＿ ように して います。", "en": "I make a point of sleeping eight hours every day.", "choices": ["ねる", "ねて", "ねます"], "answer": 0, "explain": "The plain dictionary form goes before ように して います." },
+        { "type": "choice", "prompt": "あまい ものは できるだけ ＿＿ ように して います。", "en": "I try not to eat sweet things as far as possible.", "choices": ["たべなく", "たべません", "たべない"], "answer": 2, "explain": "To say you avoid something, use the ない-form + ように して います." },
+        { "type": "choice", "prompt": "かいぎの まえに、かならず しりょうを よむように ＿＿。", "en": "I always make a point of reading the documents before a meeting.", "choices": ["あります", "して います", "いきます"], "answer": 1, "explain": "A conscious habit is ～ように して います." },
+        { "type": "choice", "prompt": "からだに いいですから、やさいを たくさん ＿＿ ように して います。", "en": "It's good for my body, so I make a point of eating lots of vegetables.", "choices": ["たべた", "たべる", "たべよう"], "answer": 1, "explain": "Only the dictionary form (or ない-form) fits before ように して います." },
+        { "type": "input", "prompt": "まいばん にっきを ＿＿ ように して います。（かきます）", "en": "I make a point of writing in my diary every night.", "answer": "かく", "explain": "The dictionary form of かきます is かく." },
+        { "type": "input", "prompt": "エレベーターに ＿＿ ように して います。（のります → not）", "en": "I try not to take the elevator.", "answer": "のらない", "explain": "The ない-form of のります is のらない." }
+      ]
+    },
+    {
+      "id": "L36-G5",
+      "pattern": "V dictionary / V ない ように して ください",
+      "meaning": "please make sure that you (don't) V",
+      "explanation": "This asks someone to make an effort to do, or avoid, something from now on. It is softer and less direct than ～て ください or ～ないで ください, and suits reminders about habits and future behavior. It isn't used for a request to be carried out on the spot: to ask for the salt at the table, say しおを とって ください. With ぜったいに or かならず it becomes a firm reminder.",
+      "examples": [
+        { "jp": "休むときは、必ず連絡するようにしてください。", "kana": "やすむ ときは、かならず れんらくするように して ください。", "en": "When you're going to be absent, please be sure to let us know." },
+        { "jp": "パスポートは絶対になくさないようにしてください。", "kana": "パスポートは ぜったいに なくさないように して ください。", "en": "Please make sure you never lose your passport." },
+        { "jp": "明日は八時までに来るようにしてください。", "kana": "あしたは はちじまでに くるように して ください。", "en": "Please make sure to come by eight tomorrow." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "あしたは ぜったいに ＿＿ ように して ください。", "en": "Please make absolutely sure you aren't late tomorrow.", "choices": ["ちこくしなくて", "ちこくしない", "ちこくしません"], "answer": 1, "explain": "Use the plain ない-form before ように して ください." },
+        { "type": "choice", "prompt": "（レストランで）すみませんが、しおを ＿＿。", "en": "(At a restaurant) Excuse me, could you pass the salt?", "choices": ["とるように して ください", "とるように なって ください", "とって ください"], "answer": 2, "explain": "For an on-the-spot request, use ～て ください." },
+        { "type": "choice", "prompt": "まいにち くすりを ＿＿ ように して ください。", "en": "Please make sure to take the medicine every day.", "choices": ["のむ", "のんで", "のみます"], "answer": 0, "explain": "The dictionary form のむ goes before ように して ください." },
+        { "type": "choice", "prompt": "へやを でる とき、かならず でんきを けす＿＿ して ください。", "en": "Please be sure to turn off the light when you leave the room.", "choices": ["ように", "ことが", "まえに"], "answer": 0, "explain": "“Make sure to” is ～ように して ください." },
+        { "type": "input", "prompt": "もっと やさいを ＿＿ ように して ください。（たべます）", "en": "Please try to eat more vegetables.", "answer": "たべる", "explain": "The dictionary form of たべます is たべる." },
+        { "type": "input", "prompt": "おさけを ＿＿ ように して ください。（のみます → not）", "en": "Please make sure you don't drink alcohol.", "answer": "のまない", "explain": "The ない-form of のみます is のまない." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "届", "meaning": "reach, deliver", "on": [], "kun": ["とどく", "とどける"], "words": [
+      { "word": "届く", "kana": "とどく", "en": "to arrive, to be delivered" },
+      { "word": "届ける", "kana": "とどける", "en": "to deliver" }
+    ] },
+    { "char": "慣", "meaning": "get used to", "on": ["カン"], "kun": ["なれる", "ならす"], "words": [
+      { "word": "慣れる", "kana": "なれる", "en": "to get used to" },
+      { "word": "習慣", "kana": "しゅうかん", "en": "habit, custom" }
+    ] },
+    { "char": "速", "meaning": "fast", "on": ["ソク"], "kun": ["はやい"], "words": [
+      { "word": "速い", "kana": "はやい", "en": "fast" },
+      { "word": "速度", "kana": "そくど", "en": "speed" },
+      { "word": "高速道路", "kana": "こうそくどうろ", "en": "expressway" }
+    ] },
+    { "char": "野", "meaning": "field, plain", "on": ["ヤ"], "kun": ["の"], "words": [
+      { "word": "野菜", "kana": "やさい", "en": "vegetable" },
+      { "word": "野球", "kana": "やきゅう", "en": "baseball" }
+    ] },
+    { "char": "菜", "meaning": "vegetable, greens", "on": ["サイ"], "kun": ["な"], "words": [
+      { "word": "野菜", "kana": "やさい", "en": "vegetable" },
+      { "word": "生野菜", "kana": "なまやさい", "en": "raw vegetables" }
+    ] },
+    { "char": "必", "meaning": "certainly, without fail", "on": ["ヒツ"], "kun": ["かならず"], "words": [
+      { "word": "必ず", "kana": "かならず", "en": "without fail, always" },
+      { "word": "必要", "kana": "ひつよう", "en": "necessary" }
+    ] },
+    { "char": "特", "meaning": "special", "on": ["トク"], "kun": [], "words": [
+      { "word": "特別", "kana": "とくべつ", "en": "special" },
+      { "word": "特に", "kana": "とくに", "en": "especially" },
+      { "word": "特急", "kana": "とっきゅう", "en": "limited express" }
+    ] }
+  ]
+}

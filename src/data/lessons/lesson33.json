@@ -1,0 +1,208 @@
+{
+  "lesson": 33,
+  "title": "Commands, Signs and Messages",
+  "vocab": [
+    { "id": "L33-V001", "kana": "にげます", "kanji": "逃げます", "en": "run away, escape", "pos": "verb2" },
+    { "id": "L33-V002", "kana": "さわぎます", "kanji": "騒ぎます", "en": "make a noise, make a fuss", "pos": "verb1" },
+    { "id": "L33-V003", "kana": "あきらめます", "en": "give up", "pos": "verb2" },
+    { "id": "L33-V004", "kana": "なげます", "kanji": "投げます", "en": "throw", "pos": "verb2" },
+    { "id": "L33-V005", "kana": "つたえます", "kanji": "伝えます", "en": "tell, pass on (a message)", "pos": "verb2" },
+    { "id": "L33-V006", "kana": "ちゅういします", "kanji": "注意します", "en": "be careful of; warn", "pos": "verb3", "note": "くるまに ちゅういします" },
+    { "id": "L33-V007", "kana": "はずします", "kanji": "外します", "en": "leave (one's seat); remove", "pos": "verb1", "note": "せきを はずします = be away from one's desk" },
+    { "id": "L33-V008", "kana": "さがります", "kanji": "下がります", "en": "step back; go down", "pos": "verb1" },
+    { "id": "L33-V009", "kana": "はじまります", "kanji": "始まります", "en": "begin (intransitive)", "pos": "verb1", "note": "Transitive partner: はじめます." },
+    { "id": "L33-V010", "kana": "しゅっせきします", "kanji": "出席します", "en": "attend", "pos": "verb3", "note": "かいぎに しゅっせきします" },
+    { "id": "L33-V011", "kana": "もどります", "kanji": "戻ります", "en": "return, come back", "pos": "verb1" },
+    { "id": "L33-V012", "kana": "だめ", "en": "no good, not allowed", "pos": "na-adj" },
+    { "id": "L33-V013", "kana": "せき", "kanji": "席", "en": "seat", "pos": "noun" },
+    { "id": "L33-V014", "kana": "きそく", "kanji": "規則", "en": "rule, regulation", "pos": "noun" },
+    { "id": "L33-V015", "kana": "きけん", "kanji": "危険", "en": "danger; dangerous", "pos": "na-adj", "note": "Common on signs. In conversation, あぶない is more usual." },
+    { "id": "L33-V016", "kana": "いみ", "kanji": "意味", "en": "meaning", "pos": "noun" },
+    { "id": "L33-V017", "kana": "マーク", "en": "mark, symbol", "pos": "noun" },
+    { "id": "L33-V018", "kana": "ボール", "en": "ball", "pos": "noun" },
+    { "id": "L33-V019", "kana": "せんたくき", "kanji": "洗濯機", "en": "washing machine", "pos": "noun" },
+    { "id": "L33-V020", "kana": "しようきんし", "kanji": "使用禁止", "en": "Do Not Use", "pos": "expression" },
+    { "id": "L33-V021", "kana": "たちいりきんし", "kanji": "立入禁止", "en": "Keep Out, No Entry", "pos": "expression" },
+    { "id": "L33-V022", "kana": "いりぐち", "kanji": "入口", "en": "entrance", "pos": "noun" },
+    { "id": "L33-V023", "kana": "でぐち", "kanji": "出口", "en": "exit", "pos": "noun" },
+    { "id": "L33-V024", "kana": "ひじょうぐち", "kanji": "非常口", "en": "emergency exit", "pos": "noun" },
+    { "id": "L33-V025", "kana": "こしょうちゅう", "kanji": "故障中", "en": "out of order", "pos": "expression" },
+    { "id": "L33-V026", "kana": "えいぎょうちゅう", "kanji": "営業中", "en": "open for business", "pos": "expression" },
+    { "id": "L33-V027", "kana": "しようちゅう", "kanji": "使用中", "en": "in use, occupied", "pos": "expression" },
+    { "id": "L33-V028", "kana": "～ちゅう", "kanji": "～中", "en": "in the middle of ～, during ～", "pos": "other", "note": "かいぎちゅう = in a meeting" },
+    { "id": "L33-V029", "kana": "どういう ～", "en": "what kind of ～", "pos": "expression", "note": "どういう いみですか = What does it mean?" },
+    { "id": "L33-V030", "kana": "あと ～", "en": "～ left, ～ more", "pos": "other", "note": "あと じゅっぷん = ten minutes left" },
+    { "id": "L33-V031", "kana": "ちゅうしゃいはん", "kanji": "駐車違反", "en": "parking violation", "pos": "noun" },
+    { "id": "L33-V032", "kana": "ばっきん", "kanji": "罰金", "en": "fine (penalty)", "pos": "noun" },
+    { "id": "L33-V033", "kana": "けいさつ", "kanji": "警察", "en": "police", "pos": "noun" },
+    { "id": "L33-V034", "kana": "ファイト", "en": "Go for it! Fight!", "pos": "expression", "note": "A cheer at sports events." }
+  ],
+  "grammar": [
+    {
+      "id": "L33-G1",
+      "pattern": "Imperative form (命令形)",
+      "meaning": "the strong command form: \"do it!\"",
+      "explanation": "Group I: change the い-row sound before ます to the え-row (いきます → いけ, のみます → のめ). Group II: replace ます with ろ (たべます → たべろ, にげます → にげろ). Group III: します → しろ, きます → こい. One exception is くれます → くれ. Verbs that aren't under anyone's control, like できます or わかります, are not normally used in this form.",
+      "examples": [
+        { "jp": "早く逃げろ。", "kana": "はやく にげろ。", "en": "Run, quickly!" },
+        { "jp": "止まれ。", "kana": "とまれ。", "en": "Stop!" },
+        { "jp": "最後まで頑張れ。", "kana": "さいごまで がんばれ。", "en": "Keep going to the end!" }
+      ],
+      "drills": [
+        { "type": "input", "prompt": "Make the imperative form: なげます → ＿＿", "en": "Throw it!", "answer": "なげろ", "explain": "Group II: replace ます with ろ." },
+        { "type": "input", "prompt": "Make the imperative form: いそぎます → ＿＿", "en": "Hurry up!", "answer": "いそげ", "explain": "Group I: ぎ → げ." },
+        { "type": "input", "prompt": "Make the imperative form: たちます → ＿＿", "en": "Stand up!", "answer": "たて", "explain": "Group I: ち → て." },
+        { "type": "input", "prompt": "Make the imperative form: ちゅういします → ＿＿", "en": "Be careful!", "answer": "ちゅういしろ", "explain": "します → しろ." },
+        { "type": "input", "prompt": "Make the imperative form: さがります → ＿＿", "en": "Step back!", "answer": "さがれ", "explain": "Group I: り → れ." },
+        { "type": "input", "prompt": "Make the imperative form: おきます（get up） → ＿＿", "en": "Get up!", "answer": "おきろ", "explain": "おきます (get up) is group II, so おきろ." },
+        { "type": "choice", "prompt": "（ここへ）きます → ＿＿", "en": "Come here!", "choices": ["きろ", "こい", "くれ"], "answer": 1, "explain": "きます (come) is irregular: こい." },
+        { "type": "choice", "prompt": "はしります（run, Group I） → ＿＿", "en": "Run!", "choices": ["はしれ", "はしろ", "はしりろ"], "answer": 0, "explain": "It is group I, so り → れ." }
+      ]
+    },
+    {
+      "id": "L33-G2",
+      "pattern": "V-る な (prohibitive form)",
+      "meaning": "Don't…! (strong prohibition)",
+      "explanation": "Add な to the dictionary form of any verb: いくな, たべるな, するな, くるな. There are no exceptions. It is as strong as the imperative, so normally say ～ないで ください instead. Be careful not to attach な to the ない-form or the ます-form when you mean \"don't\".",
+      "examples": [
+        { "jp": "危ないから、触るな。", "kana": "あぶないから、さわるな。", "en": "It's dangerous, so don't touch it!" },
+        { "jp": "あきらめるな。まだ時間がある。", "kana": "あきらめるな。まだ じかんが ある。", "en": "Don't give up! There's still time." },
+        { "jp": "ここにごみを捨てるな。", "kana": "ここに ごみを すてるな。", "en": "Don't throw garbage here!" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "うるさい。＿＿。", "en": "You're noisy. Don't make a racket!", "choices": ["さわげ", "さわぐな", "さわごう"], "answer": 1, "explain": "Dictionary form + な means \"don't\"." },
+        { "type": "choice", "prompt": "Make the prohibitive form: きます（come） → ＿＿", "en": "Don't come!", "choices": ["きるな", "こいな", "くるな"], "answer": 2, "explain": "The dictionary form of きます is くる, so くるな." },
+        { "type": "choice", "prompt": "「たちいりきんし」は「＿＿」と いう いみです。", "en": "\"Tachiiri kinshi\" means \"Don't enter\".", "choices": ["はいるな", "はいれ", "はいろう"], "answer": 0, "explain": "きんし means prohibition, so the prohibitive form fits." },
+        { "type": "choice", "prompt": "でんわを ＿＿。いま かいぎちゅうだ。", "en": "Don't use the phone! We're in a meeting.", "choices": ["つかいな", "つかうな", "つかわな"], "answer": 1, "explain": "な attaches to the dictionary form つかう." },
+        { "type": "input", "prompt": "Make the prohibitive form: わすれます → ＿＿", "en": "Don't forget!", "answer": "わすれるな", "explain": "Dictionary form わすれる + な." },
+        { "type": "input", "prompt": "Make the prohibitive form: とめます → ＿＿", "en": "Don't park (here)!", "answer": "とめるな", "explain": "Dictionary form とめる + な." }
+      ]
+    },
+    {
+      "id": "L33-G3",
+      "pattern": "Using commands; V(ます-stem)なさい",
+      "meaning": "when commands are used, and the softer \"do…\" from parents and teachers",
+      "explanation": "Bare imperatives sound rough and are mostly used by men to juniors or close friends, in emergencies, in sports cheering, and on signs. Parents and teachers usually give instructions with the ます-stem + なさい, as in はやく ねなさい; it is also common in test instructions. Even なさい is a command, so never use it to someone older or senior. For ordinary requests, keep using ～て ください.",
+      "examples": [
+        { "jp": "もう遅いから、早く寝なさい。", "kana": "もう おそいから、はやく ねなさい。", "en": "It's late, so go to bed now." },
+        { "jp": "次の質問に答えなさい。", "kana": "つぎの しつもんに こたえなさい。", "en": "Answer the following questions." },
+        { "jp": "火事だ。逃げろ。", "kana": "かじだ。にげろ。", "en": "Fire! Run!" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "（ははが こどもに）やさいも ＿＿なさい。", "en": "(A mother to her child) Eat your vegetables too.", "choices": ["たべる", "たべて", "たべ"], "answer": 2, "explain": "なさい attaches to the ます-stem." },
+        { "type": "choice", "prompt": "（しゃいんが ぶちょうに）すみませんが、ここに おなまえを ＿＿。", "en": "(An employee to the manager) Excuse me, please write your name here.", "choices": ["かいて ください", "かけ", "かきなさい"], "answer": 0, "explain": "Never use a command form to a superior." },
+        { "type": "choice", "prompt": "（やきゅうの しあいで）＿＿。もう すこしで かてる。", "en": "(At a baseball game) Hang in there! You're close to winning.", "choices": ["がんばるな", "がんばれ", "がんばりろ"], "answer": 1, "explain": "The imperative is normal when cheering; group I り → れ." },
+        { "type": "choice", "prompt": "（ちちが こどもに）あぶないから、みちで ＿＿。", "en": "(A father to his child) It's dangerous, so don't play in the road.", "choices": ["あそべ", "あそびなさい", "あそぶな"], "answer": 2, "explain": "Because it's dangerous, the father forbids it: dictionary form + な." },
+        { "type": "input", "prompt": "（ははが こどもに）しゅくだいを ＿＿なさい。（します）", "en": "(A mother to her child) Do your homework.", "answer": "し", "explain": "The ます-stem of します is し: しなさい." },
+        { "type": "input", "prompt": "（ははが こどもに）はやく ＿＿なさい。（おきます）", "en": "(A mother to her child) Hurry and get up.", "answer": "おき", "explain": "ます-stem おき + なさい." }
+      ]
+    },
+    {
+      "id": "L33-G4",
+      "pattern": "～と 読みます ／ ～と 書いて あります",
+      "meaning": "it is read as… / it says… (is written)",
+      "explanation": "Use と to mark the exact words that are read or written, like quotation marks. ～と よみます tells you how to read a kanji or sign, and ～と かいて あります tells you what a sign or note says. かいて あります describes the result of someone's writing, so don't use かいて います for a sign. To ask, say なんと よみますか (often なんて in casual speech).",
+      "examples": [
+        { "jp": "この漢字は何と読みますか。「きそく」と読みます。", "kana": "この かんじは なんと よみますか。きそくと よみます。", "en": "How do you read this kanji? — It's read \"kisoku\"." },
+        { "jp": "あそこに「止まれ」と書いてあります。", "kana": "あそこに とまれと かいてあります。", "en": "It says \"Stop\" over there." },
+        { "jp": "ドアに「使用中」と書いてあります。", "kana": "ドアに しようちゅうと かいてあります。", "en": "It says \"Occupied\" on the door." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "あの かんじは なん＿＿ よみますか。", "en": "How do you read that kanji?", "choices": ["を", "と", "に"], "answer": 1, "explain": "The reading itself is quoted with と." },
+        { "type": "choice", "prompt": "ドアに「ひじょうぐち」と かいて ＿＿。", "en": "It says \"Emergency Exit\" on the door.", "choices": ["あります", "います", "おきます"], "answer": 0, "explain": "A written sign is a result left by someone, so かいて あります." },
+        { "type": "choice", "prompt": "かべに「たばこを すうな」＿＿ かいて あります。", "en": "It says \"No smoking\" on the wall.", "choices": ["が", "を", "と"], "answer": 2, "explain": "The words on the sign are quoted with と." },
+        { "type": "choice", "prompt": "「入口」は「いりぐち」と ＿＿。", "en": "\"入口\" is read \"iriguchi\".", "choices": ["ききます", "よみます", "いれます"], "answer": 1, "explain": "To say how something is read, use ～と よみます." },
+        { "type": "input", "prompt": "あそこに「でぐち」＿＿ かいて あります。", "en": "It says \"Exit\" over there.", "answer": "と", "explain": "Quoted words take と." },
+        { "type": "input", "prompt": "はこに「きけん」と かいて ＿＿。（plain or polite）", "en": "It says \"Danger\" on the box.", "answer": "あります", "accepted": ["ある"], "explain": "Use て + あります for writing that is there as a result." }
+      ]
+    },
+    {
+      "id": "L33-G5",
+      "pattern": "X は Y と いう 意味です",
+      "meaning": "X means Y",
+      "explanation": "Use this to explain a word, sign or symbol. Y can be a word or a whole sentence in the plain form, including imperatives and prohibitives: この マークは とまれと いう いみです. To ask, say どういう いみですか, not なんの いみですか, when you want to know what something means. Don't drop と before いう.",
+      "examples": [
+        { "jp": "このマークはどういう意味ですか。", "kana": "この マークは どういう いみですか。", "en": "What does this mark mean?" },
+        { "jp": "「立入禁止」は入るなという意味です。", "kana": "たちいりきんしは はいるなと いう いみです。", "en": "\"Tachiiri kinshi\" means \"do not enter\"." },
+        { "jp": "このマークは洗濯機で洗えるという意味です。", "kana": "この マークは せんたくきで あらえると いう いみです。", "en": "This mark means that it can be washed in a washing machine." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この マークは ＿＿ いみですか。", "en": "What does this mark mean?", "choices": ["どういう", "どうして", "どうやって"], "answer": 0, "explain": "どういう いみ asks what something means." },
+        { "type": "choice", "prompt": "「むりょう」は おかねが いらない＿＿ いみです。", "en": "\"Muryou\" means that you don't need money.", "choices": ["を いう", "に いう", "と いう"], "answer": 2, "explain": "The explanation is linked with と いう." },
+        { "type": "choice", "prompt": "「えいぎょうちゅう」は いま みせが ＿＿と いう いみです。", "en": "\"Eigyouchuu\" means that the shop is open now.", "choices": ["あいて います", "あいて いる", "あいて いて"], "answer": 1, "explain": "Use the plain form before と いう いみです." },
+        { "type": "choice", "prompt": "「しようきんし」は ＿＿と いう いみです。", "en": "\"Shiyou kinshi\" means \"don't use it\".", "choices": ["つかうな", "つかえ", "つかおう"], "answer": 0, "explain": "きんし is a prohibition, so use the prohibitive form." },
+        { "type": "input", "prompt": "この マークは「とまれ」＿＿ いみです。（two words, three kana）", "en": "This mark means \"stop\".", "answer": "という", "explain": "X は Y と いう いみです." },
+        { "type": "input", "prompt": "「ちゅうしゃきんし」は くるまを ＿＿と いう いみです。（とめます, prohibitive）", "en": "\"Chuusha kinshi\" means \"do not park\".", "answer": "とめるな", "explain": "Prohibitive: dictionary form とめる + な." }
+      ]
+    },
+    {
+      "id": "L33-G6",
+      "pattern": "（person は）～と 言って いました",
+      "meaning": "(someone) said that… (passing on a message)",
+      "explanation": "Use ～と いって いました to pass on what a third person said; the quoted part is usually in the plain form. ～と いいました simply reports the fact that the words were said, while ～と いって いました focuses on sharing the content with your listener. Use the tense the speaker originally used: if Kim said \"I'll be late\", say おくれると いって いました. Don't use it for your own words.",
+      "examples": [
+        { "jp": "田中さんは三十分ぐらい遅れると言っていました。", "kana": "たなかさんは さんじゅっぷんぐらい おくれると いっていました。", "en": "Tanaka said they'd be about thirty minutes late." },
+        { "jp": "キムさんは会議に出席できないと言っていました。", "kana": "キムさんは かいぎに しゅっせきできないと いっていました。", "en": "Kim said they can't attend the meeting." },
+        { "jp": "課長は何と言っていましたか。", "kana": "かちょうは なんと いっていましたか。", "en": "What did the section manager say?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "リーさんは あした ＿＿と いって いました。", "en": "Lee said they would take tomorrow off.", "choices": ["やすんで", "やすむ", "やすみ"], "answer": 1, "explain": "The message is in the plain form before と." },
+        { "type": "choice", "prompt": "マリアさんは ごじに もどる＿＿ いって いました。", "en": "Maria said they'd be back at five.", "choices": ["と", "を", "が"], "answer": 0, "explain": "The quoted content takes と." },
+        { "type": "choice", "prompt": "ぶちょうは あしたの かいぎは くじからだ＿＿。", "en": "The manager said that tomorrow's meeting is from nine.", "choices": ["を いって いました", "に いって いました", "と いって いました"], "answer": 2, "explain": "Pass on someone's words with ～と いって いました." },
+        { "type": "choice", "prompt": "きむらさんは きのうの えいがは ＿＿と いって いました。", "en": "Kimura said yesterday's movie was interesting.", "choices": ["おもしろくて", "おもしろかった", "おもしろいだった"], "answer": 1, "explain": "The plain past of おもしろい is おもしろかった." },
+        { "type": "input", "prompt": "たなかさんは「きょうは いけません」と いいました。→ たなかさんは きょうは ＿＿と いって いました。", "en": "Tanaka said they can't go today.", "answer": "いけない", "explain": "Change いけません to its plain form いけない." },
+        { "type": "input", "prompt": "キムさんは レポートを もう ＿＿と いって いました。（だしました）", "en": "Kim said they had already handed in the report.", "answer": "だした", "explain": "Plain past of だします is だした." }
+      ]
+    },
+    {
+      "id": "L33-G7",
+      "pattern": "（person に）～と 伝えて いただけませんか",
+      "meaning": "Could you please tell (person) that…?",
+      "explanation": "This is a polite way to leave a message for someone who isn't there. The person who gets the message takes に, and the message, usually in the plain form, takes と. ～て いただけませんか is more polite than ～て ください, so it is good on the phone. Don't mix it up with ～と いって いました, which delivers a message instead of leaving one.",
+      "examples": [
+        { "jp": "すみませんが、木村さんに「あとで電話をください」と伝えていただけませんか。", "kana": "すみませんが、きむらさんに あとで でんわを くださいと つたえていただけませんか。", "en": "Excuse me, but could you please ask Kimura to call me later?" },
+        { "jp": "部長に少し遅れると伝えていただけませんか。", "kana": "ぶちょうに すこし おくれると つたえていただけませんか。", "en": "Could you please tell the manager that I'll be a little late?" },
+        { "jp": "リーさんに会議は三時からだと伝えていただけませんか。", "kana": "リーさんに かいぎは さんじからだと つたえていただけませんか。", "en": "Could you please tell Lee that the meeting starts at three?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "すみませんが、たなかさん＿＿ あした いけないと つたえて いただけませんか。", "en": "Excuse me, could you please tell Tanaka that I can't go tomorrow?", "choices": ["を", "に", "で"], "answer": 1, "explain": "The receiver of the message takes に." },
+        { "type": "choice", "prompt": "かちょうに いま えきに ついたと ＿＿ いただけませんか。", "en": "Could you please tell the section manager that I've just arrived at the station?", "choices": ["つたえ", "つたえる", "つたえて"], "answer": 2, "explain": "いただけませんか follows the て-form." },
+        { "type": "choice", "prompt": "せんせいに きょうは やすむ＿＿ つたえて いただけませんか。", "en": "Could you please tell the teacher that I'll be absent today?", "choices": ["と", "の", "を"], "answer": 0, "explain": "The message is marked with と." },
+        { "type": "choice", "prompt": "マリアさんに しょくどうで まって いると つたえて ＿＿。", "en": "Could you please tell Maria that I'm waiting in the cafeteria?", "choices": ["あげませんか", "いただけませんか", "いって いました"], "answer": 1, "explain": "～て いただけませんか is the polite request." },
+        { "type": "input", "prompt": "キムさんに パーティーは ろくじからだ＿＿ つたえて いただけませんか。", "en": "Could you please tell Kim that the party is from six?", "answer": "と", "explain": "The content of the message takes と." },
+        { "type": "input", "prompt": "ぶちょうに あとで れんらくすると ＿＿ いただけませんか。（つたえます）", "en": "Could you please tell the manager that I'll contact them later?", "answer": "つたえて", "explain": "つたえます is group II: つたえて." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "逃", "meaning": "escape", "on": ["トウ"], "kun": ["にげる", "にがす", "のがす"], "words": [
+      { "word": "逃げる", "kana": "にげる", "en": "to run away" },
+      { "word": "逃走", "kana": "とうそう", "en": "escape, flight" }
+    ] },
+    { "char": "投", "meaning": "throw", "on": ["トウ"], "kun": ["なげる"], "words": [
+      { "word": "投げる", "kana": "なげる", "en": "to throw" },
+      { "word": "投手", "kana": "とうしゅ", "en": "pitcher (baseball)" }
+    ] },
+    { "char": "守", "meaning": "protect, obey", "on": ["シュ", "ス"], "kun": ["まもる"], "words": [
+      { "word": "守る", "kana": "まもる", "en": "to protect, to keep (a rule)" },
+      { "word": "留守", "kana": "るす", "en": "being away from home" }
+    ] },
+    { "char": "席", "meaning": "seat", "on": ["セキ"], "kun": [], "words": [
+      { "word": "席", "kana": "せき", "en": "seat" },
+      { "word": "出席", "kana": "しゅっせき", "en": "attendance" },
+      { "word": "欠席", "kana": "けっせき", "en": "absence" }
+    ] },
+    { "char": "危", "meaning": "dangerous", "on": ["キ"], "kun": ["あぶない", "あやうい"], "words": [
+      { "word": "危ない", "kana": "あぶない", "en": "dangerous" },
+      { "word": "危険", "kana": "きけん", "en": "danger" }
+    ] },
+    { "char": "規", "meaning": "standard, rule", "on": ["キ"], "kun": [], "words": [
+      { "word": "規則", "kana": "きそく", "en": "rule, regulation" },
+      { "word": "定規", "kana": "じょうぎ", "en": "ruler (for drawing lines)" }
+    ] },
+    { "char": "則", "meaning": "rule, law", "on": ["ソク"], "kun": [], "words": [
+      { "word": "規則", "kana": "きそく", "en": "rule, regulation" },
+      { "word": "法則", "kana": "ほうそく", "en": "law, principle" }
+    ] }
+  ]
+}

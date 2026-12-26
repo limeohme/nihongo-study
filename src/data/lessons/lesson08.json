@@ -1,0 +1,217 @@
+{
+  "lesson": 8,
+  "title": "Describing things",
+  "vocab": [
+    { "id": "L08-V001", "kana": "ハンサム", "en": "handsome", "pos": "na-adj" },
+    { "id": "L08-V002", "kana": "きれい", "en": "beautiful, clean", "pos": "na-adj", "note": "ends in い but is a な-adjective" },
+    { "id": "L08-V003", "kana": "しずか", "kanji": "静か", "en": "quiet", "pos": "na-adj" },
+    { "id": "L08-V004", "kana": "にぎやか", "en": "lively, bustling", "pos": "na-adj" },
+    { "id": "L08-V005", "kana": "ゆうめい", "kanji": "有名", "en": "famous", "pos": "na-adj", "note": "ends in い but is a な-adjective" },
+    { "id": "L08-V006", "kana": "しんせつ", "kanji": "親切", "en": "kind, helpful", "pos": "na-adj", "note": "not used about one's own family" },
+    { "id": "L08-V007", "kana": "げんき", "kanji": "元気", "en": "healthy, energetic", "pos": "na-adj" },
+    { "id": "L08-V008", "kana": "ひま", "kanji": "暇", "en": "free (time)", "pos": "na-adj" },
+    { "id": "L08-V009", "kana": "べんり", "kanji": "便利", "en": "convenient", "pos": "na-adj" },
+    { "id": "L08-V010", "kana": "すてき", "en": "lovely, nice", "pos": "na-adj" },
+    { "id": "L08-V011", "kana": "おおきい", "kanji": "大きい", "en": "big", "pos": "i-adj" },
+    { "id": "L08-V012", "kana": "ちいさい", "kanji": "小さい", "en": "small", "pos": "i-adj" },
+    { "id": "L08-V013", "kana": "あたらしい", "kanji": "新しい", "en": "new, fresh", "pos": "i-adj" },
+    { "id": "L08-V014", "kana": "ふるい", "kanji": "古い", "en": "old (not of people)", "pos": "i-adj" },
+    { "id": "L08-V015", "kana": "いい", "en": "good", "pos": "i-adj", "note": "negative: よくないです" },
+    { "id": "L08-V016", "kana": "わるい", "kanji": "悪い", "en": "bad", "pos": "i-adj" },
+    { "id": "L08-V017", "kana": "あつい", "kanji": "暑い", "en": "hot (weather)", "pos": "i-adj" },
+    { "id": "L08-V018", "kana": "さむい", "kanji": "寒い", "en": "cold (weather)", "pos": "i-adj" },
+    { "id": "L08-V019", "kana": "つめたい", "kanji": "冷たい", "en": "cold (to the touch)", "pos": "i-adj" },
+    { "id": "L08-V020", "kana": "むずかしい", "kanji": "難しい", "en": "difficult", "pos": "i-adj" },
+    { "id": "L08-V021", "kana": "やさしい", "kanji": "易しい", "en": "easy", "pos": "i-adj" },
+    { "id": "L08-V022", "kana": "たかい", "kanji": "高い", "en": "expensive, tall, high", "pos": "i-adj" },
+    { "id": "L08-V023", "kana": "やすい", "kanji": "安い", "en": "cheap", "pos": "i-adj" },
+    { "id": "L08-V024", "kana": "おもしろい", "en": "interesting, funny", "pos": "i-adj" },
+    { "id": "L08-V025", "kana": "おいしい", "en": "delicious", "pos": "i-adj" },
+    { "id": "L08-V026", "kana": "いそがしい", "kanji": "忙しい", "en": "busy", "pos": "i-adj" },
+    { "id": "L08-V027", "kana": "たのしい", "kanji": "楽しい", "en": "fun, enjoyable", "pos": "i-adj" },
+    { "id": "L08-V028", "kana": "しろい", "kanji": "白い", "en": "white", "pos": "i-adj" },
+    { "id": "L08-V029", "kana": "くろい", "kanji": "黒い", "en": "black", "pos": "i-adj" },
+    { "id": "L08-V030", "kana": "あかい", "kanji": "赤い", "en": "red", "pos": "i-adj" },
+    { "id": "L08-V031", "kana": "あおい", "kanji": "青い", "en": "blue", "pos": "i-adj" },
+    { "id": "L08-V032", "kana": "さくら", "kanji": "桜", "en": "cherry blossom", "pos": "noun" },
+    { "id": "L08-V033", "kana": "やま", "kanji": "山", "en": "mountain", "pos": "noun" },
+    { "id": "L08-V034", "kana": "まち", "kanji": "町", "en": "town, city", "pos": "noun" },
+    { "id": "L08-V035", "kana": "たべもの", "kanji": "食べ物", "en": "food", "pos": "noun" },
+    { "id": "L08-V036", "kana": "ところ", "kanji": "所", "en": "place", "pos": "noun" },
+    { "id": "L08-V037", "kana": "りょう", "kanji": "寮", "en": "dormitory", "pos": "noun" },
+    { "id": "L08-V038", "kana": "せいかつ", "kanji": "生活", "en": "daily life", "pos": "noun" },
+    { "id": "L08-V039", "kana": "しごと", "kanji": "仕事", "en": "work, job", "pos": "noun" },
+    { "id": "L08-V040", "kana": "どう", "en": "how", "pos": "adverb" },
+    { "id": "L08-V041", "kana": "どんな", "en": "what kind of", "pos": "other", "note": "always followed by a noun" },
+    { "id": "L08-V042", "kana": "どれ", "en": "which one (of three or more)", "pos": "pronoun" },
+    { "id": "L08-V043", "kana": "とても", "en": "very", "pos": "adverb" },
+    { "id": "L08-V044", "kana": "あまり", "en": "not very (with negative)", "pos": "adverb" },
+    { "id": "L08-V045", "kana": "そして", "en": "and, and then", "pos": "conjunction" }
+  ],
+  "grammar": [
+    {
+      "id": "L08-G1",
+      "pattern": "い-adj です／い-adj（～い→～くない）です",
+      "meaning": "Describing with い-adjectives, affirmative and negative.",
+      "explanation": "い-adjectives end in い, such as たかい and おもしろい; in polite speech just add です. For the negative, drop the final い and add くないです: たかい → たかくないです. The adjective いい is irregular: its negative is よくないです, not いくないです. Watch out for きれい and ゆうめい: they end in い but are な-adjectives.",
+      "examples": [
+        { "jp": "この 本は おもしろいです。", "kana": "この ほんは おもしろいです。", "en": "This book is interesting." },
+        { "jp": "今日は 寒くないです。", "kana": "きょうは さむくないです。", "en": "It isn't cold today." },
+        { "jp": "わたしの 部屋は 大きくないです。", "kana": "わたしの へやは おおきくないです。", "en": "My room isn't big." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この カメラは ＿＿。", "en": "This camera is not expensive.", "choices": ["たかいじゃありません", "たかくないです", "たかいないです"], "answer": 1, "explain": "い-adjective negative: drop い, add くないです." },
+        { "type": "choice", "prompt": "きょうは ＿＿です。", "en": "It's hot today.", "choices": ["あつい", "あつく", "あつな"], "answer": 0, "explain": "In the affirmative, an い-adjective goes straight before です." },
+        { "type": "choice", "prompt": "その えいがは いいですか。いいえ、＿＿。", "en": "Is that movie good? No, it isn't good.", "choices": ["いくないです", "いいじゃありません", "よくないです"], "answer": 2, "explain": "いい is irregular: its negative is よくないです." },
+        { "type": "choice", "prompt": "Which word is NOT an い-adjective? ＿＿", "en": "きれい is a な-adjective.", "choices": ["おおきい", "きれい", "あたらしい", "たかい"], "answer": 1, "explain": "きれい ends in い but is a な-adjective." },
+        { "type": "input", "prompt": "Make it negative: にほんごは むずかしいです → にほんごは ＿＿。", "en": "Japanese is not difficult.", "answer": "むずかしくないです", "explain": "むずかしい → むずかしくないです." },
+        { "type": "input", "prompt": "Make it negative: この みせは やすいです → この みせは ＿＿。", "en": "This shop is not cheap.", "answer": "やすくないです", "explain": "やすい → やすくないです." }
+      ]
+    },
+    {
+      "id": "L08-G2",
+      "pattern": "な-adj です／な-adj じゃありません",
+      "meaning": "Describing with な-adjectives, affirmative and negative.",
+      "explanation": "な-adjectives like しずか and べんり behave much like nouns. Add です for the affirmative and じゃありません (or the more formal ではありません) for the negative: しずかじゃありません. Never use the い-adjective ending with them: きれいくないです is wrong. Learn each adjective's type together with its meaning.",
+      "examples": [
+        { "jp": "この 町は 静かです。", "kana": "この まちは しずかです。", "en": "This town is quiet." },
+        { "jp": "ワットさんは 親切です。", "kana": "ワットさんは しんせつです。", "en": "Mr. Watt is kind." },
+        { "jp": "今日は 暇じゃありません。", "kana": "きょうは ひまじゃありません。", "en": "I'm not free today." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この こうえんは ＿＿。", "en": "This park is not quiet.", "choices": ["しずかじゃありません", "しずかくないです", "しずかないです"], "answer": 0, "explain": "な-adjective negative: じゃありません." },
+        { "type": "choice", "prompt": "やまださんは とても ＿＿です。", "en": "Mr. Yamada is very kind.", "choices": ["しんせつ", "しんせつな", "しんせつい"], "answer": 0, "explain": "Before です, a な-adjective appears without な." },
+        { "type": "choice", "prompt": "この へやは きれいですか。いいえ、＿＿。", "en": "Is this room clean? No, it isn't clean.", "choices": ["きれいくないです", "きれいないです", "きれいじゃありません"], "answer": 2, "explain": "きれい is a な-adjective, so its negative is きれいじゃありません." },
+        { "type": "choice", "prompt": "Which is a な-adjective? ＿＿", "en": "ゆうめい (famous) is a な-adjective.", "choices": ["さむい", "ゆうめい", "あかい", "おいしい"], "answer": 1, "explain": "ゆうめい ends in い but is a な-adjective." },
+        { "type": "input", "prompt": "Make it negative: わたしは ひまです → わたしは ひま＿＿。", "en": "I'm not free.", "answer": "じゃありません", "accepted": ["ではありません"], "explain": "な-adjectives take じゃありません in the negative." },
+        { "type": "input", "prompt": "Make it negative: この まちは ゆうめいです → この まちは ＿＿。", "en": "This town is not famous.", "answer": "ゆうめいじゃありません", "accepted": ["ゆうめいではありません"], "explain": "ゆうめい is a な-adjective: ゆうめいじゃありません." }
+      ]
+    },
+    {
+      "id": "L08-G3",
+      "pattern": "い-adj（～い） N／な-adj な N",
+      "meaning": "Using an adjective before a noun.",
+      "explanation": "To describe a noun directly, put the adjective in front of it. い-adjectives go straight before the noun: たかい やま. な-adjectives need な between the adjective and the noun: しずかな まち — this is where their name comes from. Common mistakes are forgetting な (しずか まち) or adding な to an い-adjective (たかいな やま).",
+      "examples": [
+        { "jp": "富士山は 高い 山です。", "kana": "ふじさんは たかい やまです。", "en": "Mt. Fuji is a high mountain." },
+        { "jp": "奈良は 静かな 町です。", "kana": "ならは しずかな まちです。", "en": "Nara is a quiet town." },
+        { "jp": "新しい 車を 買いました。", "kana": "あたらしい くるまを かいました。", "en": "I bought a new car." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "きょうとは ＿＿ まちです。", "en": "Kyoto is a beautiful city.", "choices": ["きれい", "きれいな", "きれいの"], "answer": 1, "explain": "きれい is a な-adjective, so it needs な before a noun." },
+        { "type": "choice", "prompt": "これは ＿＿ ほんです。", "en": "This is an interesting book.", "choices": ["おもしろい", "おもしろいな", "おもしろな"], "answer": 0, "explain": "い-adjectives go directly before the noun." },
+        { "type": "choice", "prompt": "ここは ＿＿ ところですね。", "en": "This is a lively place, isn't it?", "choices": ["にぎやか", "にぎやかい", "にぎやかな"], "answer": 2, "explain": "にぎやか + な + noun." },
+        { "type": "choice", "prompt": "あの ＿＿ ひとは だれですか。", "en": "Who is that handsome person?", "choices": ["ハンサムの", "ハンサムな", "ハンサム"], "answer": 1, "explain": "ハンサム is a な-adjective: ハンサムな ひと." },
+        { "type": "input", "prompt": "ゆうめい＿＿ レストランで たべました。", "en": "I ate at a famous restaurant.", "answer": "な", "explain": "ゆうめい is a な-adjective, so add な before a noun." },
+        { "type": "input", "prompt": "Put before the noun: べんり + じしょ → ＿＿ じしょ", "en": "a handy dictionary", "answer": "べんりな", "explain": "な-adjective + な + noun." }
+      ]
+    },
+    {
+      "id": "L08-G4",
+      "pattern": "とても／あまり ～ない",
+      "meaning": "very / not very",
+      "explanation": "とても means 'very' and is used with affirmative sentences: とても おいしいです. あまり means 'not very' and must be used with a negative form: あまり おいしくないです. A common mistake is using あまり with an affirmative adjective; あまり おいしいです is wrong.",
+      "examples": [
+        { "jp": "この カレーは とても おいしいです。", "kana": "この カレーは とても おいしいです。", "en": "This curry is very tasty." },
+        { "jp": "今日は あまり 寒くないです。", "kana": "きょうは あまり さむくないです。", "en": "It isn't very cold today." },
+        { "jp": "この 町は あまり にぎやかじゃありません。", "kana": "この まちは あまり にぎやかじゃありません。", "en": "This town isn't very lively." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ふじさんは ＿＿ たかいです。", "en": "Mt. Fuji is very high.", "choices": ["とても", "あまり", "まだ"], "answer": 0, "explain": "With an affirmative adjective, use とても." },
+        { "type": "choice", "prompt": "この ほんは ＿＿ おもしろくないです。", "en": "This book isn't very interesting.", "choices": ["とても", "あまり", "もう"], "answer": 1, "explain": "あまり goes with a negative: 'not very'." },
+        { "type": "choice", "prompt": "わたしの へやは あまり ＿＿。", "en": "My room isn't very big.", "choices": ["おおきいです", "きれいです", "おおきくないです"], "answer": 2, "explain": "あまり must be followed by a negative form." },
+        { "type": "choice", "prompt": "Choose the correct sentence: ＿＿", "en": "It isn't very tasty.", "choices": ["あまり おいしいです", "あまり おいしくないです", "あまり おいしいでした"], "answer": 1, "explain": "あまり + negative adjective." },
+        { "type": "input", "prompt": "この まちは ＿＿ しずかじゃありません。", "en": "This town isn't very quiet.", "answer": "あまり", "explain": "'Not very' with a negative is あまり." },
+        { "type": "input", "prompt": "きょうは ＿＿ いそがしいです。", "en": "I'm very busy today.", "answer": "とても", "explain": "'Very' with an affirmative is とても." }
+      ]
+    },
+    {
+      "id": "L08-G5",
+      "pattern": "N は どうですか／N は どんな N ですか",
+      "meaning": "How is …? / What kind of … is it?",
+      "explanation": "どうですか asks for someone's impression of something: にほんの せいかつは どうですか (How is life in Japan?). どんな is always followed by a noun and asks what kind of thing it is: どんな まちですか. Answer どう with an adjective, and どんな with adjective + noun: にぎやかな まちです. Don't use どんな alone at the end of a question.",
+      "examples": [
+        { "jp": "日本の 生活は どうですか。とても 楽しいです。", "kana": "にほんの せいかつは どうですか。とても たのしいです。", "en": "How is life in Japan? It's a lot of fun." },
+        { "jp": "大阪は どんな 町ですか。にぎやかな 町です。", "kana": "おおさかは どんな まちですか。にぎやかな まちです。", "en": "What kind of city is Osaka? It's a lively city." },
+        { "jp": "新しい 仕事は どうですか。", "kana": "あたらしい しごとは どうですか。", "en": "How is your new job?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "にほんの たべものは ＿＿ですか。おいしいです。", "en": "How is Japanese food? It's delicious.", "choices": ["どう", "どんな", "どれ"], "answer": 0, "explain": "どうですか asks for an impression." },
+        { "type": "choice", "prompt": "ほっかいどうは ＿＿ ところですか。", "en": "What kind of place is Hokkaido?", "choices": ["どう", "どんな", "どこ"], "answer": 1, "explain": "どんな + noun asks 'what kind of'." },
+        { "type": "choice", "prompt": "A: やまださんは どんな ひとですか。 B: ＿＿。", "en": "A: What kind of person is Mr. Yamada? B: He's a kind person.", "choices": ["はい、ひとです", "しんせつです ひと", "しんせつな ひとです"], "answer": 2, "explain": "Answer どんな N with adjective + noun." },
+        { "type": "choice", "prompt": "A: きむらさんの くるまは ＿＿ くるまですか。 B: あかい くるまです。", "en": "A: What kind of car is Ms. Kimura's? B: It's a red car.", "choices": ["どんな", "なん", "どう"], "answer": 0, "explain": "Before a noun, use どんな." },
+        { "type": "input", "prompt": "きょうとは ＿＿ まちですか。ふるい まちです。", "en": "What kind of city is Kyoto? It's an old city.", "answer": "どんな", "explain": "どんな is followed by the noun まち." },
+        { "type": "input", "prompt": "りょうの せいかつは ＿＿ですか。たのしいです。", "en": "How is life in the dorm? It's fun.", "answer": "どう", "explain": "どうですか asks for an impression." }
+      ]
+    },
+    {
+      "id": "L08-G6",
+      "pattern": "S1 が、S2",
+      "meaning": "S1, but S2",
+      "explanation": "が at the end of a clause joins two sentences that contrast: たかいですが、おいしいです (It's expensive, but tasty). In polite speech, keep both parts in the です/ます style. This が is different from the subject marker が; it always comes after a full sentence and is followed by a comma.",
+      "examples": [
+        { "jp": "日本の 食べ物は おいしいですが、高いです。", "kana": "にほんの たべものは おいしいですが、たかいです。", "en": "Japanese food is delicious, but expensive." },
+        { "jp": "この 部屋は 小さいですが、きれいです。", "kana": "この へやは ちいさいですが、きれいです。", "en": "This room is small, but clean." },
+        { "jp": "仕事は 忙しいですが、おもしろいです。", "kana": "しごとは いそがしいですが、おもしろいです。", "en": "My job is busy, but interesting." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この カメラは たかいです＿＿、とても いいです。", "en": "This camera is expensive, but very good.", "choices": ["が", "と", "を"], "answer": 0, "explain": "が joins two contrasting sentences." },
+        { "type": "choice", "prompt": "にほんごは むずかしいですが、＿＿。", "en": "Japanese is difficult, but fun.", "choices": ["むずかしいです", "たのしいです", "たかいです"], "answer": 1, "explain": "After が, the second part should contrast with the first." },
+        { "type": "choice", "prompt": "あの みせは やすいですが、＿＿。", "en": "That shop is cheap, but not very tasty.", "choices": ["やすいです", "とても やすいです", "あまり おいしくないです"], "answer": 2, "explain": "A contrast is needed after が." },
+        { "type": "choice", "prompt": "わたしの まちは しずかです＿＿、べんりじゃありません。", "en": "My town is quiet, but not convenient.", "choices": ["が", "と", "の"], "answer": 0, "explain": "が means 'but' between clauses." },
+        { "type": "input", "prompt": "りょうは ふるいです＿＿、きれいです。", "en": "The dorm is old, but clean.", "answer": "が", "explain": "Old vs clean is a contrast, so use が." },
+        { "type": "input", "prompt": "やまは さむいです＿＿、たのしいです。", "en": "The mountains are cold, but fun.", "answer": "が", "explain": "Cold vs fun is a contrast, so use が." }
+      ]
+    },
+    {
+      "id": "L08-G7",
+      "pattern": "N は どれですか",
+      "meaning": "Which one is …? (out of three or more)",
+      "explanation": "どれ means 'which one' when choosing among three or more things, and it stands alone without a noun: きむらさんの かさは どれですか. If you want to put a noun after 'which', use どの instead: どの かさですか. どれ ほん is a common mistake.",
+      "examples": [
+        { "jp": "木村さんの 傘は どれですか。あの 青い 傘です。", "kana": "きむらさんの かさは どれですか。あの あおい かさです。", "en": "Which umbrella is Ms. Kimura's? That blue one." },
+        { "jp": "あなたの かばんは どれですか。その 黒い かばんです。", "kana": "あなたの かばんは どれですか。その くろい かばんです。", "en": "Which bag is yours? That black one there." },
+        { "jp": "日本語の 辞書は どれですか。これです。", "kana": "にほんごの じしょは どれですか。これです。", "en": "Which one is the Japanese dictionary? This one." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ミラーさんの かばんは ＿＿ですか。", "en": "Which bag is Mr. Miller's?", "choices": ["どれ", "どの", "どんな"], "answer": 0, "explain": "どれ stands alone without a noun." },
+        { "type": "choice", "prompt": "＿＿ かばんですか。あの しろい かばんです。", "en": "Which bag is it? That white bag.", "choices": ["どれ", "どの", "どう"], "answer": 1, "explain": "Before a noun, 'which' is どの." },
+        { "type": "choice", "prompt": "あなたの かさは どれですか。＿＿。", "en": "Which umbrella is yours? That red one.", "choices": ["はい、そうです", "どれです", "その あかい かさです"], "answer": 2, "explain": "Answer どれ by pointing out the item." },
+        { "type": "choice", "prompt": "Which book is it? → ＿＿", "en": "Which book is it?", "choices": ["どれ ほんですか", "どの ほんですか", "どれの ほんですか"], "answer": 1, "explain": "どれ can't be followed by a noun; use どの." },
+        { "type": "input", "prompt": "わたしの くつは ＿＿ですか。", "en": "Which ones are my shoes?", "answer": "どれ", "explain": "どれですか asks 'which one'." },
+        { "type": "input", "prompt": "＿＿ やまですか。あの たかい やまです。", "en": "Which mountain is it? That tall one.", "answer": "どの", "explain": "'Which' before a noun is どの." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "大", "meaning": "big", "on": ["ダイ", "タイ"], "kun": ["おおきい"], "words": [
+      { "word": "大きい", "kana": "おおきい", "en": "big" },
+      { "word": "大学", "kana": "だいがく", "en": "university" },
+      { "word": "大切", "kana": "たいせつ", "en": "important" }
+    ] },
+    { "char": "小", "meaning": "small", "on": ["ショウ"], "kun": ["ちいさい", "こ"], "words": [
+      { "word": "小さい", "kana": "ちいさい", "en": "small" },
+      { "word": "小学校", "kana": "しょうがっこう", "en": "elementary school" }
+    ] },
+    { "char": "新", "meaning": "new", "on": ["シン"], "kun": ["あたらしい"], "words": [
+      { "word": "新しい", "kana": "あたらしい", "en": "new" },
+      { "word": "新聞", "kana": "しんぶん", "en": "newspaper" }
+    ] },
+    { "char": "古", "meaning": "old", "on": ["コ"], "kun": ["ふるい"], "words": [
+      { "word": "古い", "kana": "ふるい", "en": "old" },
+      { "word": "中古", "kana": "ちゅうこ", "en": "second-hand, used" }
+    ] },
+    { "char": "高", "meaning": "high, expensive", "on": ["コウ"], "kun": ["たかい"], "words": [
+      { "word": "高い", "kana": "たかい", "en": "expensive, high" },
+      { "word": "高校", "kana": "こうこう", "en": "high school" }
+    ] },
+    { "char": "安", "meaning": "cheap, peaceful", "on": ["アン"], "kun": ["やすい"], "words": [
+      { "word": "安い", "kana": "やすい", "en": "cheap" },
+      { "word": "安心", "kana": "あんしん", "en": "relief, peace of mind" }
+    ] },
+    { "char": "山", "meaning": "mountain", "on": ["サン"], "kun": ["やま"], "words": [
+      { "word": "山", "kana": "やま", "en": "mountain" },
+      { "word": "富士山", "kana": "ふじさん", "en": "Mt. Fuji" }
+    ] }
+  ]
+}

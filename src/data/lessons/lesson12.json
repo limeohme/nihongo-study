@@ -1,0 +1,177 @@
+{
+  "lesson": 12,
+  "title": "Past tense and comparisons",
+  "vocab": [
+    { "id": "L12-V001", "kana": "かんたん", "kanji": "簡単", "en": "easy, simple", "pos": "na-adj" },
+    { "id": "L12-V002", "kana": "ちかい", "kanji": "近い", "en": "near", "pos": "i-adj" },
+    { "id": "L12-V003", "kana": "とおい", "kanji": "遠い", "en": "far", "pos": "i-adj" },
+    { "id": "L12-V004", "kana": "はやい", "kanji": "速い", "en": "fast; early", "pos": "i-adj", "note": "early is written 早い" },
+    { "id": "L12-V005", "kana": "おそい", "kanji": "遅い", "en": "slow; late", "pos": "i-adj" },
+    { "id": "L12-V006", "kana": "おおい", "kanji": "多い", "en": "many, a lot", "pos": "i-adj", "note": "ひとが おおいです" },
+    { "id": "L12-V007", "kana": "すくない", "kanji": "少ない", "en": "few, little", "pos": "i-adj" },
+    { "id": "L12-V008", "kana": "あたたかい", "kanji": "暖かい", "en": "warm", "pos": "i-adj", "note": "warm to the touch: 温かい" },
+    { "id": "L12-V009", "kana": "すずしい", "kanji": "涼しい", "en": "cool (weather)", "pos": "i-adj" },
+    { "id": "L12-V010", "kana": "あまい", "kanji": "甘い", "en": "sweet", "pos": "i-adj" },
+    { "id": "L12-V011", "kana": "からい", "kanji": "辛い", "en": "spicy, hot", "pos": "i-adj" },
+    { "id": "L12-V012", "kana": "おもい", "kanji": "重い", "en": "heavy", "pos": "i-adj" },
+    { "id": "L12-V013", "kana": "かるい", "kanji": "軽い", "en": "light (weight)", "pos": "i-adj" },
+    { "id": "L12-V014", "kana": "いい", "en": "prefer, would rather have", "pos": "i-adj", "note": "コーヒーが いいです = I'd prefer coffee" },
+    { "id": "L12-V015", "kana": "きせつ", "kanji": "季節", "en": "season", "pos": "noun" },
+    { "id": "L12-V016", "kana": "はる", "kanji": "春", "en": "spring", "pos": "noun" },
+    { "id": "L12-V017", "kana": "なつ", "kanji": "夏", "en": "summer", "pos": "noun" },
+    { "id": "L12-V018", "kana": "あき", "kanji": "秋", "en": "autumn, fall", "pos": "noun" },
+    { "id": "L12-V019", "kana": "ふゆ", "kanji": "冬", "en": "winter", "pos": "noun" },
+    { "id": "L12-V020", "kana": "てんき", "kanji": "天気", "en": "weather", "pos": "noun" },
+    { "id": "L12-V021", "kana": "あめ", "kanji": "雨", "en": "rain", "pos": "noun" },
+    { "id": "L12-V022", "kana": "ゆき", "kanji": "雪", "en": "snow", "pos": "noun" },
+    { "id": "L12-V023", "kana": "くもり", "kanji": "曇り", "en": "cloudy weather", "pos": "noun" },
+    { "id": "L12-V024", "kana": "ホテル", "en": "hotel", "pos": "noun" },
+    { "id": "L12-V025", "kana": "くうこう", "kanji": "空港", "en": "airport", "pos": "noun" },
+    { "id": "L12-V026", "kana": "うみ", "kanji": "海", "en": "sea, ocean", "pos": "noun" },
+    { "id": "L12-V027", "kana": "せかい", "kanji": "世界", "en": "world", "pos": "noun" },
+    { "id": "L12-V028", "kana": "パーティー", "en": "party", "pos": "noun" },
+    { "id": "L12-V029", "kana": "まつり", "kanji": "祭り", "en": "festival", "pos": "noun", "note": "often おまつり" },
+    { "id": "L12-V030", "kana": "すきやき", "en": "sukiyaki (beef hot pot)", "pos": "noun" },
+    { "id": "L12-V031", "kana": "さしみ", "kanji": "刺身", "en": "sashimi (sliced raw fish)", "pos": "noun" },
+    { "id": "L12-V032", "kana": "すし", "en": "sushi", "pos": "noun", "note": "often おすし" },
+    { "id": "L12-V033", "kana": "てんぷら", "en": "tempura", "pos": "noun" },
+    { "id": "L12-V034", "kana": "ぶたにく", "kanji": "豚肉", "en": "pork", "pos": "noun" },
+    { "id": "L12-V035", "kana": "とりにく", "kanji": "鶏肉", "en": "chicken (meat)", "pos": "noun" },
+    { "id": "L12-V036", "kana": "ぎゅうにく", "kanji": "牛肉", "en": "beef", "pos": "noun" },
+    { "id": "L12-V037", "kana": "いけばな", "kanji": "生け花", "en": "flower arranging", "pos": "noun" },
+    { "id": "L12-V038", "kana": "どちら", "en": "which (of two)", "pos": "pronoun" },
+    { "id": "L12-V039", "kana": "どちらも", "en": "both", "pos": "expression" },
+    { "id": "L12-V040", "kana": "いちばん", "en": "the most, best", "pos": "adverb" },
+    { "id": "L12-V041", "kana": "ずっと", "en": "much (more), by far", "pos": "adverb" },
+    { "id": "L12-V042", "kana": "はじめて", "kanji": "初めて", "en": "for the first time", "pos": "adverb" },
+    { "id": "L12-V043", "kana": "ただいま", "en": "I'm home.", "pos": "expression" },
+    { "id": "L12-V044", "kana": "おかえりなさい", "en": "Welcome home.", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L12-G1",
+      "pattern": "N／な-adj ＋ でした／じゃありませんでした",
+      "meaning": "Past tense of nouns and な-adjectives.",
+      "explanation": "Change です to でした for the past: あめでした (it was rainy), ひまでした (I was free). The past negative is じゃありませんでした (more formal: ではありませんでした). な-adjectives behave exactly like nouns here. A common mistake is treating them like い-adjectives, as in ×かんたんかったです.",
+      "examples": [
+        { "jp": "昨日は 雨でした。", "kana": "きのうは あめでした。", "en": "It was rainy yesterday." },
+        { "jp": "試験は 簡単じゃありませんでした。", "kana": "しけんは かんたんじゃありませんでした。", "en": "The exam wasn't easy." },
+        { "jp": "先週の 日曜日は 暇でした。", "kana": "せんしゅうの にちようびは ひまでした。", "en": "I was free last Sunday." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "きのうは やすみ＿＿。", "en": "Yesterday was a day off.", "choices": ["かったです", "でした", "じゃありません"], "answer": 1, "explain": "The past of a noun + です is でした." },
+        { "type": "choice", "prompt": "おまつりは とても にぎやか＿＿。", "en": "The festival was very lively.", "choices": ["でした", "かったです", "くなかったです"], "answer": 0, "explain": "にぎやか is a な-adjective, so it takes でした." },
+        { "type": "choice", "prompt": "きのうの しけんは かんたん＿＿。", "en": "Yesterday's exam wasn't easy.", "choices": ["くなかったです", "じゃありません", "じゃありませんでした"], "answer": 2, "explain": "Past negative of a な-adjective: じゃありませんでした." },
+        { "type": "choice", "prompt": "おととい ＿＿。", "en": "It snowed the day before yesterday.", "choices": ["ゆきでした", "ゆきかったです", "ゆきくなかったです"], "answer": 0, "explain": "ゆき is a noun, so the past is ゆきでした." },
+        { "type": "input", "prompt": "せんしゅうは ひま＿＿。", "en": "I was free last week.", "answer": "でした", "explain": "な-adjective past: ひまでした." },
+        { "type": "input", "prompt": "きのうは あめ＿＿。", "en": "It wasn't rainy yesterday.", "answer": "じゃありませんでした", "accepted": ["ではありませんでした"], "explain": "Noun past negative: じゃありませんでした." }
+      ]
+    },
+    {
+      "id": "L12-G2",
+      "pattern": "い-adj（～い → ～かったです／～くなかったです）",
+      "meaning": "Past tense of い-adjectives.",
+      "explanation": "Drop the final い and add かったです for the past: たのしい → たのしかったです. For the past negative, drop い and add くなかったです: さむい → さむくなかったです. The irregular いい becomes よかったです and よくなかったです. Never say ×さむいでした — でした is only for nouns and な-adjectives.",
+      "examples": [
+        { "jp": "旅行は 楽しかったです。", "kana": "りょこうは たのしかったです。", "en": "The trip was fun." },
+        { "jp": "昨日は あまり 寒くなかったです。", "kana": "きのうは あまり さむくなかったです。", "en": "It wasn't very cold yesterday." },
+        { "jp": "京都は 天気が よかったです。", "kana": "きょうとは てんきが よかったです。", "en": "The weather was good in Kyoto." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "きのうは とても ＿＿です。", "en": "Yesterday was very hot.", "choices": ["あつかった", "あついでした", "あつくでした"], "answer": 0, "explain": "あつい → あつかったです." },
+        { "type": "choice", "prompt": "テストは ＿＿。", "en": "The test wasn't difficult.", "choices": ["むずかしいじゃありませんでした", "むずかしかったじゃありません", "むずかしくなかったです"], "answer": 2, "explain": "い-adjective past negative: ～くなかったです." },
+        { "type": "choice", "prompt": "ホテルは とても ＿＿。", "en": "The hotel was very good.", "choices": ["よかったです", "いかったです", "いいでした"], "answer": 0, "explain": "いい is irregular: よかったです." },
+        { "type": "choice", "prompt": "きのうの パーティーは ＿＿。", "en": "Yesterday's party wasn't fun.", "choices": ["たのしいじゃありませんでした", "たのしくなかったです", "たのしくないでした"], "answer": 1, "explain": "たのしい → たのしくなかったです." },
+        { "type": "input", "prompt": "さむいです → ＿＿（past）", "en": "It was cold.", "answer": "さむかったです", "accepted": ["さむかった"], "explain": "Drop い, add かったです." },
+        { "type": "input", "prompt": "いいです → ＿＿（past negative）", "en": "It wasn't good.", "answer": "よくなかったです", "accepted": ["よくなかった"], "explain": "いい conjugates from よい: よくなかったです." }
+      ]
+    },
+    {
+      "id": "L12-G3",
+      "pattern": "N1 は N2 より adj です",
+      "meaning": "'N1 is more adj than N2'.",
+      "explanation": "より marks the thing you compare against, like 'than'. The topic N1 is the one that has more of the quality: でんしゃは バスより はやいです means the train is faster. Japanese adjectives do not change form for comparison; there is no special word for '-er'. A common mistake is reversing N1 and N2 — より always follows the weaker side.",
+      "examples": [
+        { "jp": "東京は 大阪より 大きいです。", "kana": "とうきょうは おおさかより おおきいです。", "en": "Tokyo is bigger than Osaka." },
+        { "jp": "今日は 昨日より 暖かいです。", "kana": "きょうは きのうより あたたかいです。", "en": "Today is warmer than yesterday." },
+        { "jp": "電車は バスより ずっと 速いです。", "kana": "でんしゃは バスより ずっと はやいです。", "en": "The train is much faster than the bus." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ひこうきは しんかんせん＿＿ はやいです。", "en": "Planes are faster than the shinkansen.", "choices": ["より", "ほう", "から"], "answer": 0, "explain": "より means 'than'." },
+        { "type": "choice", "prompt": "ほっかいどうは とうきょうより ＿＿です。", "en": "Hokkaido is colder than Tokyo.", "choices": ["あつい", "さむい", "ちかい"], "answer": 1, "explain": "さむい means cold (weather)." },
+        { "type": "choice", "prompt": "＿＿ しずかです。", "en": "Kyoto is quieter than Osaka.", "choices": ["おおさかは きょうとより", "きょうとは おおさかより", "きょうとより おおさかは"], "answer": 1, "explain": "The quieter place is the topic; より follows the other place." },
+        { "type": "choice", "prompt": "この かばんは あの かばん＿＿ かるいです。", "en": "This bag is lighter than that one.", "choices": ["で", "と", "より", "の"], "answer": 2, "explain": "より marks what you compare against." },
+        { "type": "input", "prompt": "にほんごは えいご＿＿ むずかしいです。", "en": "Japanese is more difficult than English.", "answer": "より", "explain": "より = than." },
+        { "type": "input", "prompt": "ことしの ふゆは きょねん＿＿ さむいです。", "en": "This winter is colder than last year.", "answer": "より", "explain": "The comparison point takes より." }
+      ]
+    },
+    {
+      "id": "L12-G4",
+      "pattern": "N1 と N2 と どちらが adj ですか ― N1 の ほうが adj です",
+      "meaning": "Asking which of two is more ～, and answering.",
+      "explanation": "To compare two things, list them with と…と and ask どちらが (which of the two). Answer with N の ほうが adj です ('N is more ～'). If both are equal, say どちらも adj です. Use どちら for two choices, not どれ or なに.",
+      "examples": [
+        { "jp": "肉と 魚と どちらが 好きですか。…魚の ほうが 好きです。", "kana": "にくと さかなと どちらが すきですか。さかなの ほうが すきです。", "en": "Which do you like better, meat or fish? — I like fish better." },
+        { "jp": "夏と 冬と どちらが いいですか。…どちらも いいです。", "kana": "なつと ふゆと どちらが いいですか。どちらも いいです。", "en": "Which is better, summer or winter? — Both are good." },
+        { "jp": "東京と ソウルと どちらが 寒いですか。…ソウルの ほうが 寒いです。", "kana": "とうきょうと ソウルと どちらが さむいですか。ソウルの ほうが さむいです。", "en": "Which is colder, Tokyo or Seoul? — Seoul is colder." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "コーヒーと こうちゃと ＿＿が すきですか。", "en": "Which do you like better, coffee or tea?", "choices": ["どちら", "どれ", "なに"], "answer": 0, "explain": "With two options, use どちら." },
+        { "type": "choice", "prompt": "A：やまと うみと どちらが すきですか。 B：うみ＿＿ すきです。", "en": "Mountains or the sea? — I like the sea better.", "choices": ["より", "がほう", "のほうが"], "answer": 2, "explain": "The answer pattern is N の ほうが." },
+        { "type": "choice", "prompt": "A：ぶたにくと とりにくと どちらが すきですか。 B：＿＿ すきです。", "en": "Pork or chicken? — I like both.", "choices": ["どちらが", "どれも", "どちらも"], "answer": 2, "explain": "'Both' is どちらも." },
+        { "type": "choice", "prompt": "とうきょう＿＿ おおさか＿＿ どちらが おおきいですか。", "en": "Which is bigger, Tokyo or Osaka?", "choices": ["は／より", "と／と", "も／も"], "answer": 1, "explain": "The two items are listed with と…と." },
+        { "type": "input", "prompt": "すしと てんぷらと ＿＿が すきですか。", "en": "Which do you like better, sushi or tempura?", "answer": "どちら", "explain": "どちら asks 'which of the two'." },
+        { "type": "input", "prompt": "A：なつと ふゆと どちらが すきですか。 B：なつ＿＿ すきです。", "en": "Summer or winter? — I like summer better.", "answer": "のほうが", "explain": "N の ほうが marks the preferred one." }
+      ]
+    },
+    {
+      "id": "L12-G5",
+      "pattern": "N1［の なか］で なに／どこ／だれ／いつ が いちばん adj ですか",
+      "meaning": "Asking which is the most ～ within a group.",
+      "explanation": "Mark the group or range with で or のなかで, then use the right question word with が and いちばん ('most'). Choose なに for things, どこ for places, だれ for people and いつ for times. Answer with N が いちばん adj です — keep が in the answer, not は.",
+      "examples": [
+        { "jp": "果物の 中で 何が いちばん 好きですか。…りんごが いちばん 好きです。", "kana": "くだものの なかで なにが いちばん すきですか。りんごが いちばん すきです。", "en": "Which fruit do you like best? — I like apples best." },
+        { "jp": "日本で どこが いちばん 寒いですか。…北海道が いちばん 寒いです。", "kana": "にほんで どこが いちばん さむいですか。ほっかいどうが いちばん さむいです。", "en": "Where is the coldest place in Japan? — Hokkaido is the coldest." },
+        { "jp": "一年で いつが いちばん 忙しいですか。…十二月が いちばん 忙しいです。", "kana": "いちねんで いつが いちばん いそがしいですか。じゅうにがつが いちばん いそがしいです。", "en": "When are you busiest during the year? — December." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "スポーツ＿＿ なにが いちばん すきですか。", "en": "Which sport do you like best?", "choices": ["より", "のなかで", "と"], "answer": 1, "explain": "のなかで sets the group." },
+        { "type": "choice", "prompt": "かぞくで ＿＿が いちばん りょうりが じょうずですか。", "en": "Who in your family is best at cooking?", "choices": ["だれ", "なに", "どこ"], "answer": 0, "explain": "For people, use だれ." },
+        { "type": "choice", "prompt": "にほんで ＿＿が いちばん きれいですか。", "en": "Where is the most beautiful place in Japan?", "choices": ["いつ", "だれ", "どこ"], "answer": 2, "explain": "For places, use どこ." },
+        { "type": "choice", "prompt": "いちねんで ＿＿が いちばん すきですか。…あきが いちばん すきです。", "en": "What time of year do you like best? — Autumn.", "choices": ["いつ", "なに", "どちら"], "answer": 0, "explain": "For times in the year, use いつ." },
+        { "type": "input", "prompt": "にほんりょうりで なにが ＿＿ おいしいですか。", "en": "Which Japanese dish is the most delicious?", "answer": "いちばん", "explain": "いちばん = the most." },
+        { "type": "input", "prompt": "A：のみもので なにが いちばん すきですか。 B：コーヒー＿＿ いちばん すきです。", "en": "Which drink do you like best? — Coffee.", "answer": "が", "explain": "The answer keeps が, just like the question." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "春", "meaning": "spring", "on": ["シュン"], "kun": ["はる"], "words": [
+      { "word": "春", "kana": "はる", "en": "spring" },
+      { "word": "春休み", "kana": "はるやすみ", "en": "spring break" },
+      { "word": "春分", "kana": "しゅんぶん", "en": "spring equinox" }
+    ] },
+    { "char": "夏", "meaning": "summer", "on": ["カ", "ゲ"], "kun": ["なつ"], "words": [
+      { "word": "夏", "kana": "なつ", "en": "summer" },
+      { "word": "夏休み", "kana": "なつやすみ", "en": "summer vacation" },
+      { "word": "初夏", "kana": "しょか", "en": "early summer" }
+    ] },
+    { "char": "秋", "meaning": "autumn", "on": ["シュウ"], "kun": ["あき"], "words": [
+      { "word": "秋", "kana": "あき", "en": "autumn" },
+      { "word": "秋分", "kana": "しゅうぶん", "en": "autumn equinox" }
+    ] },
+    { "char": "冬", "meaning": "winter", "on": ["トウ"], "kun": ["ふゆ"], "words": [
+      { "word": "冬", "kana": "ふゆ", "en": "winter" },
+      { "word": "冬休み", "kana": "ふゆやすみ", "en": "winter vacation" }
+    ] },
+    { "char": "雨", "meaning": "rain", "on": ["ウ"], "kun": ["あめ", "あま"], "words": [
+      { "word": "雨", "kana": "あめ", "en": "rain" },
+      { "word": "大雨", "kana": "おおあめ", "en": "heavy rain" },
+      { "word": "雨季", "kana": "うき", "en": "rainy season" }
+    ] },
+    { "char": "肉", "meaning": "meat", "on": ["ニク"], "kun": [], "words": [
+      { "word": "肉", "kana": "にく", "en": "meat" },
+      { "word": "牛肉", "kana": "ぎゅうにく", "en": "beef" },
+      { "word": "豚肉", "kana": "ぶたにく", "en": "pork" }
+    ] }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "lesson": 25,
+  "title": "If, When and Even If",
+  "vocab": [
+    { "id": "L25-V001", "kana": "かんがえます", "kanji": "考えます", "en": "think, consider", "pos": "verb2" },
+    { "id": "L25-V002", "kana": "つきます", "kanji": "着きます", "en": "arrive", "pos": "verb1", "note": "えきに つきます" },
+    { "id": "L25-V003", "kana": "としを とります", "kanji": "年を 取ります", "en": "grow old", "pos": "verb1" },
+    { "id": "L25-V004", "kana": "たります", "kanji": "足ります", "en": "be enough", "pos": "verb2" },
+    { "id": "L25-V005", "kana": "がんばります", "kanji": "頑張ります", "en": "do one's best", "pos": "verb1" },
+    { "id": "L25-V006", "kana": "そつぎょうします", "kanji": "卒業します", "en": "graduate", "pos": "verb3" },
+    { "id": "L25-V007", "kana": "しゅうしょくします", "kanji": "就職します", "en": "get a job", "pos": "verb3" },
+    { "id": "L25-V008", "kana": "ごうかくします", "kanji": "合格します", "en": "pass (an exam)", "pos": "verb3" },
+    { "id": "L25-V009", "kana": "ふとります", "kanji": "太ります", "en": "gain weight", "pos": "verb1" },
+    { "id": "L25-V010", "kana": "やせます", "en": "lose weight", "pos": "verb2" },
+    { "id": "L25-V011", "kana": "あたります", "kanji": "当たります", "en": "win (a lottery), hit", "pos": "verb1" },
+    { "id": "L25-V012", "kana": "みつかります", "kanji": "見つかります", "en": "be found", "pos": "verb1" },
+    { "id": "L25-V013", "kana": "おくれます", "kanji": "遅れます", "en": "be late", "pos": "verb2" },
+    { "id": "L25-V014", "kana": "にがい", "kanji": "苦い", "en": "bitter", "pos": "i-adj" },
+    { "id": "L25-V015", "kana": "いなか", "kanji": "田舎", "en": "countryside, hometown", "pos": "noun" },
+    { "id": "L25-V016", "kana": "たいしかん", "kanji": "大使館", "en": "embassy", "pos": "noun" },
+    { "id": "L25-V017", "kana": "グループ", "en": "group", "pos": "noun" },
+    { "id": "L25-V018", "kana": "チャンス", "en": "chance", "pos": "noun" },
+    { "id": "L25-V019", "kana": "おく", "kanji": "億", "en": "hundred million", "pos": "noun" },
+    { "id": "L25-V020", "kana": "てんきん", "kanji": "転勤", "en": "job transfer", "pos": "noun" },
+    { "id": "L25-V021", "kana": "こと", "kanji": "事", "en": "thing, matter", "pos": "noun" },
+    { "id": "L25-V022", "kana": "かねもち", "kanji": "金持ち", "en": "rich person", "pos": "noun" },
+    { "id": "L25-V023", "kana": "せかい", "kanji": "世界", "en": "world", "pos": "noun" },
+    { "id": "L25-V024", "kana": "ねつ", "kanji": "熱", "en": "fever", "pos": "noun" },
+    { "id": "L25-V025", "kana": "たからくじ", "kanji": "宝くじ", "en": "lottery", "pos": "noun" },
+    { "id": "L25-V026", "kana": "しょうらい", "kanji": "将来", "en": "the future", "pos": "noun" },
+    { "id": "L25-V027", "kana": "もし", "en": "if", "pos": "adverb" },
+    { "id": "L25-V028", "kana": "いくら", "en": "no matter how (much)", "pos": "adverb", "note": "used with ～ても" },
+    { "id": "L25-V029", "kana": "いっぱい のみましょう", "kanji": "一杯 飲みましょう", "en": "let's have a drink", "pos": "expression" },
+    { "id": "L25-V030", "kana": "おせわに なりました", "kanji": "お世話に なりました", "en": "thank you for all your help", "pos": "expression" },
+    { "id": "L25-V031", "kana": "どうぞ おげんきで", "kanji": "どうぞ お元気で", "en": "take care (farewell)", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L25-G1",
+      "pattern": "plain past ＋ ら（～たら）、～",
+      "meaning": "if ～, (then) ～",
+      "explanation": "Make ～たら by adding ら to the plain past: ふった → ふったら, いかなかった → いかなかったら. い-adjectives become ～かったら (やすかったら), and な-adjectives and nouns become ～だったら (ひまだったら, あめだったら). Unlike と (Lesson 23), the second half can be a request, wish, invitation or plan. Don't say ひまかったら or やすいだったら.",
+      "examples": [
+        { "jp": "雨が降ったら、出かけません。", "kana": "あめが ふったら、でかけません。", "en": "If it rains, I won't go out." },
+        { "jp": "安かったら、買いたいです。", "kana": "やすかったら、かいたいです。", "en": "If it's cheap, I'd like to buy it." },
+        { "jp": "暇だったら、手伝ってください。", "kana": "ひまだったら、てつだって ください。", "en": "If you're free, please help me." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "あした あめ＿＿ら、ピクニックに いきません。", "en": "If it rains tomorrow, I won't go on the picnic.", "choices": ["でした", "だった", "だ"], "answer": 1, "explain": "Nouns use だった + ら: あめだったら." },
+        { "type": "choice", "prompt": "おかねが ＿＿ら、くるまを かいたいです。", "en": "If I had money, I'd like to buy a car.", "choices": ["あった", "ある", "あって"], "answer": 0, "explain": "たら is made from the plain past: あった + ら." },
+        { "type": "choice", "prompt": "この シャツが ＿＿ら、かいます。", "en": "If this shirt is cheap, I'll buy it.", "choices": ["やすくて", "やすいだった", "やすかった"], "answer": 2, "explain": "い-adjectives: やすい → やすかった → やすかったら." },
+        { "type": "choice", "prompt": "＿＿ら、いっしょに えいがを みませんか。", "en": "If you're free, shall we see a movie together?", "choices": ["ひまだった", "ひまかった", "ひまで"], "answer": 0, "explain": "ひま is a な-adjective, so ひまだったら." },
+        { "type": "input", "prompt": "いみが ＿＿ら、せんせいに きいて ください。（わかりません）", "en": "If you don't understand the meaning, ask the teacher.", "answer": "わからなかった", "explain": "Plain past negative わからなかった + ら." },
+        { "type": "input", "prompt": "ねつが ＿＿ら、かいしゃを やすんで ください。（あります）", "en": "If you have a fever, please take the day off work.", "answer": "あった", "explain": "Plain past of あります is あった." }
+      ]
+    },
+    {
+      "id": "L25-G2",
+      "pattern": "V-たら、～（certain event）",
+      "meaning": "when/after V happens, ～",
+      "explanation": "～たら is also used for something that will definitely happen, meaning \"when\" or \"once\": じゅうじに なったら でかけましょう. The second part happens after the first is complete. Because the second part can be a request or suggestion, use たら, not と, in sentences like えきに ついたら でんわして ください.",
+      "examples": [
+        { "jp": "10時になったら、出かけましょう。", "kana": "じゅうじに なったら、でかけましょう。", "en": "Let's leave when it gets to ten o'clock." },
+        { "jp": "駅に着いたら、電話してください。", "kana": "えきに ついたら、でんわして ください。", "en": "Please call me when you arrive at the station." },
+        { "jp": "大学を卒業したら、日本で働きたいです。", "kana": "だいがくを そつぎょうしたら、にほんで はたらきたいです。", "en": "After I graduate from university, I want to work in Japan." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "うちに ＿＿ら、メールを ください。", "en": "Send me an email when you get home.", "choices": ["かえる", "かえった", "かえって"], "answer": 1, "explain": "たら attaches to the plain past: かえったら." },
+        { "type": "choice", "prompt": "しごとが ＿＿ら、いっぱい のみましょう。", "en": "When work is over, let's have a drink.", "choices": ["おわった", "おわる", "おわって"], "answer": 0, "explain": "おわった + ら = once it's over." },
+        { "type": "choice", "prompt": "えきに ＿＿、でんわして ください。", "en": "Please call me when you get to the station.", "choices": ["つくと", "ついたら", "ついて"], "answer": 1, "explain": "A request can follow たら but not と." },
+        { "type": "choice", "prompt": "ごはんを ＿＿ら、さんぽに いきませんか。", "en": "Once we've eaten, shall we go for a walk?", "choices": ["たべる", "たべて", "たべた"], "answer": 2, "explain": "たべた + ら = after eating." },
+        { "type": "input", "prompt": "なつやすみに ＿＿ら、くにへ かえります。（なります）", "en": "When summer vacation comes, I'll go back to my country.", "answer": "なった", "explain": "Plain past of なります is なった." },
+        { "type": "input", "prompt": "しごとが ＿＿ら、すぐ かえります。（おわります）", "en": "As soon as work is over, I'll go home.", "answer": "おわった", "explain": "Plain past of おわります is おわった." }
+      ]
+    },
+    {
+      "id": "L25-G3",
+      "pattern": "V-て／い-adj ～くて／な-adj・N で ＋ も",
+      "meaning": "even if ～, even though ～",
+      "explanation": "Add も to the て-form to say \"even if\": ふっても (even if it rains). い-adjectives use ～くても (たかくても), and な-adjectives and nouns use ～でも (べんりでも, にちようびでも). The second half is the result that goes against what you'd expect. Don't confuse it with ～たら: たかかったら かいません (if it's expensive, I won't buy it) vs たかくても かいます (I'll buy it even if it's expensive).",
+      "examples": [
+        { "jp": "雨が降っても、試合はあります。", "kana": "あめが ふっても、しあいは あります。", "en": "Even if it rains, the match will take place." },
+        { "jp": "高くても、このコートを買います。", "kana": "たかくても、この コートを かいます。", "en": "Even if it's expensive, I'll buy this coat." },
+        { "jp": "日曜日でも、店は開いています。", "kana": "にちようびでも、みせは あいて います。", "en": "The shop is open even on Sundays." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "いくら ＿＿も、わかりません。", "en": "No matter how much I think, I don't understand.", "choices": ["かんがえた", "かんがえて", "かんがえる"], "answer": 1, "explain": "ても is made from the て-form: かんがえて + も." },
+        { "type": "choice", "prompt": "びょうき＿＿、かいしゃへ いきます。", "en": "Even if I'm sick, I'll go to work.", "choices": ["でも", "だったら", "だと"], "answer": 0, "explain": "Nouns take でも for \"even if\"." },
+        { "type": "choice", "prompt": "この へやは ふゆに ＿＿も、あまり さむく なりません。", "en": "This room doesn't get very cold even in winter.", "choices": ["なる", "なった", "なって"], "answer": 2, "explain": "て-form + も: なっても." },
+        { "type": "choice", "prompt": "べんり＿＿、たかい アパートは かりません。", "en": "Even if it's convenient, I won't rent an expensive apartment.", "choices": ["だっても", "でも", "くても"], "answer": 1, "explain": "な-adjectives take でも." },
+        { "type": "input", "prompt": "この くすりは ＿＿も、のんで ください。（にがいです）", "en": "Please take this medicine even if it's bitter.", "answer": "にがくて", "explain": "い-adjectives: にがい → にがくて + も." },
+        { "type": "input", "prompt": "あした あめが ＿＿も、でかけます。（ふります）", "en": "Even if it rains tomorrow, I'll go out.", "answer": "ふって", "explain": "て-form of ふります is ふって." }
+      ]
+    },
+    {
+      "id": "L25-G4",
+      "pattern": "もし ～たら ／ いくら ～ても",
+      "meaning": "if (by any chance) ～ / no matter how ～",
+      "explanation": "もし at the start of a sentence signals early that a condition is coming, and pairs with ～たら: もし いちおくえん あったら… It's often used for imaginary or unlikely situations. いくら means \"no matter how (much)\" and pairs with ～ても: いくら れんしゅうしても… Don't mix them up: もし goes with たら, いくら goes with ても.",
+      "examples": [
+        { "jp": "もし1億円あったら、何をしたいですか。", "kana": "もし いちおくえん あったら、なにを したいですか。", "en": "If you had a hundred million yen, what would you want to do?" },
+        { "jp": "もし時間があったら、手伝ってください。", "kana": "もし じかんが あったら、てつだって ください。", "en": "If you happen to have time, please help me." },
+        { "jp": "いくら練習しても、上手になりません。", "kana": "いくら れんしゅうしても、じょうずに なりません。", "en": "No matter how much I practice, I don't get any better." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "＿＿ たくさん たべても、ふとりません。", "en": "No matter how much I eat, I don't gain weight.", "choices": ["もし", "いくら", "たぶん"], "answer": 1, "explain": "いくら goes with ～ても." },
+        { "type": "choice", "prompt": "＿＿ あした あめが ふったら、うちに います。", "en": "If it happens to rain tomorrow, I'll stay home.", "choices": ["いくら", "きっと", "もし"], "answer": 2, "explain": "もし goes with ～たら." },
+        { "type": "choice", "prompt": "もし たからくじに ＿＿、なにを かいますか。", "en": "If you won the lottery, what would you buy?", "choices": ["あたったら", "あたっても", "あたると"], "answer": 0, "explain": "もし pairs with ～たら." },
+        { "type": "choice", "prompt": "いくら でんわを ＿＿、でません。", "en": "No matter how many times I call, nobody answers.", "choices": ["かけたら", "かけると", "かけても"], "answer": 2, "explain": "いくら pairs with ～ても." },
+        { "type": "input", "prompt": "＿＿ かねもちだったら、せかいりょこうを したいです。", "en": "If I were rich, I'd like to travel around the world.", "answer": "もし", "explain": "もし marks an imaginary condition with ～たら." },
+        { "type": "input", "prompt": "＿＿ さがしても、かぎが みつかりません。", "en": "No matter how much I look, I can't find my key.", "answer": "いくら", "explain": "いくら ～ても = no matter how much." }
+      ]
+    },
+    {
+      "id": "L25-G5",
+      "pattern": "N が ～たら／～ても／～とき、…",
+      "meaning": "the subject of a subordinate clause takes が",
+      "explanation": "Inside a clause ending in ～たら, ～ても, ～とき or ～と, the subject is marked with が, not は. は marks the topic of the whole sentence, so it usually belongs to the main part. Compare ともだちが きたら、（わたしは）でかけます: the friend comes, and I go out. Writing ともだちは きたら is a common mistake.",
+      "examples": [
+        { "jp": "友達が来たら、一緒に出かけます。", "kana": "ともだちが きたら、いっしょに でかけます。", "en": "When my friend comes, we'll go out together." },
+        { "jp": "子どもが寝ているとき、本を読みます。", "kana": "こどもが ねて いる とき、ほんを よみます。", "en": "I read books while my child is sleeping." },
+        { "jp": "わたしが説明しても、父はわかりませんでした。", "kana": "わたしが せつめいしても、ちちは わかりませんでした。", "en": "Even when I explained it, my father didn't understand." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ともだち＿＿ きたら、いっしょに でかけます。", "en": "When my friend comes, we'll go out together.", "choices": ["は", "が", "を"], "answer": 1, "explain": "The subject inside a ～たら clause takes が." },
+        { "type": "choice", "prompt": "あめ＿＿ ふったら、しあいは ありません。", "en": "If it rains, there will be no match.", "choices": ["が", "は", "に"], "answer": 0, "explain": "あめ is the subject of the ～たら clause, so が." },
+        { "type": "choice", "prompt": "おっと＿＿ いない とき、ひとりで ばんごはんを たべます。", "en": "When my husband isn't home, I eat dinner alone.", "choices": ["は", "を", "が"], "answer": 2, "explain": "The subject inside a ～とき clause takes が." },
+        { "type": "choice", "prompt": "せんせい＿＿ せつめいしても、わかりませんでした。", "en": "Even when the teacher explained it, I didn't understand.", "choices": ["を", "が", "に"], "answer": 1, "explain": "The subject inside a ～ても clause takes が." },
+        { "type": "input", "prompt": "あに＿＿ かえったら、でかけましょう。", "en": "Let's go out when my older brother gets back.", "answer": "が", "explain": "Subordinate clause subject + が." },
+        { "type": "input", "prompt": "かぜ＿＿ つよくても、でかけます。", "en": "Even if the wind is strong, I'll go out.", "answer": "が", "explain": "かぜ is the subject inside the ～ても clause." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "考", "meaning": "think, consider", "on": ["コウ"], "kun": ["かんが(える)"], "words": [
+      { "word": "考える", "kana": "かんがえる", "en": "to think, to consider" },
+      { "word": "参考", "kana": "さんこう", "en": "reference" }
+    ] },
+    { "char": "田", "meaning": "rice field", "on": ["デン"], "kun": ["た"], "words": [
+      { "word": "田舎", "kana": "いなか", "en": "countryside" },
+      { "word": "田中", "kana": "たなか", "en": "Tanaka (surname)" },
+      { "word": "水田", "kana": "すいでん", "en": "paddy field" }
+    ] },
+    { "char": "舎", "meaning": "cottage, building", "on": ["シャ"], "kun": [], "words": [
+      { "word": "田舎", "kana": "いなか", "en": "countryside" },
+      { "word": "校舎", "kana": "こうしゃ", "en": "school building" }
+    ] },
+    { "char": "転", "meaning": "roll, turn, shift", "on": ["テン"], "kun": ["ころ(ぶ)", "ころ(がる)"], "words": [
+      { "word": "転勤", "kana": "てんきん", "en": "job transfer" },
+      { "word": "自転車", "kana": "じてんしゃ", "en": "bicycle" },
+      { "word": "運転", "kana": "うんてん", "en": "driving" }
+    ] },
+    { "char": "足", "meaning": "foot, leg; be enough", "on": ["ソク"], "kun": ["あし", "た(りる)", "た(す)"], "words": [
+      { "word": "足", "kana": "あし", "en": "foot, leg" },
+      { "word": "足りる", "kana": "たりる", "en": "to be enough" },
+      { "word": "一足", "kana": "いっそく", "en": "one pair (of shoes)" }
+    ] }
+  ]
+}

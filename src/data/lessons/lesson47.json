@@ -1,0 +1,166 @@
+{
+  "lesson": 47,
+  "title": "What I Heard and What It Seems",
+  "vocab": [
+    { "id": "L47-V001", "kana": "あつまり", "kanji": "集まり", "en": "gathering, meeting", "pos": "noun" },
+    { "id": "L47-V002", "kana": "わかれます", "kanji": "別れます", "en": "part, break up", "pos": "verb2", "note": "ひとと わかれます" },
+    { "id": "L47-V003", "kana": "ふきます", "kanji": "吹きます", "en": "blow (wind)", "pos": "verb1", "note": "かぜが ふきます; not the same verb as 拭きます (wipe)" },
+    { "id": "L47-V004", "cue": "おとが ～", "kana": "します", "en": "be sensed (a sound, smell, taste)", "pos": "verb3", "note": "new meaning: おとが します = there is a sound" },
+    { "id": "L47-V005", "kana": "かんじます", "kanji": "感じます", "en": "feel, sense", "pos": "verb2" },
+    { "id": "L47-V006", "kana": "ながいきします", "kanji": "長生きします", "en": "live a long life", "pos": "verb3" },
+    { "id": "L47-V007", "kana": "こんやくします", "kanji": "婚約します", "en": "get engaged", "pos": "verb3" },
+    { "id": "L47-V008", "kana": "さいこんします", "kanji": "再婚します", "en": "remarry", "pos": "verb3" },
+    { "id": "L47-V009", "kana": "しりあいます", "kanji": "知り合います", "en": "get to know (someone)", "pos": "verb1", "note": "ひとと しりあいます" },
+    { "id": "L47-V010", "kana": "ひどい", "en": "terrible, severe", "pos": "i-adj" },
+    { "id": "L47-V011", "kana": "おそろしい", "kanji": "恐ろしい", "en": "terrifying, dreadful", "pos": "i-adj" },
+    { "id": "L47-V012", "kana": "ちょうさ", "kanji": "調査", "en": "survey, investigation", "pos": "noun" },
+    { "id": "L47-V013", "kana": "とうけい", "kanji": "統計", "en": "statistics", "pos": "noun" },
+    { "id": "L47-V014", "kana": "じっけん", "kanji": "実験", "en": "experiment", "pos": "noun" },
+    { "id": "L47-V015", "kana": "わりあい", "kanji": "割合", "en": "proportion, percentage", "pos": "noun" },
+    { "id": "L47-V016", "kana": "かがく", "kanji": "科学", "en": "science", "pos": "noun" },
+    { "id": "L47-V017", "kana": "いがく", "kanji": "医学", "en": "medicine, medical science", "pos": "noun" },
+    { "id": "L47-V018", "kana": "ないか", "kanji": "内科", "en": "internal medicine", "pos": "noun" },
+    { "id": "L47-V019", "kana": "だんせい", "kanji": "男性", "en": "man, male", "pos": "noun" },
+    { "id": "L47-V020", "kana": "じょせい", "kanji": "女性", "en": "woman, female", "pos": "noun" },
+    { "id": "L47-V021", "kana": "せいべつ", "kanji": "性別", "en": "sex, gender", "pos": "noun" },
+    { "id": "L47-V022", "kana": "なこうど", "kanji": "仲人", "en": "matchmaker, go-between", "pos": "noun" },
+    { "id": "L47-V023", "kana": "うわさ", "en": "rumor", "pos": "noun" },
+    { "id": "L47-V024", "kana": "きじ", "kanji": "記事", "en": "(news) article", "pos": "noun" },
+    { "id": "L47-V025", "kana": "におい", "en": "smell", "pos": "noun" },
+    { "id": "L47-V026", "kana": "かおり", "kanji": "香り", "en": "pleasant smell, scent", "pos": "noun" },
+    { "id": "L47-V027", "kana": "きゅうきゅうしゃ", "kanji": "救急車", "en": "ambulance", "pos": "noun" },
+    { "id": "L47-V028", "kana": "パトカー", "en": "police car", "pos": "noun" },
+    { "id": "L47-V029", "kana": "さんせい", "kanji": "賛成", "en": "agreement, being in favor", "pos": "noun" },
+    { "id": "L47-V030", "kana": "はんたい", "kanji": "反対", "en": "opposition, being against; opposite", "pos": "noun" },
+    { "id": "L47-V031", "kana": "けしょう", "kanji": "化粧", "en": "makeup", "pos": "noun", "note": "けしょうを します" },
+    { "id": "L47-V032", "kana": "どうも", "en": "somehow, it seems that", "pos": "adverb", "note": "used with ～ようです" },
+    { "id": "L47-V033", "kana": "～に よると", "en": "according to ～", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L47-G1",
+      "pattern": "plain form + そうです (hearsay)",
+      "meaning": "I hear that; they say that",
+      "explanation": "Add そうです to a complete plain-form sentence to pass on information you heard or read, without adding your own judgment. Verbs and い-adjectives go straight in (ふる そうです, さむい そうです), while な-adjectives and nouns need だ (げんきだ そうです, あめだ そうです). Negative and past go before そう, not after: こなかった そうです is right, and そうでした or そうじゃ ありません is not used for this. Unlike ～と いって いました, the source doesn't have to be one particular person's words.",
+      "examples": [
+        { "jp": "木村さんは来月結婚するそうです。", "kana": "きむらさんは らいげつ けっこんする そうです。", "en": "I hear Kimura is getting married next month." },
+        { "jp": "あの映画はとても怖いそうです。", "kana": "あの えいがは とても こわい そうです。", "en": "They say that movie is really scary." },
+        { "jp": "きのうの実験は大変だったそうです。", "kana": "きのうの じっけんは たいへんだった そうです。", "en": "I hear yesterday's experiment was tough." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "キムさんの おかあさんは いしゃ＿＿ そうです。", "en": "I hear Kim's mother is a doctor.", "choices": ["の", "だ", "な"], "answer": 1, "explain": "A noun needs だ before the hearsay そうです." },
+        { "type": "choice", "prompt": "たなかさんは こいびとと ＿＿ そうです。", "en": "I hear Tanaka broke up with their partner.", "choices": ["わかれた", "わかれました", "わかれて"], "answer": 0, "explain": "Hearsay そうです follows the plain form." },
+        { "type": "choice", "prompt": "あの まちは とても しずか＿＿ そうです。", "en": "They say that town is very quiet.", "choices": ["な", "の", "だ"], "answer": 2, "explain": "A な-adjective takes だ before the hearsay そうです." },
+        { "type": "choice", "prompt": "リーさんは きのうの パーティーに ＿＿。", "en": "I hear Lee didn't come to yesterday's party.", "choices": ["きた そうじゃ ありません", "こなかった そうです", "こない そうでした"], "answer": 1, "explain": "Put the negative and past in the part before そうです." },
+        { "type": "input", "prompt": "きょうとは ふゆ とても ＿＿ そうです。（さむいです）", "en": "I hear Kyoto is very cold in winter.", "answer": "さむい", "explain": "Keep the full い-adjective for hearsay: さむい そうです." },
+        { "type": "input", "prompt": "あの ふたりは せんげつ ＿＿ そうです。（こんやくしました）", "en": "I hear those two got engaged last month.", "answer": "こんやくした", "explain": "The plain past of こんやくしました is こんやくした." }
+      ]
+    },
+    {
+      "id": "L47-G2",
+      "pattern": "plain form + そうです vs stem + そうです",
+      "meaning": "I hear it is ～ vs it looks ～",
+      "explanation": "The two そうです look alike, but what comes before them is different. Hearsay follows the whole plain form: おいしい そうです (I hear it's delicious), ふる そうです (I hear it will rain). Appearance follows the ます-stem or the adjective without い/な: おいしそうです (it looks delicious), ふりそうです (it looks like it'll rain). For いい, compare いい そうです (hearsay) with よさそうです (looks good), and note that a noun can only be used with the hearsay one.",
+      "examples": [
+        { "jp": "あの店のカレーは辛いそうです。", "kana": "あの みせの カレーは からい そうです。", "en": "I hear the curry at that place is spicy." },
+        { "jp": "わあ、このカレーは辛そうですね。", "kana": "わあ、この カレーは からそうですね。", "en": "Wow, this curry looks spicy." },
+        { "jp": "天気予報を見ました。午後から雨が降るそうです。", "kana": "てんきよほうを みました。ごごから あめが ふる そうです。", "en": "I saw the weather forecast. They say it's going to rain this afternoon." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ともだちに ききました。あの レストランは ＿＿ そうです。", "en": "I asked a friend. They say that restaurant is delicious.", "choices": ["おいし", "おいしい", "おいしく"], "answer": 1, "explain": "You heard it from a friend, so use the full plain form おいしい." },
+        { "type": "choice", "prompt": "そらが くらいですね。いまにも あめが ＿＿ そうです。", "en": "The sky is dark. It looks like it's going to rain any moment.", "choices": ["ふる", "ふった", "ふり"], "answer": 2, "explain": "You're judging by what you see, so use the ます-stem ふり." },
+        { "type": "choice", "prompt": "ニュースで ききました。あした ゆきが ＿＿ そうです。", "en": "I heard it on the news. They say it will snow tomorrow.", "choices": ["ふる", "ふり", "ふって"], "answer": 0, "explain": "Information from the news is hearsay, so use the plain form." },
+        { "type": "choice", "prompt": "「わあ、おいしそうな ケーキですね。」 この ひとは ケーキを ＿＿。", "en": "\"Wow, what a delicious-looking cake!\" This person is looking at the cake.", "choices": ["もう ぜんぶ たべました", "いま みて います", "ともだちの はなしで しりました"], "answer": 1, "explain": "おいしそう (stem + そう) describes how something looks to you now." },
+        { "type": "input", "prompt": "てんきよほうに よると、あしたは ＿＿ そうです。（いい てんきです）", "en": "According to the forecast, the weather will be good tomorrow.", "answer": "いい てんきだ", "accepted": ["いいてんきだ"], "explain": "Hearsay after a noun needs だ." },
+        { "type": "input", "prompt": "せんせいに ききました。しけんは ＿＿ そうです。（むずかしいです）", "en": "I asked the teacher. They say the exam is difficult.", "answer": "むずかしい", "explain": "For hearsay keep the final い: むずかしい そうです." }
+      ]
+    },
+    {
+      "id": "L47-G3",
+      "pattern": "plain form + ようです",
+      "meaning": "it seems that (my judgment from the situation)",
+      "explanation": "ようです gives your own conclusion, drawn from what you see, hear or otherwise sense, and is often used with どうも. It follows the plain form, but な-adjectives take な (ひまな ようです) and nouns take の (るすの ようです). Compare it with hearsay そうです, which just passes on information, and with stem + そうです, which is a quick impression of how something looks. はずです is different again: it is what you expect logically, while ようです is what the evidence suggests.",
+      "examples": [
+        { "jp": "電気が消えています。だれもいないようです。", "kana": "でんきが きえて います。だれも いない ようです。", "en": "The lights are off. It seems nobody's there." },
+        { "jp": "人が集まっていますね。事故があったようです。", "kana": "ひとが あつまって いますね。じこが あった ようです。", "en": "People are gathering. It seems there's been an accident." },
+        { "jp": "マリアさんはどうもかぜのようです。", "kana": "マリアさんは どうも かぜの ようです。", "en": "Maria seems to have a cold." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "へんじが ありません。どうも るす＿＿ ようです。", "en": "There's no answer. It seems they're out.", "choices": ["の", "だ", "な"], "answer": 0, "explain": "A noun takes の before ようです." },
+        { "type": "choice", "prompt": "きむらさんは この うたが すき＿＿ ようです。いつも きいて います。", "en": "Kimura seems to like this song. They're always listening to it.", "choices": ["の", "だ", "な"], "answer": 2, "explain": "A な-adjective takes な before ようです." },
+        { "type": "choice", "prompt": "みちが ぬれて います。ゆうべ あめが ＿＿ ようです。", "en": "The road is wet. It seems it rained last night.", "choices": ["ふります", "ふった", "ふり"], "answer": 1, "explain": "ようです follows the plain form; last night needs the past ふった." },
+        { "type": "choice", "prompt": "「どうも エンジンが こしょうの ようです。」 この ひとは ＿＿。", "en": "\"The engine seems to be broken.\" This person judged from the car's condition.", "choices": ["ニュースを つたえました", "エンジンを うりました", "くるまの ようすから かんがえました"], "answer": 2, "explain": "ようです is the speaker's own judgment from the situation." },
+        { "type": "input", "prompt": "となりの へやに だれか ＿＿ ようです。（います）", "en": "There seems to be someone in the next room.", "answer": "いる", "explain": "Use the plain form いる before ようです." },
+        { "type": "input", "prompt": "リーさんは きょう とても ＿＿ ようです。（いそがしいです）", "en": "Lee seems very busy today.", "answer": "いそがしい", "explain": "An い-adjective goes in its plain form before ようです." }
+      ]
+    },
+    {
+      "id": "L47-G4",
+      "pattern": "N が します (声・音・におい・味)",
+      "meaning": "there is a sound / voice / smell / taste",
+      "explanation": "When a sound, voice, smell, scent or taste reaches your senses, Japanese says it \"does\": おとが します, こえが します, においが します, かおりが します, あじが します. The thing sensed takes が, not を, and you can describe it with a word in front: いい においが します, へんな おとが します. The verb is する, so \"I smell something\" isn't said with a word for \"I\". It often goes well with ようです, because what you sense is your evidence.",
+      "examples": [
+        { "jp": "台所からいいにおいがします。", "kana": "だいどころから いい においが します。", "en": "There's a nice smell coming from the kitchen." },
+        { "jp": "外で変な音がしましたよ。", "kana": "そとで へんな おとが しましたよ。", "en": "There was a strange noise outside." },
+        { "jp": "このお茶は花の香りがします。", "kana": "この おちゃは はなの かおりが します。", "en": "This tea smells of flowers." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "となりの へやから こどもの こえ＿＿ します。", "en": "I can hear a child's voice from the next room.", "choices": ["を", "が", "に"], "answer": 1, "explain": "The thing you sense takes が with します." },
+        { "type": "choice", "prompt": "この スープは へんな あじが ＿＿。", "en": "This soup tastes strange.", "choices": ["あります", "たべます", "します"], "answer": 2, "explain": "A taste you notice is expressed with あじが します." },
+        { "type": "choice", "prompt": "パンを やいて いるようですね。いい ＿＿が します。", "en": "It seems someone's baking bread. There's a nice smell.", "choices": ["におい", "おと", "こえ"], "answer": 0, "explain": "Baking bread gives off a smell: におい." },
+        { "type": "choice", "prompt": "げんかんで ひとの ＿＿が します。だれか きた ようです。", "en": "There's a voice at the front door. It seems someone has come.", "choices": ["あじ", "こえ", "かおり"], "answer": 1, "explain": "A person's voice is こえ." },
+        { "type": "input", "prompt": "きゅうきゅうしゃの おと＿＿ します。", "en": "I can hear an ambulance.", "answer": "が", "explain": "おと takes が before します." },
+        { "type": "input", "prompt": "ゆうべ うえの へやで おおきい おとが ＿＿。（します）", "en": "There was a loud noise in the room upstairs last night.", "answer": "しました", "explain": "ゆうべ is past, so します becomes しました." }
+      ]
+    },
+    {
+      "id": "L47-G5",
+      "pattern": "N に よると、～そうです",
+      "meaning": "according to N, …",
+      "explanation": "N に よると names the source of your information: a person's story, the news, a forecast, an article. The sentence then normally ends in the hearsay そうです, because you're reporting what the source says. Don't confuse it with N に よって, which marks who made or did something in passive sentences. For a person as the source, use their words: たなかさんの はなしに よると.",
+      "examples": [
+        { "jp": "新聞によると、この町の人口は増えているそうです。", "kana": "しんぶんに よると、この まちの じんこうは ふえて いる そうです。", "en": "According to the newspaper, this town's population is growing." },
+        { "jp": "天気予報によると、あしたは強い風が吹くそうです。", "kana": "てんきよほうに よると、あしたは つよい かぜが ふく そうです。", "en": "According to the forecast, there will be strong winds tomorrow." },
+        { "jp": "田中さんの話によると、あの二人は図書館で知り合ったそうです。", "kana": "たなかさんの はなしに よると、あの ふたりは としょかんで しりあった そうです。", "en": "According to Tanaka, those two met at a library." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ニュースに ＿＿、きのう おおきい じしんが あった そうです。", "en": "According to the news, there was a big earthquake yesterday.", "choices": ["よって", "ついて", "よると"], "answer": 2, "explain": "に よると gives the source of the information." },
+        { "type": "choice", "prompt": "この きじ＿＿ よると、じょせいの ほうが ながいきする そうです。", "en": "According to this article, women live longer.", "choices": ["に", "を", "で"], "answer": 0, "explain": "The source takes に before よると." },
+        { "type": "choice", "prompt": "てんきよほうに よると、あしたは ゆきだ ＿＿。", "en": "According to the forecast, it will snow tomorrow.", "choices": ["つもりです", "そうです", "ところです"], "answer": 1, "explain": "A sentence with に よると reports information, so it ends in そうです." },
+        { "type": "choice", "prompt": "キムさんの ＿＿に よると、あの みせは もう ない そうです。", "en": "According to Kim, that shop isn't there anymore.", "choices": ["はなし", "こえ", "におい"], "answer": 0, "explain": "A person as a source is ～さんの はなしに よると." },
+        { "type": "input", "prompt": "せんせいの はなし＿＿ よると、じっけんは せいこうした そうです。", "en": "According to the professor, the experiment succeeded.", "answer": "に", "explain": "The pattern is N に よると." },
+        { "type": "input", "prompt": "しんぶんに よると、あの かしゅは ＿＿ そうです。（りこんしました）", "en": "According to the newspaper, that singer got divorced.", "answer": "りこんした", "explain": "Use the plain past before the hearsay そうです." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "集", "meaning": "gather, collect", "on": ["シュウ"], "kun": ["あつまる", "あつめる"], "words": [
+      { "word": "集まる", "kana": "あつまる", "en": "to gather, to get together" },
+      { "word": "集める", "kana": "あつめる", "en": "to collect" }
+    ] },
+    { "char": "別", "meaning": "separate, different", "on": ["ベツ"], "kun": ["わかれる"], "words": [
+      { "word": "別れる", "kana": "わかれる", "en": "to part, to break up" },
+      { "word": "特別", "kana": "とくべつ", "en": "special" },
+      { "word": "別々に", "kana": "べつべつに", "en": "separately" }
+    ] },
+    { "char": "科", "meaning": "branch of study, department", "on": ["カ"], "kun": [], "words": [
+      { "word": "科学", "kana": "かがく", "en": "science" },
+      { "word": "内科", "kana": "ないか", "en": "internal medicine" },
+      { "word": "教科書", "kana": "きょうかしょ", "en": "textbook" }
+    ] },
+    { "char": "性", "meaning": "sex, nature", "on": ["セイ", "ショウ"], "kun": [], "words": [
+      { "word": "女性", "kana": "じょせい", "en": "woman, female" },
+      { "word": "男性", "kana": "だんせい", "en": "man, male" },
+      { "word": "性格", "kana": "せいかく", "en": "personality" }
+    ] },
+    { "char": "婚", "meaning": "marriage", "on": ["コン"], "kun": [], "words": [
+      { "word": "結婚", "kana": "けっこん", "en": "marriage" },
+      { "word": "婚約", "kana": "こんやく", "en": "engagement" },
+      { "word": "離婚", "kana": "りこん", "en": "divorce" }
+    ] },
+    { "char": "吹", "meaning": "blow", "on": ["スイ"], "kun": ["ふく"], "words": [
+      { "word": "吹く", "kana": "ふく", "en": "to blow" },
+      { "word": "吹雪", "kana": "ふぶき", "en": "snowstorm" }
+    ] }
+  ]
+}

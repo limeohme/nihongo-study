@@ -1,0 +1,149 @@
+{
+  "lesson": 42,
+  "title": "Purpose and Use",
+  "vocab": [
+    { "id": "L42-V001", "kana": "つつみます", "kanji": "包みます", "en": "wrap", "pos": "verb1" },
+    { "id": "L42-V002", "kana": "わかします", "kanji": "沸かします", "en": "boil (water)", "pos": "verb1", "note": "おゆを わかします" },
+    { "id": "L42-V003", "kana": "わきます", "kanji": "沸きます", "en": "(water) boils", "pos": "verb1", "note": "おゆが わきます" },
+    { "id": "L42-V004", "kana": "まぜます", "kanji": "混ぜます", "en": "mix, stir", "pos": "verb2" },
+    { "id": "L42-V005", "kana": "けいさんします", "kanji": "計算します", "en": "calculate", "pos": "verb3" },
+    { "id": "L42-V006", "kana": "べんごし", "kanji": "弁護士", "en": "lawyer", "pos": "noun" },
+    { "id": "L42-V007", "kana": "おんがくか", "kanji": "音楽家", "en": "musician", "pos": "noun" },
+    { "id": "L42-V008", "kana": "きょういく", "kanji": "教育", "en": "education", "pos": "noun" },
+    { "id": "L42-V009", "kana": "ぶんか", "kanji": "文化", "en": "culture", "pos": "noun" },
+    { "id": "L42-V010", "kana": "しゃかい", "kanji": "社会", "en": "society", "pos": "noun" },
+    { "id": "L42-V011", "kana": "せいじ", "kanji": "政治", "en": "politics", "pos": "noun" },
+    { "id": "L42-V012", "kana": "ほうりつ", "kanji": "法律", "en": "law", "pos": "noun" },
+    { "id": "L42-V013", "kana": "せんそう", "kanji": "戦争", "en": "war", "pos": "noun" },
+    { "id": "L42-V014", "kana": "へいわ", "kanji": "平和", "en": "peace", "pos": "noun" },
+    { "id": "L42-V015", "kana": "もくてき", "kanji": "目的", "en": "purpose", "pos": "noun" },
+    { "id": "L42-V016", "kana": "ろんぶん", "kanji": "論文", "en": "thesis, academic paper", "pos": "noun" },
+    { "id": "L42-V017", "kana": "ミキサー", "en": "blender", "pos": "noun" },
+    { "id": "L42-V018", "kana": "やかん", "en": "kettle", "pos": "noun" },
+    { "id": "L42-V019", "kana": "せんぬき", "kanji": "栓抜き", "en": "bottle opener", "pos": "noun" },
+    { "id": "L42-V020", "kana": "かんきり", "kanji": "缶切り", "en": "can opener", "pos": "noun" },
+    { "id": "L42-V021", "kana": "かんづめ", "kanji": "缶詰", "en": "canned food", "pos": "noun" },
+    { "id": "L42-V022", "kana": "ふろしき", "en": "wrapping cloth", "pos": "noun" },
+    { "id": "L42-V023", "kana": "そろばん", "en": "abacus", "pos": "noun" },
+    { "id": "L42-V024", "kana": "たいおんけい", "kanji": "体温計", "en": "(body) thermometer", "pos": "noun" },
+    { "id": "L42-V025", "kana": "ローン", "en": "loan", "pos": "noun" },
+    { "id": "L42-V026", "kana": "ある ～", "en": "a certain ～", "pos": "other", "note": "ある ひ = one day" },
+    { "id": "L42-V027", "kana": "いっしょうけんめい", "kanji": "一生懸命", "en": "with all one's effort", "pos": "adverb" },
+    { "id": "L42-V028", "kana": "なぜ", "en": "why", "pos": "adverb", "note": "A little more formal than どうして" },
+    { "id": "L42-V029", "kana": "こづつみ", "kanji": "小包", "en": "parcel", "pos": "noun" },
+    { "id": "L42-V030", "kana": "まないた", "kanji": "まな板", "en": "cutting board", "pos": "noun" },
+    { "id": "L42-V031", "kana": "フライパン", "en": "frying pan", "pos": "noun" }
+  ],
+  "grammar": [
+    {
+      "id": "L42-G1",
+      "pattern": "V dictionary form ／ N の ために、～",
+      "meaning": "in order to V; for the sake of N",
+      "explanation": "ために states a goal that the speaker sets out to achieve: べんごしに なる ために、ほうりつを べんきょうして います. Put a dictionary-form verb directly before ために, but link a noun with の: けんこうの ために. With a person or group it means \"for the benefit of\": かぞくの ために はたらきます. The subject must be the same in both halves, and the verb before ために must be something you do on purpose.",
+      "examples": [
+        { "jp": "家を買うために、毎月貯金しています。", "kana": "いえを かう ために、まいつき ちょきんして います。", "en": "I save money every month in order to buy a house." },
+        { "jp": "論文を書くために、資料を集めています。", "kana": "ろんぶんを かく ために、しりょうを あつめて います。", "en": "I'm collecting materials in order to write my thesis." },
+        { "jp": "平和のために、わたしたちは何ができますか。", "kana": "へいわの ために、わたしたちは なにが できますか。", "en": "What can we do for the sake of peace?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "べんごしに ＿＿ ために、ほうりつを べんきょうして います。", "en": "I'm studying law in order to become a lawyer.", "choices": ["なって", "なる", "なります"], "answer": 1, "explain": "Use the dictionary form before ために." },
+        { "type": "choice", "prompt": "かぞく＿＿ ために、いっしょうけんめい はたらきます。", "en": "I work hard for my family.", "choices": ["の", "を", "に"], "answer": 0, "explain": "A noun connects to ために with の." },
+        { "type": "choice", "prompt": "りゅうがくする ＿＿、ちょきんして います。", "en": "I'm saving money in order to study abroad.", "choices": ["ためで", "ためを", "ために"], "answer": 2, "explain": "Purpose is expressed with ために." },
+        { "type": "choice", "prompt": "しゃかいの ＿＿ しごとを したいです。", "en": "I want to do work for the good of society.", "choices": ["ために なる", "ためで ある", "ためを する"], "answer": 0, "explain": "～の ために なる means \"be of benefit to ～\", and it can modify しごと." },
+        { "type": "input", "prompt": "くるまを ＿＿ ために、アルバイトを して います。（かいます）", "en": "I'm working part-time in order to buy a car.", "answer": "かう", "explain": "The dictionary form of かいます is かう." },
+        { "type": "input", "prompt": "けんこう＿＿ ために、まいあさ はしって います。", "en": "I run every morning for my health.", "answer": "の", "explain": "Noun + の + ために." }
+      ]
+    },
+    {
+      "id": "L42-G2",
+      "pattern": "～ために ／ ～ように",
+      "meaning": "\"in order to\" with intentional verbs vs \"so that\" with non-intentional ones",
+      "explanation": "Both express purpose, but the verb before them differs. ために follows verbs you do by your own will (かう, なる, うける), while ように follows things you can't directly control: potential verbs, わかる, みえる, and most ない-forms. Compare にほんごを べんきょうする ために and にほんごが はなせる ように. If the two halves have different subjects, use ように: こどもが よく ねられる ように、へやを くらく しました.",
+      "examples": [
+        { "jp": "大学に入るために、一生懸命勉強しています。", "kana": "だいがくに はいる ために、いっしょうけんめい べんきょうして います。", "en": "I'm studying as hard as I can in order to get into university." },
+        { "jp": "新聞が読めるように、漢字を覚えています。", "kana": "しんぶんが よめる ように、かんじを おぼえて います。", "en": "I'm learning kanji so that I can read the newspaper." },
+        { "jp": "時間を忘れないように、手帳に書きました。", "kana": "じかんを わすれない ように、てちょうに かきました。", "en": "I wrote it in my planner so that I wouldn't forget the time." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "はやく およげる ＿＿、まいにち れんしゅうして います。", "en": "I practice every day so that I can swim fast.", "choices": ["ように", "ために", "のに"], "answer": 0, "explain": "およげる is a potential verb, so use ように." },
+        { "type": "choice", "prompt": "おんがくかに なる ＿＿、フランスへ いきました。", "en": "I went to France in order to become a musician.", "choices": ["ような", "ために", "ためで"], "answer": 1, "explain": "Becoming a musician is an intentional goal, so ために." },
+        { "type": "choice", "prompt": "かぜを ひかない ＿＿、きを つけて ください。", "en": "Please take care so that you don't catch a cold.", "choices": ["ために", "のに", "ように"], "answer": 2, "explain": "A ない-form for something you want to avoid takes ように." },
+        { "type": "choice", "prompt": "うしろの ひとにも ＿＿ ように、おおきい こえで はなします。", "en": "I speak loudly so that the people at the back can hear too.", "choices": ["きく", "きこえる", "きいて"], "answer": 1, "explain": "ように goes with a verb of state or ability such as きこえる." },
+        { "type": "input", "prompt": "ろんぶんを かく ＿＿に、としょかんへ いきます。", "en": "I go to the library in order to write my thesis.", "answer": "ため", "explain": "かく is an intentional action by the same subject, so ために." },
+        { "type": "input", "prompt": "にほんごが はなせる ＿＿に、まいにち れんしゅうします。", "en": "I practice every day so that I can speak Japanese.", "answer": "よう", "explain": "The potential verb はなせる takes ように." }
+      ]
+    },
+    {
+      "id": "L42-G3",
+      "pattern": "V dictionary form の に ／ N に 使います・いいです・必要です",
+      "meaning": "use for, good for, necessary for V-ing",
+      "explanation": "To say what something is used for or suited to, turn the verb into a noun with の and add に: この はさみは はなを きるのに つかいます. Nouns take に directly: りょこうに べんりです. Only a few kinds of expression follow, such as つかいます, いいです, べんりです, ひつようです, and (じかんが) かかります. This のに is about use or suitability, while ために is about someone's goal.",
+      "examples": [
+        { "jp": "このやかんはお湯を沸かすのに使います。", "kana": "この やかんは おゆを わかすのに つかいます。", "en": "This kettle is used for boiling water." },
+        { "jp": "ふろしきは物を包むのに便利です。", "kana": "ふろしきは ものを つつむのに べんりです。", "en": "A furoshiki is handy for wrapping things." },
+        { "jp": "この公園は散歩にいいです。", "kana": "この こうえんは さんぽに いいです。", "en": "This park is good for walks." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "かんきりは かんづめを ＿＿ つかいます。", "en": "A can opener is used for opening cans.", "choices": ["あけるに", "あけるのに", "あけてに"], "answer": 1, "explain": "Turn the verb into a noun with の before に." },
+        { "type": "choice", "prompt": "この かばんは りょこう＿＿ べんりです。", "en": "This bag is convenient for travel.", "choices": ["のに", "を", "に"], "answer": 2, "explain": "A noun takes に directly." },
+        { "type": "choice", "prompt": "たいおんけいは ねつを ＿＿のに つかいます。", "en": "A thermometer is used for taking your temperature.", "choices": ["はかる", "はかって", "はかり"], "answer": 0, "explain": "Use the dictionary form before のに." },
+        { "type": "choice", "prompt": "この ほんは ぶんかを しる＿＿ やくに たちます。", "en": "This book is useful for learning about culture.", "choices": ["のを", "のが", "のに"], "answer": 2, "explain": "やくに たちます takes ～のに for the use." },
+        { "type": "input", "prompt": "ざいりょうを ＿＿のに ミキサーを つかいます。（まぜます）", "en": "I use a blender to mix the ingredients.", "answer": "まぜる", "explain": "The dictionary form of まぜます (group II) is まぜる." },
+        { "type": "input", "prompt": "そろばんは ＿＿のに つかいます。（けいさんします）", "en": "An abacus is used for calculating.", "answer": "けいさんする", "explain": "The dictionary form of けいさんします is けいさんする." }
+      ]
+    },
+    {
+      "id": "L42-G4",
+      "pattern": "quantity は ／ quantity も",
+      "meaning": "at least ～; as many or as much as ～",
+      "explanation": "は after a quantity marks the minimum you expect: 3じかんは かかります (it takes at least three hours). も after a quantity shows that you find the amount surprisingly large: 3じかんも かかりました (it took all of three hours). Neither replaces the counter, and no を or が is needed after the quantity. With a negative verb the nuance changes, so practice these with affirmative sentences first.",
+      "examples": [
+        { "jp": "駅まで歩いて三十分はかかります。", "kana": "えきまで あるいて さんじゅっぷんは かかります。", "en": "It takes at least thirty minutes to walk to the station." },
+        { "jp": "弟は卵を五つも食べました。", "kana": "おとうとは たまごを いつつも たべました。", "en": "My little brother ate as many as five eggs." },
+        { "jp": "パーティーをするのに、二万円は必要です。", "kana": "パーティーを するのに、にまんえんは ひつようです。", "en": "You need at least 20,000 yen to hold a party." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "きのうは 12じかん＿＿ ねました。", "en": "I slept for a whole twelve hours yesterday!", "choices": ["を", "が", "も"], "answer": 2, "explain": "も shows surprise at the large amount." },
+        { "type": "choice", "prompt": "くうこうまで すくなくても 2じかん＿＿ かかります。", "en": "It takes at least two hours to get to the airport.", "choices": ["は", "を", "に"], "answer": 0, "explain": "は marks a minimum and fits すくなくても (at least)." },
+        { "type": "choice", "prompt": "けっこんしきに 300にん＿＿ きました。すごいですね。", "en": "As many as 300 people came to the wedding. Amazing!", "choices": ["を", "も", "へ"], "answer": 1, "explain": "The speaker finds 300 people a lot, so も." },
+        { "type": "choice", "prompt": "「その かばんは 10まんえんも しました。」 The speaker thinks the price was ＿＿.", "en": "That bag cost all of 100,000 yen.", "choices": ["high", "low", "normal"], "answer": 0, "explain": "も after a quantity shows that the amount feels large." },
+        { "type": "input", "prompt": "いえを たてるのに すくなくても はんとし＿＿ かかります。", "en": "It takes at least half a year to build a house.", "answer": "は", "explain": "は after a quantity means \"at least\"." },
+        { "type": "input", "prompt": "えっ、コーヒーを 10ぱい＿＿ のんだんですか。（surprised）", "en": "What? You drank ten whole cups of coffee?", "answer": "も", "explain": "も shows surprise at how large the number is." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "包", "meaning": "wrap", "on": ["ホウ"], "kun": ["つつむ"], "words": [
+      { "word": "包みます", "kana": "つつみます", "en": "wrap" },
+      { "word": "小包", "kana": "こづつみ", "en": "parcel" },
+      { "word": "包丁", "kana": "ほうちょう", "en": "kitchen knife" }
+    ] },
+    { "char": "沸", "meaning": "boil", "on": ["フツ"], "kun": ["わく", "わかす"], "words": [
+      { "word": "沸きます", "kana": "わきます", "en": "(water) boils" },
+      { "word": "沸かします", "kana": "わかします", "en": "boil (water)" }
+    ] },
+    { "char": "混", "meaning": "mix, be crowded", "on": ["コン"], "kun": ["まぜる", "まざる", "こむ"], "words": [
+      { "word": "混ぜます", "kana": "まぜます", "en": "mix, stir" },
+      { "word": "混みます", "kana": "こみます", "en": "get crowded" }
+    ] },
+    { "char": "計", "meaning": "measure, plan", "on": ["ケイ"], "kun": ["はかる"], "words": [
+      { "word": "計算", "kana": "けいさん", "en": "calculation" },
+      { "word": "時計", "kana": "とけい", "en": "clock, watch" },
+      { "word": "体温計", "kana": "たいおんけい", "en": "thermometer" }
+    ] },
+    { "char": "算", "meaning": "calculate", "on": ["サン"], "kun": [], "words": [
+      { "word": "計算", "kana": "けいさん", "en": "calculation" },
+      { "word": "算数", "kana": "さんすう", "en": "arithmetic" },
+      { "word": "予算", "kana": "よさん", "en": "budget" }
+    ] },
+    { "char": "法", "meaning": "law, method", "on": ["ホウ"], "kun": [], "words": [
+      { "word": "法律", "kana": "ほうりつ", "en": "law" },
+      { "word": "方法", "kana": "ほうほう", "en": "method" },
+      { "word": "文法", "kana": "ぶんぽう", "en": "grammar" }
+    ] },
+    { "char": "律", "meaning": "law, rhythm", "on": ["リツ"], "kun": [], "words": [
+      { "word": "法律", "kana": "ほうりつ", "en": "law" },
+      { "word": "規律", "kana": "きりつ", "en": "discipline, order" }
+    ] }
+  ]
+}

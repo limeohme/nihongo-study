@@ -1,0 +1,148 @@
+{
+  "lesson": 46,
+  "title": "Just About To, Just Did",
+  "vocab": [
+    { "id": "L46-V001", "kana": "やきます", "kanji": "焼きます", "en": "bake, grill, roast", "pos": "verb1", "note": "さかなを やきます" },
+    { "id": "L46-V002", "kana": "やけます", "kanji": "焼けます", "en": "be baked, be grilled", "pos": "verb2", "note": "intransitive: パンが やけます" },
+    { "id": "L46-V003", "kana": "わたします", "kanji": "渡します", "en": "hand over", "pos": "verb1" },
+    { "id": "L46-V004", "kana": "かえって きます", "kanji": "帰って 来ます", "en": "come back, come home", "pos": "verb3" },
+    { "id": "L46-V005", "kana": "きこくします", "kanji": "帰国します", "en": "return to one's country", "pos": "verb3" },
+    { "id": "L46-V006", "kana": "はいたつします", "kanji": "配達します", "en": "deliver", "pos": "verb3" },
+    { "id": "L46-V007", "kana": "くばります", "kanji": "配ります", "en": "hand out, distribute", "pos": "verb1" },
+    { "id": "L46-V008", "kana": "りょうがえします", "kanji": "両替します", "en": "change money", "pos": "verb3" },
+    { "id": "L46-V009", "kana": "できあがります", "kanji": "出来上がります", "en": "be finished, be ready", "pos": "verb1" },
+    { "id": "L46-V010", "kana": "ひっこします", "kanji": "引っ越します", "en": "move house", "pos": "verb1" },
+    { "id": "L46-V011", "kana": "さめます", "kanji": "冷めます", "en": "get cold (food, drink)", "pos": "verb2" },
+    { "id": "L46-V012", "kana": "るす", "kanji": "留守", "en": "being away from home", "pos": "noun" },
+    { "id": "L46-V013", "kana": "るすばんでんわ", "kanji": "留守番電話", "en": "answering machine, voicemail", "pos": "noun" },
+    { "id": "L46-V014", "kana": "りゅうがくせい", "kanji": "留学生", "en": "international student", "pos": "noun" },
+    { "id": "L46-V015", "kana": "おたく", "kanji": "お宅", "en": "your home, someone's home", "pos": "noun", "note": "polite; not used for your own home" },
+    { "id": "L46-V016", "kana": "たくはいびん", "kanji": "宅配便", "en": "parcel delivery service", "pos": "noun" },
+    { "id": "L46-V017", "kana": "りょうほう", "kanji": "両方", "en": "both", "pos": "noun" },
+    { "id": "L46-V018", "kana": "でんぴょう", "kanji": "伝票", "en": "slip, delivery form", "pos": "noun" },
+    { "id": "L46-V019", "kana": "まどぐち", "kanji": "窓口", "en": "service window, counter", "pos": "noun" },
+    { "id": "L46-V020", "kana": "れんらくさき", "kanji": "連絡先", "en": "contact details", "pos": "noun" },
+    { "id": "L46-V021", "kana": "にづくり", "kanji": "荷造り", "en": "packing", "pos": "noun" },
+    { "id": "L46-V022", "kana": "しょめい", "kanji": "署名", "en": "signature", "pos": "noun" },
+    { "id": "L46-V023", "kana": "オーブン", "en": "oven", "pos": "noun" },
+    { "id": "L46-V024", "kana": "ステレオ", "en": "stereo", "pos": "noun" },
+    { "id": "L46-V025", "kana": "パンフレット", "en": "pamphlet, brochure", "pos": "noun" },
+    { "id": "L46-V026", "kana": "ちゅうしゃ", "kanji": "注射", "en": "injection", "pos": "noun", "note": "sounds the same as 駐車 (parking)" },
+    { "id": "L46-V027", "kana": "しょくよく", "kanji": "食欲", "en": "appetite", "pos": "noun" },
+    { "id": "L46-V028", "kana": "そうべつかい", "kanji": "送別会", "en": "farewell party", "pos": "noun" },
+    { "id": "L46-V029", "kana": "ちょうど", "en": "just, exactly", "pos": "adverb" },
+    { "id": "L46-V030", "kana": "たったいま", "kanji": "たった今", "en": "just now, this very minute", "pos": "adverb" },
+    { "id": "L46-V031", "kana": "さきほど", "kanji": "先ほど", "en": "a little while ago", "pos": "adverb", "note": "more formal than さっき" },
+    { "id": "L46-V032", "kana": "まもなく", "kanji": "間もなく", "en": "shortly, before long", "pos": "adverb" },
+    { "id": "L46-V033", "kana": "いま いいですか", "kanji": "今 いいですか", "en": "Is now a good time?", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L46-G1",
+      "pattern": "V dictionary / V て いる / V た ところです",
+      "meaning": "be about to do / be in the middle of doing / have just done",
+      "explanation": "ところ literally means \"place\", but here it is a point in time, and the verb form before it tells you which point. V dictionary + ところです is just before the action (often with これから or ちょうど), V て いる + ところです is right in the middle of it (いま), and V た + ところです is the moment just after it (たった いま). It is often used to answer the question \"have you done it yet?\". Use it for actions with a clear stage, not for plain states such as います or あります.",
+      "examples": [
+        { "jp": "これからケーキを焼くところです。", "kana": "これから ケーキを やく ところです。", "en": "I'm just about to bake a cake." },
+        { "jp": "今、荷物を調べているところですから、少し待ってください。", "kana": "いま、にもつを しらべて いる ところですから、すこし まって ください。", "en": "We're checking the luggage right now, so please wait a moment." },
+        { "jp": "たった今、宅配便が来たところです。", "kana": "たったいま、たくはいびんが きた ところです。", "en": "The parcel delivery came just this minute." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ひるごはんは もう たべましたか。いいえ、これから ＿＿ ところです。", "en": "Have you had lunch yet? — No, I'm just about to eat.", "choices": ["たべた", "たべる", "たべて いる"], "answer": 1, "explain": "これから (from now) shows the action hasn't started, so use the dictionary form." },
+        { "type": "choice", "prompt": "いま しりょうを ＿＿ ところです。あと 10ぷんで おわります。", "en": "I'm in the middle of reading the materials. I'll finish in ten minutes.", "choices": ["よむ", "よんだ", "よんで いる"], "answer": 2, "explain": "The reading is in progress, so use V て いる ところ." },
+        { "type": "choice", "prompt": "かいぎは たったいま ＿＿ ところです。", "en": "The meeting finished just now.", "choices": ["おわった", "おわる", "おわって"], "answer": 0, "explain": "たったいま with a finished action takes the た-form." },
+        { "type": "choice", "prompt": "ちょうど でかける ＿＿です。", "en": "I'm just about to go out.", "choices": ["ながら", "ところ", "まえに"], "answer": 1, "explain": "V dictionary + ところです means \"be about to\"." },
+        { "type": "input", "prompt": "これから りょうがえに ＿＿ ところです。（いきます）", "en": "I'm just about to go and change some money.", "answer": "いく", "explain": "Not started yet: dictionary form いく + ところです." },
+        { "type": "input", "prompt": "いま でんぴょうを ＿＿ ところです。（かきます: in the middle of）", "en": "I'm filling in the delivery form right now.", "answer": "かいて いる", "accepted": ["かいている"], "explain": "In the middle of an action: て-form + いる + ところです." }
+      ]
+    },
+    {
+      "id": "L46-G2",
+      "pattern": "V た ばかりです",
+      "meaning": "have only just done; it hasn't been long since",
+      "explanation": "The た-form + ばかりです says that, in the speaker's feeling, very little time has passed since something happened. The real time can be minutes or months: にほんへ きた ばかりです is fine even after three months if it still feels recent. ばかり works like a noun, so you can continue with ～た ばかりですから, ～た ばかりなのに or ～た ばかりの N. Only the past た-form is used in this meaning.",
+      "examples": [
+        { "jp": "妹は先月働き始めたばかりです。", "kana": "いもうとは せんげつ はたらきはじめた ばかりです。", "en": "My younger sister only started working last month." },
+        { "jp": "買ったばかりのステレオが故障しました。", "kana": "かった ばかりの ステレオが こしょうしました。", "en": "The stereo I only just bought broke down." },
+        { "jp": "引っ越したばかりですから、近くの店をまだ知りません。", "kana": "ひっこした ばかりですから、ちかくの みせを まだ しりません。", "en": "I've only just moved, so I don't know the shops nearby yet." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "キムさんは にほんへ ＿＿ ばかりです。", "en": "Kim has only just come to Japan.", "choices": ["きて", "きます", "きた"], "answer": 2, "explain": "ばかりです with this meaning always follows the た-form." },
+        { "type": "choice", "prompt": "これは せんしゅう かった ばかり＿＿ くつです。", "en": "These are shoes I bought only last week.", "choices": ["の", "な", "だ"], "answer": 0, "explain": "ばかり acts like a noun, so it takes の before another noun." },
+        { "type": "choice", "prompt": "さっき たべた ＿＿ですから、おなかが いっぱいです。", "en": "I only just ate, so I'm full.", "choices": ["まえ", "ばかり", "つもり"], "answer": 1, "explain": "V た ばかり gives the reason: little time has passed since eating." },
+        { "type": "choice", "prompt": "きょねん けっこんした ばかり＿＿、りこんしました。", "en": "They got married only last year, and yet they divorced.", "choices": ["のに", "だのに", "なのに"], "answer": 2, "explain": "Before のに, a noun-like word such as ばかり needs な." },
+        { "type": "input", "prompt": "この しごとは せんげつ ＿＿ ばかりです。（はじめます）", "en": "I only started this job last month.", "answer": "はじめた", "explain": "はじめます is Group II, so the た-form is はじめた." },
+        { "type": "input", "prompt": "くるまの うんてんを ＿＿ ばかりです。（ならいます）", "en": "I've only just learned to drive.", "answer": "ならった", "explain": "ならいます → ならった (Group I, い becomes った)." }
+      ]
+    },
+    {
+      "id": "L46-G3",
+      "pattern": "V た ところです vs V た ばかりです",
+      "meaning": "the moment right after an action vs a feeling that it was recent",
+      "explanation": "Both can be translated \"just did\", and right after an action either one works. The difference is that ～た ところです points to the actual moment immediately after, so it doesn't go with times like せんげつ or きょねん. ～た ばかりです depends on the speaker's feeling, so a longer time is fine. Also, only ところ can follow the dictionary form or ～て いる to mean \"about to\" or \"in the middle of\", and before a noun you normally use ～た ばかりの N.",
+      "examples": [
+        { "jp": "もしもし、今、駅に着いたところです。", "kana": "もしもし、いま、えきに ついた ところです。", "en": "Hello? I've just this moment arrived at the station." },
+        { "jp": "この会社には半年前に入ったばかりです。", "kana": "この かいしゃには はんとしまえに はいった ばかりです。", "en": "I joined this company only six months ago." },
+        { "jp": "焼いたばかりのパンはおいしいです。", "kana": "やいた ばかりの パンは おいしいです。", "en": "Freshly baked bread is delicious." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "きょねん そつぎょうした ＿＿です。", "en": "I graduated only last year.", "choices": ["ところ", "ばかり", "ながら"], "answer": 1, "explain": "A year is too long for ところ, but ばかり allows it because it's about feeling." },
+        { "type": "choice", "prompt": "いま パンを やいて いる ＿＿です。", "en": "I'm baking bread right now.", "choices": ["ところ", "ばかり", "まま"], "answer": 0, "explain": "Only ところ goes with V て いる to mean \"in the middle of\"." },
+        { "type": "choice", "prompt": "うまれた ばかり＿＿ いぬを もらいました。", "en": "I was given a newborn puppy.", "choices": ["に", "な", "の"], "answer": 2, "explain": "To describe a noun, use V た ばかりの N." },
+        { "type": "choice", "prompt": "ちょうど いまから でんわを かける ＿＿です。", "en": "I'm just about to make a phone call.", "choices": ["ばかり", "あと", "ところ"], "answer": 2, "explain": "\"About to do\" is the dictionary form + ところです." },
+        { "type": "input", "prompt": "はんとしまえに ひっこした ＿＿です。（ところ・ばかり）", "en": "I moved only six months ago.", "answer": "ばかり", "explain": "Six months is not \"this very moment\", so ばかり is the right choice." },
+        { "type": "input", "prompt": "ごはんは まだです。これから つくる ＿＿です。（ところ・ばかり）", "en": "The meal isn't ready. I'm just about to make it.", "answer": "ところ", "explain": "The dictionary form + ところです is used just before an action." }
+      ]
+    },
+    {
+      "id": "L46-G4",
+      "pattern": "plain form + はずです",
+      "meaning": "should be, is expected to be (I have good reason to think so)",
+      "explanation": "はずです expresses a confident conclusion based on facts, such as a schedule, a promise or something you know. Use plain forms before it, but な-adjectives take な (ひまな はずです) and nouns take の (やすみの はずです). For a negative expectation, say ～ない はずです. It isn't used for your own plans, where you need つもりです or 予定です, and it doesn't mean \"should\" as advice, which is ～た ほうが いいです.",
+      "examples": [
+        { "jp": "荷物はきのう送りましたから、今日着くはずです。", "kana": "にもつは きのう おくりましたから、きょう つく はずです。", "en": "I sent the package yesterday, so it should arrive today." },
+        { "jp": "田中さんは今旅行中ですから、留守のはずです。", "kana": "たなかさんは いま りょこうちゅうですから、るすの はずです。", "en": "Tanaka is on a trip now, so they should be away from home." },
+        { "jp": "この道は日曜日の朝は静かなはずです。", "kana": "この みちは にちようびの あさは しずかな はずです。", "en": "This street should be quiet on Sunday mornings." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "きょうは にちようびですから、ぎんこうは やすみ＿＿ はずです。", "en": "It's Sunday, so the bank should be closed.", "choices": ["の", "な", "だ"], "answer": 0, "explain": "A noun takes の before はず." },
+        { "type": "choice", "prompt": "リーさんは りょうりの がっこうを でましたから、りょうりが じょうず＿＿ はずです。", "en": "Lee went to cooking school, so they should be good at cooking.", "choices": ["の", "だ", "な"], "answer": 2, "explain": "A な-adjective keeps な before はず." },
+        { "type": "choice", "prompt": "マリアさんは 10ねん にほんに すんで いますから、にほんごが ＿＿ はずです。", "en": "Maria has lived in Japan for ten years, so she should understand Japanese.", "choices": ["わかります", "わかる", "わかって"], "answer": 1, "explain": "はずです follows the plain form, not the ます-form." },
+        { "type": "choice", "prompt": "わたしは らいねん きこくする ＿＿です。", "en": "I intend to go back to my country next year.", "choices": ["はず", "ばかり", "つもり"], "answer": 2, "explain": "For your own intention use つもりです; はず is for expectations based on evidence." },
+        { "type": "input", "prompt": "きのう れんらくしましたから、キムさんは じかんを ＿＿ はずです。（しって います）", "en": "I contacted Kim yesterday, so they should know the time.", "answer": "しって いる", "accepted": ["しっている"], "explain": "Plain form of しって います is しって いる." },
+        { "type": "input", "prompt": "きむらさんは しゅっちょうちゅうですから、きょう かいぎに ＿＿ はずです。（きません）", "en": "Kimura is on a business trip, so they shouldn't be coming to the meeting today.", "answer": "こない", "explain": "The plain negative of きます (come) is こない." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "焼", "meaning": "bake, burn", "on": ["ショウ"], "kun": ["やく", "やける"], "words": [
+      { "word": "焼く", "kana": "やく", "en": "to bake, to grill" },
+      { "word": "焼ける", "kana": "やける", "en": "to be baked, to be grilled" },
+      { "word": "焼き肉", "kana": "やきにく", "en": "grilled meat" }
+    ] },
+    { "char": "帰", "meaning": "return home", "on": ["キ"], "kun": ["かえる", "かえす"], "words": [
+      { "word": "帰る", "kana": "かえる", "en": "to go home" },
+      { "word": "帰国", "kana": "きこく", "en": "return to one's country" },
+      { "word": "帰り", "kana": "かえり", "en": "the way home, return" }
+    ] },
+    { "char": "留", "meaning": "stay, keep in place", "on": ["リュウ", "ル"], "kun": ["とめる", "とまる"], "words": [
+      { "word": "留守", "kana": "るす", "en": "being away from home" },
+      { "word": "留学生", "kana": "りゅうがくせい", "en": "international student" }
+    ] },
+    { "char": "宅", "meaning": "house, home", "on": ["タク"], "kun": [], "words": [
+      { "word": "お宅", "kana": "おたく", "en": "your home (polite)" },
+      { "word": "宅配便", "kana": "たくはいびん", "en": "parcel delivery service" },
+      { "word": "自宅", "kana": "じたく", "en": "one's own home" }
+    ] },
+    { "char": "配", "meaning": "hand out, distribute", "on": ["ハイ"], "kun": ["くばる"], "words": [
+      { "word": "配る", "kana": "くばる", "en": "to hand out" },
+      { "word": "配達", "kana": "はいたつ", "en": "delivery" },
+      { "word": "心配", "kana": "しんぱい", "en": "worry" }
+    ] },
+    { "char": "両", "meaning": "both", "on": ["リョウ"], "kun": [], "words": [
+      { "word": "両方", "kana": "りょうほう", "en": "both" },
+      { "word": "両親", "kana": "りょうしん", "en": "parents" },
+      { "word": "両替", "kana": "りょうがえ", "en": "money exchange" }
+    ] }
+  ]
+}

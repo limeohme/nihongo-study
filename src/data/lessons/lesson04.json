@@ -1,0 +1,176 @@
+{
+  "lesson": 4,
+  "title": "Time and daily routine",
+  "vocab": [
+    { "id": "L04-V001", "kana": "おきます", "kanji": "起きます", "en": "get up, wake up", "pos": "verb2" },
+    { "id": "L04-V002", "kana": "ねます", "kanji": "寝ます", "en": "sleep, go to bed", "pos": "verb2" },
+    { "id": "L04-V003", "kana": "はたらきます", "kanji": "働きます", "en": "work", "pos": "verb1" },
+    { "id": "L04-V004", "kana": "やすみます", "kanji": "休みます", "en": "rest, take a day off", "pos": "verb1" },
+    { "id": "L04-V005", "kana": "べんきょうします", "kanji": "勉強します", "en": "study", "pos": "verb3" },
+    { "id": "L04-V006", "kana": "おわります", "kanji": "終わります", "en": "end, finish", "pos": "verb1" },
+    { "id": "L04-V007", "kana": "デパート", "en": "department store", "pos": "noun" },
+    { "id": "L04-V008", "kana": "ぎんこう", "kanji": "銀行", "en": "bank", "pos": "noun" },
+    { "id": "L04-V009", "kana": "ゆうびんきょく", "kanji": "郵便局", "en": "post office", "pos": "noun" },
+    { "id": "L04-V010", "kana": "としょかん", "kanji": "図書館", "en": "library", "pos": "noun" },
+    { "id": "L04-V011", "kana": "いま", "kanji": "今", "en": "now", "pos": "noun" },
+    { "id": "L04-V012", "kana": "～じ", "kanji": "～時", "en": "o'clock", "pos": "counter", "note": "4 よじ, 7 しちじ, 9 くじ" },
+    { "id": "L04-V013", "kana": "～ふん", "kanji": "～分", "en": "minute(s)", "pos": "counter", "note": "Becomes ぷん after 1, 3, 4, 6, 8, 10: いっぷん, さんぷん…" },
+    { "id": "L04-V014", "kana": "はん", "kanji": "半", "en": "half (past)", "pos": "noun" },
+    { "id": "L04-V015", "kana": "なんじ", "kanji": "何時", "en": "what time", "pos": "noun" },
+    { "id": "L04-V016", "kana": "ごぜん", "kanji": "午前", "en": "a.m., morning", "pos": "noun" },
+    { "id": "L04-V017", "kana": "ごご", "kanji": "午後", "en": "p.m., afternoon", "pos": "noun" },
+    { "id": "L04-V018", "kana": "あさ", "kanji": "朝", "en": "morning", "pos": "noun" },
+    { "id": "L04-V019", "kana": "ひる", "kanji": "昼", "en": "daytime, noon", "pos": "noun" },
+    { "id": "L04-V020", "kana": "ばん", "kanji": "晩", "en": "evening, night", "pos": "noun" },
+    { "id": "L04-V021", "kana": "おととい", "en": "the day before yesterday", "pos": "noun" },
+    { "id": "L04-V022", "kana": "きのう", "kanji": "昨日", "en": "yesterday", "pos": "noun" },
+    { "id": "L04-V023", "kana": "きょう", "kanji": "今日", "en": "today", "pos": "noun" },
+    { "id": "L04-V024", "kana": "あした", "kanji": "明日", "en": "tomorrow", "pos": "noun" },
+    { "id": "L04-V025", "kana": "あさって", "en": "the day after tomorrow", "pos": "noun" },
+    { "id": "L04-V026", "kana": "けさ", "kanji": "今朝", "en": "this morning", "pos": "noun" },
+    { "id": "L04-V027", "kana": "こんばん", "kanji": "今晩", "en": "this evening, tonight", "pos": "noun" },
+    { "id": "L04-V028", "kana": "やすみ", "kanji": "休み", "en": "day off, holiday, break", "pos": "noun" },
+    { "id": "L04-V029", "kana": "ひるやすみ", "kanji": "昼休み", "en": "lunch break", "pos": "noun" },
+    { "id": "L04-V030", "kana": "しけん", "kanji": "試験", "en": "exam", "pos": "noun" },
+    { "id": "L04-V031", "kana": "かいぎ", "kanji": "会議", "en": "meeting", "pos": "noun" },
+    { "id": "L04-V032", "kana": "まいあさ", "kanji": "毎朝", "en": "every morning", "pos": "noun" },
+    { "id": "L04-V033", "kana": "まいばん", "kanji": "毎晩", "en": "every night", "pos": "noun" },
+    { "id": "L04-V034", "kana": "まいにち", "kanji": "毎日", "en": "every day", "pos": "noun" },
+    { "id": "L04-V035", "kana": "げつようび", "kanji": "月曜日", "en": "Monday", "pos": "noun" },
+    { "id": "L04-V036", "kana": "かようび", "kanji": "火曜日", "en": "Tuesday", "pos": "noun" },
+    { "id": "L04-V037", "kana": "すいようび", "kanji": "水曜日", "en": "Wednesday", "pos": "noun" },
+    { "id": "L04-V038", "kana": "もくようび", "kanji": "木曜日", "en": "Thursday", "pos": "noun" },
+    { "id": "L04-V039", "kana": "きんようび", "kanji": "金曜日", "en": "Friday", "pos": "noun" },
+    { "id": "L04-V040", "kana": "どようび", "kanji": "土曜日", "en": "Saturday", "pos": "noun" },
+    { "id": "L04-V041", "kana": "にちようび", "kanji": "日曜日", "en": "Sunday", "pos": "noun" },
+    { "id": "L04-V042", "kana": "なんようび", "kanji": "何曜日", "en": "what day of the week", "pos": "noun" },
+    { "id": "L04-V043", "kana": "～から", "en": "from ~", "pos": "particle" },
+    { "id": "L04-V044", "kana": "～まで", "en": "until ~, to ~", "pos": "particle" },
+    { "id": "L04-V045", "kana": "たいへんですね", "kanji": "大変ですね", "en": "That must be hard.", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L04-G1",
+      "pattern": "いま ～じ～ふん です",
+      "meaning": "It is now ~ o'clock and ~ minutes.",
+      "explanation": "Tell the time with number + じ (o'clock) and number + ふん/ぷん (minutes); add ごぜん (a.m.) or ごご (p.m.) in front if needed, and はん means half past. Watch the irregular hours よじ (4), しちじ (7) and くじ (9). Minutes change to ぷん after 1, 3, 4, 6, 8 and 10: いっぷん, さんぷん, よんぷん, ろっぷん, はっぷん, じゅっぷん. Ask the time with いま なんじですか.",
+      "examples": [
+        { "jp": "今 何時ですか。9時です。", "kana": "いま なんじですか。くじです。", "en": "What time is it now? — It's nine o'clock." },
+        { "jp": "今 午後4時15分です。", "kana": "いま ごご よじ じゅうごふんです。", "en": "It's now 4:15 p.m." },
+        { "jp": "ロンドンは 今 何時ですか。午前7時半です。", "kana": "ロンドンは いま なんじですか。ごぜん しちじ はんです。", "en": "What time is it in London now? — It's 7:30 a.m." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "いま ＿＿です。(4:00)", "en": "It's four o'clock.", "choices": ["よんじ", "よじ", "しじ"], "answer": 1, "explain": "4 o'clock is よじ." },
+        { "type": "choice", "prompt": "いま ＿＿です。(9:00)", "en": "It's nine o'clock.", "choices": ["くじ", "きゅうじ", "こじ"], "answer": 0, "explain": "9 o'clock is くじ." },
+        { "type": "choice", "prompt": "いま ろくじ ＿＿です。(6:10)", "en": "It's 6:10.", "choices": ["じゅうふん", "じゅっふん", "じゅっぷん"], "answer": 2, "explain": "10 minutes is じゅっぷん (also じっぷん)." },
+        { "type": "choice", "prompt": "いま ＿＿ですか。さんじ はんです。", "en": "What time is it now? — Half past three.", "choices": ["なんじ", "いくら", "なんさい"], "answer": 0, "explain": "なんじ asks the time." },
+        { "type": "input", "prompt": "いま ＿＿です。(7:00)", "en": "It's seven o'clock.", "answer": "しちじ", "explain": "7 o'clock is しちじ." },
+        { "type": "input", "prompt": "いま ろくじ ＿＿です。(6:30)", "en": "It's half past six.", "answer": "はん", "accepted": ["さんじゅっぷん", "さんじっぷん"], "explain": "はん means half past." }
+      ]
+    },
+    {
+      "id": "L04-G2",
+      "pattern": "V-ます／ません／ました／ませんでした",
+      "meaning": "Polite verb forms: present/future, negative, past, past negative.",
+      "explanation": "Polite verbs end in ます. The same ます form covers habits and the future (there is no separate future tense). Change ます to ません for the negative, ました for the past, and ませんでした for the past negative. Verbs always come at the end of the sentence.",
+      "examples": [
+        { "jp": "わたしは 毎日 勉強します。", "kana": "わたしは まいにち べんきょうします。", "en": "I study every day." },
+        { "jp": "明日 働きますか。いいえ、働きません。", "kana": "あした はたらきますか。いいえ、はたらきません。", "en": "Will you work tomorrow? — No, I won't." },
+        { "jp": "昨日 勉強しませんでした。", "kana": "きのう べんきょうしませんでした。", "en": "I didn't study yesterday." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "きのう ＿＿。", "en": "I studied yesterday.", "choices": ["べんきょうします", "べんきょうしました", "べんきょうしません"], "answer": 1, "explain": "Past = ました." },
+        { "type": "choice", "prompt": "まいばん じゅういちじに ＿＿。", "en": "I go to bed at 11 every night.", "choices": ["ねます", "ねました", "ねませんでした"], "answer": 0, "explain": "Habits use the ます form." },
+        { "type": "choice", "prompt": "きのう はたらきましたか。いいえ、＿＿。", "en": "Did you work yesterday? — No, I didn't.", "choices": ["はたらきました", "はたらきません", "はたらきませんでした"], "answer": 2, "explain": "Past negative = ませんでした." },
+        { "type": "choice", "prompt": "あした ＿＿。", "en": "I won't take a day off tomorrow.", "choices": ["やすみました", "やすみません", "やすみませんでした"], "answer": 1, "explain": "Future negative = ません." },
+        { "type": "input", "prompt": "Past negative of おきます: ＿＿", "en": "did not get up", "answer": "おきませんでした", "explain": "ます → ませんでした." },
+        { "type": "input", "prompt": "けさ しちじに おき＿＿。", "en": "I got up at seven this morning.", "answer": "ました", "explain": "けさ is past, so use ました." }
+      ]
+    },
+    {
+      "id": "L04-G3",
+      "pattern": "time に V",
+      "meaning": "do V at (a specific time)",
+      "explanation": "Put に after a time that has a number in it, such as ろくじに (at 6:00); に after days of the week is optional (にちようび[に]). Do NOT use に with relative time words like いま, きょう, あした, きのう, けさ, まいにち, まいばん. A common mistake is ×あしたに.",
+      "examples": [
+        { "jp": "毎朝 6時に 起きます。", "kana": "まいあさ ろくじに おきます。", "en": "I get up at six every morning." },
+        { "jp": "日曜日に 勉強します。", "kana": "にちようびに べんきょうします。", "en": "I study on Sunday." },
+        { "jp": "明日 働きます。", "kana": "あした はたらきます。", "en": "I'll work tomorrow. (no に after あした)" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは じゅうにじ＿＿ ねます。", "en": "I go to bed at twelve.", "choices": ["を", "に", "も"], "answer": 1, "explain": "A clock time takes に." },
+        { "type": "choice", "prompt": "＿＿ べんきょうします。", "en": "I'll study tomorrow.", "choices": ["あした", "あしたに", "あしたの"], "answer": 0, "explain": "あした does not take に." },
+        { "type": "choice", "prompt": "＿＿に おわります。", "en": "It finishes at five o'clock.", "choices": ["きのう", "まいばん", "ごじ"], "answer": 2, "explain": "Only the clock time can take に here." },
+        { "type": "choice", "prompt": "＿＿", "en": "I worked on Saturday.", "choices": ["どようびを はたらきました。", "どようびに はたらきました。", "どようびで はたらきました。"], "answer": 1, "explain": "Days of the week can take に." },
+        { "type": "input", "prompt": "ひるやすみは いちじ＿＿ おわります。", "en": "The lunch break ends at one.", "answer": "に", "explain": "Clock time + に." },
+        { "type": "input", "prompt": "まいばん じゅういちじ＿＿ ねます。", "en": "I go to bed at eleven every night.", "answer": "に", "explain": "Clock time + に; まいばん itself takes no particle." }
+      ]
+    },
+    {
+      "id": "L04-G4",
+      "pattern": "～から ～まで",
+      "meaning": "from ~ to/until ~",
+      "explanation": "から marks a starting point and まで an end point, in time (and later, in space). You can use them together or alone, and you can put です right after them: ぎんこうは くじから さんじまでです. Don't put に before から or まで (×くじにから).",
+      "examples": [
+        { "jp": "銀行は 9時から 3時までです。", "kana": "ぎんこうは くじから さんじまでです。", "en": "The bank is open from nine to three." },
+        { "jp": "わたしは 月曜日から 金曜日まで 働きます。", "kana": "わたしは げつようびから きんようびまで はたらきます。", "en": "I work from Monday to Friday." },
+        { "jp": "昼休みは 12時から 1時までです。", "kana": "ひるやすみは じゅうにじから いちじまでです。", "en": "Lunch break is from twelve to one." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "としょかんは くじ＿＿ ごじまでです。", "en": "The library is open from nine to five.", "choices": ["まで", "から", "に"], "answer": 1, "explain": "から marks the starting time." },
+        { "type": "choice", "prompt": "デパートは じゅうじから はちじ＿＿です。", "en": "The department store is open from ten to eight.", "choices": ["まで", "から", "と"], "answer": 0, "explain": "まで marks the end time." },
+        { "type": "choice", "prompt": "ゆうびんきょくは ＿＿から なんじまでですか。", "en": "From what time to what time is the post office open?", "choices": ["どこ", "いくら", "なんじ"], "answer": 2, "explain": "なんじ asks the time." },
+        { "type": "choice", "prompt": "しけんは ＿＿。", "en": "The exam starts at ten (is from ten).", "choices": ["じゅうじまでです", "じゅうじからです", "じゅうじにです"], "answer": 1, "explain": "から + です gives the start time." },
+        { "type": "input", "prompt": "かいぎは にじ＿＿ よじまでです。", "en": "The meeting is from two to four.", "answer": "から", "explain": "から = from." },
+        { "type": "input", "prompt": "げつようびから きんようび＿＿ べんきょうします。", "en": "I study from Monday to Friday.", "answer": "まで", "explain": "まで = until." }
+      ]
+    },
+    {
+      "id": "L04-G5",
+      "pattern": "N1 と N2",
+      "meaning": "N1 and N2",
+      "explanation": "と joins two (or more) nouns: どようびと にちようび (Saturday and Sunday). It lists everything, not just examples. と can only connect nouns; it cannot join verbs or whole sentences the way English \"and\" can.",
+      "examples": [
+        { "jp": "休みは 土曜日と 日曜日です。", "kana": "やすみは どようびと にちようびです。", "en": "My days off are Saturday and Sunday." },
+        { "jp": "試験は 明日と あさってです。", "kana": "しけんは あしたと あさってです。", "en": "The exams are tomorrow and the day after." },
+        { "jp": "銀行と 郵便局の 休みは 日曜日です。", "kana": "ぎんこうと ゆうびんきょくの やすみは にちようびです。", "en": "The bank and the post office are closed on Sundays." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "やすみは どようび＿＿ にちようびです。", "en": "The days off are Saturday and Sunday.", "choices": ["に", "と", "から"], "answer": 1, "explain": "と joins two nouns." },
+        { "type": "choice", "prompt": "しけんは げつようび＿＿ すいようびです。", "en": "The exams are on Monday and Wednesday.", "choices": ["と", "も", "の"], "answer": 0, "explain": "と = and (between nouns)." },
+        { "type": "choice", "prompt": "ぎんこう＿＿ ゆうびんきょくの やすみは にちようびです。", "en": "The bank and the post office are closed on Sunday.", "choices": ["の", "から", "と"], "answer": 2, "explain": "と links bank and post office." },
+        { "type": "choice", "prompt": "＿＿", "en": "I studied on Saturday and Sunday.", "choices": ["どようびと べんきょうしました。", "どようびと にちようびに べんきょうしました。", "どようびに と にちようびに べんきょうしました。"], "answer": 1, "explain": "Noun と noun, then に once at the end." },
+        { "type": "input", "prompt": "かいぎは あした＿＿ あさってです。", "en": "The meetings are tomorrow and the day after.", "answer": "と", "explain": "と joins the two days." },
+        { "type": "input", "prompt": "としょかんの やすみは げつようび＿＿ かようびです。", "en": "The library is closed on Monday and Tuesday.", "answer": "と", "explain": "と = and." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "時", "meaning": "time, hour", "on": ["ジ"], "kun": ["とき"], "words": [
+      { "word": "何時", "kana": "なんじ", "en": "what time" },
+      { "word": "時計", "kana": "とけい", "en": "watch, clock" }
+    ] },
+    { "char": "分", "meaning": "minute, part; understand", "on": ["フン", "ブン", "プン"], "kun": ["わける", "わかる"], "words": [
+      { "word": "五分", "kana": "ごふん", "en": "five minutes" },
+      { "word": "何分", "kana": "なんぷん", "en": "how many minutes" }
+    ] },
+    { "char": "午", "meaning": "noon", "on": ["ゴ"], "kun": [], "words": [
+      { "word": "午前", "kana": "ごぜん", "en": "a.m." },
+      { "word": "午後", "kana": "ごご", "en": "p.m." }
+    ] },
+    { "char": "前", "meaning": "before, front", "on": ["ゼン"], "kun": ["まえ"], "words": [
+      { "word": "午前", "kana": "ごぜん", "en": "a.m." },
+      { "word": "名前", "kana": "なまえ", "en": "name" }
+    ] },
+    { "char": "今", "meaning": "now", "on": ["コン", "キン"], "kun": ["いま"], "words": [
+      { "word": "今", "kana": "いま", "en": "now" },
+      { "word": "今晩", "kana": "こんばん", "en": "this evening" },
+      { "word": "今日", "kana": "きょう", "en": "today" }
+    ] },
+    { "char": "毎", "meaning": "every", "on": ["マイ"], "kun": [], "words": [
+      { "word": "毎日", "kana": "まいにち", "en": "every day" },
+      { "word": "毎朝", "kana": "まいあさ", "en": "every morning" },
+      { "word": "毎晩", "kana": "まいばん", "en": "every night" }
+    ] }
+  ]
+}

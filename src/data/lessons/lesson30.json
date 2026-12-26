@@ -1,0 +1,173 @@
+{
+  "lesson": 30,
+  "title": "Arrangements and Preparations",
+  "vocab": [
+    { "id": "L30-V001", "kana": "はります", "en": "stick, put up (a poster, stamp)", "pos": "verb1" },
+    { "id": "L30-V002", "kana": "かけます", "kanji": "掛けます", "en": "hang", "pos": "verb2", "note": "かべに えを かけます; another meaning of かけます" },
+    { "id": "L30-V003", "kana": "かざります", "kanji": "飾ります", "en": "display, decorate", "pos": "verb1" },
+    { "id": "L30-V004", "kana": "ならべます", "kanji": "並べます", "en": "line up, arrange", "pos": "verb2" },
+    { "id": "L30-V005", "kana": "うえます", "kanji": "植えます", "en": "plant", "pos": "verb2" },
+    { "id": "L30-V006", "kana": "もどします", "kanji": "戻します", "en": "return, put back", "pos": "verb1", "note": "もとの ところに もどします" },
+    { "id": "L30-V007", "kana": "まとめます", "en": "put together, sum up", "pos": "verb2" },
+    { "id": "L30-V008", "kana": "しまいます", "en": "put away", "pos": "verb1", "note": "ひきだしに しまいます" },
+    { "id": "L30-V009", "kana": "きめます", "kanji": "決めます", "en": "decide", "pos": "verb2" },
+    { "id": "L30-V010", "kana": "よしゅうします", "kanji": "予習します", "en": "prepare for a lesson", "pos": "verb3" },
+    { "id": "L30-V011", "kana": "ふくしゅうします", "kanji": "復習します", "en": "review a lesson", "pos": "verb3" },
+    { "id": "L30-V012", "kana": "そうだんします", "kanji": "相談します", "en": "consult, talk over", "pos": "verb3", "note": "ひとに／ひとと そうだんします" },
+    { "id": "L30-V013", "kana": "せいかつします", "kanji": "生活します", "en": "live, lead a life", "pos": "verb3" },
+    { "id": "L30-V014", "kana": "そのままに します", "en": "leave as it is", "pos": "expression" },
+    { "id": "L30-V015", "kana": "まるい", "kanji": "丸い", "en": "round", "pos": "i-adj" },
+    { "id": "L30-V016", "kana": "じゅぎょう", "kanji": "授業", "en": "class, lesson", "pos": "noun" },
+    { "id": "L30-V017", "kana": "こうぎ", "kanji": "講義", "en": "lecture", "pos": "noun" },
+    { "id": "L30-V018", "kana": "ミーティング", "en": "meeting", "pos": "noun" },
+    { "id": "L30-V019", "kana": "よてい", "kanji": "予定", "en": "plan, schedule", "pos": "noun" },
+    { "id": "L30-V020", "kana": "よていひょう", "kanji": "予定表", "en": "schedule (chart)", "pos": "noun" },
+    { "id": "L30-V021", "kana": "おしらせ", "kanji": "お知らせ", "en": "notice, announcement", "pos": "noun" },
+    { "id": "L30-V022", "kana": "カレンダー", "en": "calendar", "pos": "noun" },
+    { "id": "L30-V023", "kana": "ポスター", "en": "poster", "pos": "noun" },
+    { "id": "L30-V024", "kana": "ガイドブック", "en": "guidebook", "pos": "noun" },
+    { "id": "L30-V025", "kana": "ごみばこ", "kanji": "ごみ箱", "en": "rubbish bin", "pos": "noun" },
+    { "id": "L30-V026", "kana": "にんぎょう", "kanji": "人形", "en": "doll", "pos": "noun" },
+    { "id": "L30-V027", "kana": "かびん", "kanji": "花瓶", "en": "vase", "pos": "noun" },
+    { "id": "L30-V028", "kana": "かがみ", "kanji": "鏡", "en": "mirror", "pos": "noun" },
+    { "id": "L30-V029", "kana": "ひきだし", "kanji": "引き出し", "en": "drawer", "pos": "noun" },
+    { "id": "L30-V030", "kana": "げんかん", "kanji": "玄関", "en": "entrance hall, front door", "pos": "noun" },
+    { "id": "L30-V031", "kana": "ろうか", "kanji": "廊下", "en": "corridor", "pos": "noun" },
+    { "id": "L30-V032", "kana": "かべ", "kanji": "壁", "en": "wall", "pos": "noun" },
+    { "id": "L30-V033", "kana": "いけ", "kanji": "池", "en": "pond", "pos": "noun" },
+    { "id": "L30-V034", "kana": "もとの ところ", "kanji": "元の 所", "en": "original place", "pos": "noun" },
+    { "id": "L30-V035", "kana": "まわり", "kanji": "周り", "en": "around, surroundings", "pos": "noun" },
+    { "id": "L30-V036", "kana": "まんなか", "kanji": "真ん中", "en": "center, middle", "pos": "noun" },
+    { "id": "L30-V037", "kana": "すみ", "kanji": "隅", "en": "corner", "pos": "noun" },
+    { "id": "L30-V038", "kana": "リュック", "en": "backpack", "pos": "noun" },
+    { "id": "L30-V039", "kana": "かいちゅうでんとう", "kanji": "懐中電灯", "en": "flashlight, torch", "pos": "noun" },
+    { "id": "L30-V040", "kana": "ひじょうじ", "kanji": "非常時", "en": "emergency", "pos": "noun" },
+    { "id": "L30-V041", "cue": "～ います", "kana": "まだ", "en": "still", "pos": "adverb", "note": "new meaning with a positive verb: まだ います = is still here" },
+    { "id": "L30-V042", "kana": "～とか", "en": "～ and so on, such as ～", "pos": "particle" }
+  ],
+  "grammar": [
+    {
+      "id": "L30-G1",
+      "pattern": "N1 に N2 が V-て あります",
+      "meaning": "N2 has been V-ed (on purpose) and is in that state",
+      "explanation": "V-て あります describes a state that exists because someone did something for a purpose: かべに ちずが はって あります (a map has been put up on the wall). It uses transitive verbs, and the object normally takes が. You don't mention who did it. If the thing is already the topic, use は: パスポートは ひきだしに しまって あります. It can also mean preparations are complete: ホテルは もう よやくして あります.",
+      "examples": [
+        { "jp": "玄関に古い人形が飾ってあります。", "kana": "げんかんに ふるい にんぎょうが かざって あります。", "en": "There's an old doll on display in the entrance hall." },
+        { "jp": "カレンダーに今月の予定が書いてあります。", "kana": "カレンダーに こんげつの よていが かいて あります。", "en": "This month's plans are written on the calendar." },
+        { "jp": "飲み物はもう買ってあります。", "kana": "のみものは もう かって あります。", "en": "The drinks have already been bought." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "いけの まわりに きが ＿＿ あります。", "en": "Trees have been planted around the pond.", "choices": ["うえて", "うえ", "うえる"], "answer": 0, "explain": "Use the て-form of うえます + あります." },
+        { "type": "choice", "prompt": "ろうかに ポスター＿＿ はって あります。", "en": "There's a poster up in the corridor.", "choices": ["に", "で", "が"], "answer": 2, "explain": "The thing in the state takes が." },
+        { "type": "choice", "prompt": "かべ＿＿ まるい かがみが かけて あります。", "en": "A round mirror is hanging on the wall.", "choices": ["を", "に", "で"], "answer": 1, "explain": "The place where the thing now is takes に." },
+        { "type": "choice", "prompt": "かいぎの しりょうは もう コピーして ＿＿。", "en": "The meeting documents have already been copied.", "choices": ["あります", "います", "なります"], "answer": 0, "explain": "コピーします is transitive, and the preparation is complete: コピーして あります." },
+        { "type": "input", "prompt": "テーブルに おさらが ＿＿ あります。（ならべます）", "en": "Plates have been set out on the table.", "answer": "ならべて", "explain": "ならべます is Group II: ならべて." },
+        { "type": "input", "prompt": "はさみは ひきだしに ＿＿ あります。（しまいます）", "en": "The scissors are put away in the drawer.", "answer": "しまって", "explain": "しまいます is Group I: しまって." }
+      ]
+    },
+    {
+      "id": "L30-G2",
+      "pattern": "V-て あります と V-て います",
+      "meaning": "deliberate result (transitive) vs simple state (intransitive)",
+      "explanation": "Both describe a present state, but from different angles. まどが あいて います (intransitive verb + います) just tells you what you see: the window is open. まどが あけて あります (transitive verb + あります) implies someone opened it for a reason, such as to let in fresh air. So check the verb first: あいて, しまって, ついて, きえて go with います; あけて, しめて, つけて, けして go with あります.",
+      "examples": [
+        { "jp": "ドアが開いています。だれかいるんですか。", "kana": "ドアが あいて います。だれか いるんですか。", "en": "The door is open. Is somebody there?" },
+        { "jp": "暑いですから、窓が開けてあります。", "kana": "あついですから、まどが あけて あります。", "en": "The window has been left open because it's hot." },
+        { "jp": "花瓶が割れています。", "kana": "かびんが われて います。", "en": "The vase is broken." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "おきゃくさんが きますから、でんきが つけて ＿＿。", "en": "The light has been put on because a guest is coming.", "choices": ["います", "あります", "します"], "answer": 1, "explain": "つけます is transitive, so the state is つけて あります." },
+        { "type": "choice", "prompt": "あ、でんきが ついて ＿＿よ。けしましょう。", "en": "Oh, the light is on. Let's turn it off.", "choices": ["います", "あります", "おきます"], "answer": 0, "explain": "つきます is intransitive, so ついて います." },
+        { "type": "choice", "prompt": "この いすは ＿＿ いますから、すわらないで ください。", "en": "This chair is broken, so please don't sit on it.", "choices": ["こわして", "こわれ", "こわれて"], "answer": 2, "explain": "An unplanned state uses the intransitive こわれて います." },
+        { "type": "choice", "prompt": "さむいですから、まどが ＿＿ あります。", "en": "The windows have been closed because it's cold.", "choices": ["しまって", "しめて", "しめ"], "answer": 1, "explain": "あります needs the transitive verb しめます." },
+        { "type": "input", "prompt": "れいぞうこに ビールが いれて ＿＿。", "en": "Beer has been put in the fridge.", "answer": "あります", "accepted": ["ある"], "explain": "いれます is transitive: いれて あります." },
+        { "type": "input", "prompt": "みちに さいふが おちて ＿＿。", "en": "There's a wallet lying on the road.", "answer": "います", "accepted": ["いる"], "explain": "おちます is intransitive: おちて います." }
+      ]
+    },
+    {
+      "id": "L30-G3",
+      "pattern": "V-て おきます（preparation）",
+      "meaning": "do V in advance, ready for later",
+      "explanation": "V-て おきます means doing something now so that things will be ready later: パーティーの まえに、のみものを かって おきます. It often appears with まえに or までに. Compare the two sides of a preparation: かって おきます focuses on the action you take, while かって あります describes the finished state. In casual speech ～て おきます is shortened to ～ときます.",
+      "examples": [
+        { "jp": "授業の前に、新しい言葉を調べておきます。", "kana": "じゅぎょうの まえに、あたらしい ことばを しらべて おきます。", "en": "I look up the new words before class." },
+        { "jp": "旅行の前に、ガイドブックを読んでおきました。", "kana": "りょこうの まえに、ガイドブックを よんで おきました。", "en": "I read the guidebook before the trip." },
+        { "jp": "ミーティングまでに意見をまとめておいてください。", "kana": "ミーティングまでに いけんを まとめて おいて ください。", "en": "Please put your ideas together by the meeting." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "りょこうの まえに、ホテルを よやくして ＿＿。", "en": "I'll book a hotel before the trip.", "choices": ["あります", "おきます", "います"], "answer": 1, "explain": "Doing something in advance is V-て おきます." },
+        { "type": "choice", "prompt": "ともだちが きますから、へやを ＿＿ おきます。", "en": "A friend is coming, so I'll clean the room beforehand.", "choices": ["そうじし", "そうじする", "そうじして"], "answer": 2, "explain": "おきます follows the て-form." },
+        { "type": "choice", "prompt": "かいぎの まえに、なにを して ＿＿ いいですか。", "en": "What should I do before the meeting?", "choices": ["おいたら", "おくら", "おきたら"], "answer": 0, "explain": "おきます is Group I here: おいた + ら." },
+        { "type": "choice", "prompt": "ひじょうじの まえに、かいちゅうでんとうを ＿＿。", "en": "Let's buy a flashlight ahead of an emergency.", "choices": ["かって いましょう", "かって おきましょう", "かって ありましょう"], "answer": 1, "explain": "It's a preparation for the future, so かって おきましょう." },
+        { "type": "input", "prompt": "あしたの じゅぎょうを ＿＿ おきます。（よしゅうします）", "en": "I'll prepare for tomorrow's class.", "answer": "よしゅうして", "explain": "します → して." },
+        { "type": "input", "prompt": "ばしょと じかんを ＿＿ おいて ください。（きめます）", "en": "Please decide on the place and time beforehand.", "answer": "きめて", "explain": "きめます is Group II: きめて." }
+      ]
+    },
+    {
+      "id": "L30-G4",
+      "pattern": "V-て おきます（leave as is / put back）",
+      "meaning": "leave something as it is; do V afterwards so it's ready for next time",
+      "explanation": "V-て おきます can also mean keeping a state unchanged: まどを あけて おいて ください (please leave the window open). そのままに して おいて ください means \"please leave it as it is\". It is also used for putting things right after use: つかったら、もとの ところに もどして おいて ください. The shared idea is that you do it with a later moment in mind.",
+      "examples": [
+        { "jp": "まだ使っていますから、そのままにしておいてください。", "kana": "まだ つかって いますから、そのままに して おいて ください。", "en": "I'm still using it, so please leave it as it is." },
+        { "jp": "はさみを使ったら、引き出しに戻しておいてください。", "kana": "はさみを つかったら、ひきだしに もどして おいて ください。", "en": "When you've used the scissors, please put them back in the drawer." },
+        { "jp": "暑いですから、エアコンをつけておきましょう。", "kana": "あついですから、エアコンを つけて おきましょう。", "en": "It's hot, so let's leave the air conditioner on." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "いすを かたづけましょうか。いいえ、そのままに ＿＿ おいて ください。", "en": "Shall I put the chairs away? — No, please leave them as they are.", "choices": ["なって", "あって", "して"], "answer": 2, "explain": "The set phrase is そのままに して おきます." },
+        { "type": "choice", "prompt": "まどを しめましょうか。いいえ、＿＿ おいて ください。", "en": "Shall I close the window? — No, please leave it open.", "choices": ["あけて", "あいて", "しまって"], "answer": 0, "explain": "おきます goes with the transitive verb あけます." },
+        { "type": "choice", "prompt": "じしょを つかったら、もとの ところに ＿＿ ください。", "en": "When you've used the dictionary, please put it back where it was.", "choices": ["もどって おいて", "もどして おいて", "もどし おいて"], "answer": 1, "explain": "もどします (put back) is transitive: もどして おいて." },
+        { "type": "choice", "prompt": "パーティーが ＿＿、コップを あらって おいて ください。", "en": "When the party's over, please wash the glasses.", "choices": ["おわったら", "おわるまえに", "おわりながら"], "answer": 0, "explain": "The washing comes after the party, so use ～たら." },
+        { "type": "input", "prompt": "あとで みますから、テレビを つけて ＿＿ ください。（おきます）", "en": "I'll watch it later, so please leave the TV on.", "answer": "おいて", "explain": "The て-form of おきます (Group I) is おいて." },
+        { "type": "input", "prompt": "ごみは ごみばこに ＿＿ おいて ください。（すてます）", "en": "Please throw the rubbish in the bin.", "answer": "すてて", "explain": "すてます is Group II: すてて." }
+      ]
+    },
+    {
+      "id": "L30-G5",
+      "pattern": "まだ V-て います",
+      "meaning": "still V-ing; still in the state of V",
+      "explanation": "まだ with a positive V-て います means an action or state is continuing: まだ あめが ふって います (it's still raining). It works for actions in progress and for states such as あいて います. The opposite idea is もう + negative: もう ふって いません (it's not raining any more). Don't confuse this with まだです, which means \"not yet\".",
+      "examples": [
+        { "jp": "田中さんはまだ会議室で話しています。", "kana": "たなかさんは まだ かいぎしつで はなして います。", "en": "Mr./Ms. Tanaka is still talking in the meeting room." },
+        { "jp": "あの店はまだ開いていますか。", "kana": "あの みせは まだ あいて いますか。", "en": "Is that shop still open?" },
+        { "jp": "まだ旅行の予定を考えています。", "kana": "まだ りょこうの よていを かんがえて います。", "en": "I'm still thinking about my travel plans." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "かさが いりますよ。＿＿ あめが ふって いますから。", "en": "You'll need an umbrella, because it's still raining.", "choices": ["もう", "まだ", "あとで"], "answer": 1, "explain": "The rain is continuing, so use まだ." },
+        { "type": "choice", "prompt": "こどもは まだ ＿＿。しずかに して ください。", "en": "The child is still sleeping. Please be quiet.", "choices": ["ねて います", "ねて おきます", "ねて あります"], "answer": 0, "explain": "A continuing state is まだ V-て います." },
+        { "type": "choice", "prompt": "この しりょうを かたづけても いいですか。いいえ、まだ ＿＿。", "en": "May I put these documents away? — No, I'm still using them.", "choices": ["つかいました", "つかって ありません", "つかって います"], "answer": 2, "explain": "The use is still going on: まだ つかって います." },
+        { "type": "choice", "prompt": "リーさんは まだ じむしょに いますか。いいえ、＿＿ いません。", "en": "Is Lee still in the office? — No, not any more.", "choices": ["まだ", "もう", "また"], "answer": 1, "explain": "\"Not any more\" is もう + negative." },
+        { "type": "input", "prompt": "レポートは できましたか。いいえ、まだ ＿＿ います。（かきます）", "en": "Is the report finished? — No, I'm still writing it.", "answer": "かいて", "explain": "かきます → かいて." },
+        { "type": "input", "prompt": "かいぎの よていは きまりましたか。いいえ、まだ ＿＿ います。（そうだんします）", "en": "Has the meeting schedule been decided? — No, we're still discussing it.", "answer": "そうだんして", "explain": "します → して: そうだんして います." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "飾", "meaning": "decorate", "on": ["ショク"], "kun": ["かざる"], "words": [
+      { "word": "飾る", "kana": "かざる", "en": "to display, to decorate" },
+      { "word": "飾り", "kana": "かざり", "en": "decoration" }
+    ] },
+    { "char": "並", "meaning": "line up", "on": ["ヘイ"], "kun": ["ならべる", "ならぶ", "なみ"], "words": [
+      { "word": "並べる", "kana": "ならべる", "en": "to line up, to arrange" },
+      { "word": "並ぶ", "kana": "ならぶ", "en": "to stand in line" }
+    ] },
+    { "char": "植", "meaning": "plant", "on": ["ショク"], "kun": ["うえる"], "words": [
+      { "word": "植える", "kana": "うえる", "en": "to plant" },
+      { "word": "植物", "kana": "しょくぶつ", "en": "plant, vegetation" }
+    ] },
+    { "char": "戻", "meaning": "return, go back", "on": ["レイ"], "kun": ["もどす", "もどる"], "words": [
+      { "word": "戻す", "kana": "もどす", "en": "to put back" },
+      { "word": "戻る", "kana": "もどる", "en": "to go back" }
+    ] },
+    { "char": "決", "meaning": "decide", "on": ["ケツ"], "kun": ["きめる", "きまる"], "words": [
+      { "word": "決める", "kana": "きめる", "en": "to decide" },
+      { "word": "決まる", "kana": "きまる", "en": "to be decided" },
+      { "word": "解決", "kana": "かいけつ", "en": "solution" }
+    ] },
+    { "char": "予", "meaning": "beforehand", "on": ["ヨ"], "kun": [], "words": [
+      { "word": "予定", "kana": "よてい", "en": "plan, schedule" },
+      { "word": "予習", "kana": "よしゅう", "en": "preparing for a lesson" },
+      { "word": "予約", "kana": "よやく", "en": "reservation" }
+    ] }
+  ]
+}

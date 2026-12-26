@@ -1,0 +1,176 @@
+{
+  "lesson": 3,
+  "title": "Places and prices",
+  "vocab": [
+    { "id": "L03-V001", "kana": "ここ", "en": "here (near me)", "pos": "pronoun" },
+    { "id": "L03-V002", "kana": "そこ", "en": "there (near you)", "pos": "pronoun" },
+    { "id": "L03-V003", "kana": "あそこ", "en": "over there", "pos": "pronoun" },
+    { "id": "L03-V004", "kana": "どこ", "en": "where", "pos": "pronoun" },
+    { "id": "L03-V005", "kana": "こちら", "en": "this way, here (polite)", "pos": "pronoun" },
+    { "id": "L03-V006", "kana": "そちら", "en": "that way, there (polite)", "pos": "pronoun" },
+    { "id": "L03-V007", "kana": "あちら", "en": "that way over there (polite)", "pos": "pronoun" },
+    { "id": "L03-V008", "kana": "どちら", "en": "which way, where (polite)", "pos": "pronoun" },
+    { "id": "L03-V009", "kana": "きょうしつ", "kanji": "教室", "en": "classroom", "pos": "noun" },
+    { "id": "L03-V010", "kana": "しょくどう", "kanji": "食堂", "en": "cafeteria, dining hall", "pos": "noun" },
+    { "id": "L03-V011", "kana": "じむしょ", "kanji": "事務所", "en": "office", "pos": "noun" },
+    { "id": "L03-V012", "kana": "かいぎしつ", "kanji": "会議室", "en": "meeting room", "pos": "noun" },
+    { "id": "L03-V013", "kana": "うけつけ", "kanji": "受付", "en": "reception desk", "pos": "noun" },
+    { "id": "L03-V014", "kana": "ロビー", "en": "lobby", "pos": "noun" },
+    { "id": "L03-V015", "kana": "へや", "kanji": "部屋", "en": "room", "pos": "noun" },
+    { "id": "L03-V016", "kana": "トイレ", "en": "toilet, restroom", "pos": "noun" },
+    { "id": "L03-V017", "kana": "おてあらい", "kanji": "お手洗い", "en": "restroom (polite)", "pos": "noun" },
+    { "id": "L03-V018", "kana": "かいだん", "kanji": "階段", "en": "stairs", "pos": "noun" },
+    { "id": "L03-V019", "kana": "エレベーター", "en": "elevator", "pos": "noun" },
+    { "id": "L03-V020", "kana": "エスカレーター", "en": "escalator", "pos": "noun" },
+    { "id": "L03-V021", "kana": "じどうはんばいき", "kanji": "自動販売機", "en": "vending machine", "pos": "noun" },
+    { "id": "L03-V022", "kana": "でんわ", "kanji": "電話", "en": "telephone", "pos": "noun" },
+    { "id": "L03-V023", "kana": "おくに", "kanji": "お国", "en": "(your) country", "pos": "noun" },
+    { "id": "L03-V024", "kana": "かいしゃ", "kanji": "会社", "en": "company", "pos": "noun" },
+    { "id": "L03-V025", "kana": "うち", "en": "house, home", "pos": "noun" },
+    { "id": "L03-V026", "kana": "くつ", "kanji": "靴", "en": "shoes", "pos": "noun" },
+    { "id": "L03-V027", "kana": "ネクタイ", "en": "necktie", "pos": "noun" },
+    { "id": "L03-V028", "kana": "ワイン", "en": "wine", "pos": "noun" },
+    { "id": "L03-V029", "kana": "うりば", "kanji": "売り場", "en": "sales floor, department (in a store)", "pos": "noun" },
+    { "id": "L03-V030", "kana": "ちか", "kanji": "地下", "en": "basement", "pos": "noun" },
+    { "id": "L03-V031", "kana": "～かい", "kanji": "～階", "en": "-th floor", "pos": "counter", "note": "3階 is usually さんがい." },
+    { "id": "L03-V032", "kana": "なんがい", "kanji": "何階", "en": "what floor", "pos": "noun" },
+    { "id": "L03-V033", "kana": "～えん", "kanji": "～円", "en": "-yen", "pos": "counter" },
+    { "id": "L03-V034", "kana": "いくら", "en": "how much", "pos": "noun" },
+    { "id": "L03-V035", "kana": "ひゃく", "kanji": "百", "en": "hundred", "pos": "noun", "note": "300 さんびゃく, 600 ろっぴゃく, 800 はっぴゃく" },
+    { "id": "L03-V036", "kana": "せん", "kanji": "千", "en": "thousand", "pos": "noun", "note": "3000 さんぜん, 8000 はっせん" },
+    { "id": "L03-V037", "kana": "まん", "kanji": "万", "en": "ten thousand", "pos": "noun", "note": "10,000 = いちまん" },
+    { "id": "L03-V038", "kana": "すみません", "en": "Excuse me", "pos": "expression" },
+    { "id": "L03-V039", "kana": "～で ございます", "en": "polite form of です", "pos": "expression" },
+    { "id": "L03-V040", "kana": "～を みせて ください", "kanji": "～を見せてください", "en": "Please show me ~", "pos": "expression" },
+    { "id": "L03-V041", "kana": "～を ください", "en": "Please give me ~ / I'll take ~", "pos": "expression" },
+    { "id": "L03-V042", "kana": "じゃ", "en": "well then", "pos": "conjunction" },
+    { "id": "L03-V043", "kana": "イタリア", "en": "Italy", "pos": "noun" },
+    { "id": "L03-V044", "kana": "スイス", "en": "Switzerland", "pos": "noun" },
+    { "id": "L03-V045", "kana": "フランス", "en": "France", "pos": "noun" }
+  ],
+  "grammar": [
+    {
+      "id": "L03-G1",
+      "pattern": "ここ／そこ／あそこ／こちら／そちら／あちら",
+      "meaning": "here / there (near you) / over there — plain and polite",
+      "explanation": "ここ, そこ and あそこ point to places, following the same near-me / near-you / far-from-both rule as これ, それ, あれ. こちら, そちら and あちら mean \"this way / that way\" and are also used as polite versions of ここ, そこ, あそこ, for example by shop staff. Don't mix up places (ここ) with things (これ).",
+      "examples": [
+        { "jp": "ここは 教室です。", "kana": "ここは きょうしつです。", "en": "This is the classroom." },
+        { "jp": "あそこは 食堂です。", "kana": "あそこは しょくどうです。", "en": "Over there is the cafeteria." },
+        { "jp": "こちらは 受付で ございます。", "kana": "こちらは うけつけで ございます。", "en": "This is the reception desk. (very polite)" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "(the place where I am) ＿＿は じむしょです。", "en": "This is the office.", "choices": ["ここ", "そこ", "あそこ"], "answer": 0, "explain": "ここ is the place where the speaker is." },
+        { "type": "choice", "prompt": "(far from both of us) ＿＿は しょくどうです。", "en": "Over there is the cafeteria.", "choices": ["そこ", "あそこ", "ここ"], "answer": 1, "explain": "あそこ is far from both people." },
+        { "type": "choice", "prompt": "＿＿は かいぎしつで ございます。", "en": "This is the meeting room. (polite)", "choices": ["これ", "この", "こちら"], "answer": 2, "explain": "こちら is the polite word for this place." },
+        { "type": "choice", "prompt": "トイレは どこですか。(near the listener) ＿＿です。", "en": "Where is the toilet? — It's there (near you).", "choices": ["そこ", "それ", "その"], "answer": 0, "explain": "Places use そこ, not それ." },
+        { "type": "input", "prompt": "(near the listener) ＿＿は うけつけです。", "en": "That (place near you) is the reception desk.", "answer": "そこ", "accepted": ["そちら"], "explain": "そこ (or polite そちら) is a place near the listener." },
+        { "type": "input", "prompt": "(far from both, polite) エレベーターは ＿＿です。", "en": "The elevator is over there. (polite)", "answer": "あちら", "explain": "あちら is the polite way to say over there." }
+      ]
+    },
+    {
+      "id": "L03-G2",
+      "pattern": "N は place です",
+      "meaning": "N is (located) at place.",
+      "explanation": "You can use です to say where a thing or person is: トイレは あそこです (The toilet is over there). The place word simply goes before です; no extra particle is needed. The same pattern works for people (たなかさんは かいぎしつです) and for floors (～かいです).",
+      "examples": [
+        { "jp": "トイレは あそこです。", "kana": "トイレは あそこです。", "en": "The toilet is over there." },
+        { "jp": "田中さんは 会議室です。", "kana": "たなかさんは かいぎしつです。", "en": "Mr. Tanaka is in the meeting room." },
+        { "jp": "電話は 2階です。", "kana": "でんわは にかいです。", "en": "The telephone is on the 2nd floor." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "しょくどう＿＿ ちかです。", "en": "The cafeteria is in the basement.", "choices": ["は", "の", "か"], "answer": 0, "explain": "は marks the thing whose location you state." },
+        { "type": "choice", "prompt": "やまださんは ＿＿です。", "en": "Mr. Yamada is in the office.", "choices": ["じむしょの", "じむしょ", "じむしょも"], "answer": 1, "explain": "The place goes directly before です." },
+        { "type": "choice", "prompt": "＿＿", "en": "The elevator is over there.", "choices": ["あそこは エレベーターですか。", "エレベーターの あそこです。", "エレベーターは あそこです。"], "answer": 2, "explain": "Thing は place です." },
+        { "type": "choice", "prompt": "マリアさんは どこですか。＿＿。", "en": "Where is Maria? — She's in the classroom.", "choices": ["きょうしつです", "きょうしつは です", "きょうしつの です"], "answer": 0, "explain": "Just place + です." },
+        { "type": "input", "prompt": "じむしょ＿＿ にかいです。", "en": "The office is on the 2nd floor.", "answer": "は", "explain": "は marks the topic, the office." },
+        { "type": "input", "prompt": "うけつけは ＿＿ですか。あそこです。", "en": "Where is the reception desk? — Over there.", "answer": "どこ", "accepted": ["どちら"], "explain": "どこ asks \"where\"." }
+      ]
+    },
+    {
+      "id": "L03-G3",
+      "pattern": "どこ／どちら",
+      "meaning": "where / where, which way (polite)",
+      "explanation": "どこ asks \"where\" and どちら is its polite form. どちら is also used in fixed polite questions: おくには どちらですか (Which country are you from?) and かいしゃは どちらですか (Which company do you work for?). The answer to the company question is the company name, not a direction.",
+      "examples": [
+        { "jp": "トイレは どこですか。あそこです。", "kana": "トイレは どこですか。あそこです。", "en": "Where is the toilet? — Over there." },
+        { "jp": "お国は どちらですか。タイです。", "kana": "おくには どちらですか。タイです。", "en": "Where are you from? — Thailand." },
+        { "jp": "会社は どちらですか。みらい銀行です。", "kana": "かいしゃは どちらですか。みらいぎんこうです。", "en": "Which company do you work for? — Mirai Bank." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ロビーは ＿＿ですか。あそこです。", "en": "Where is the lobby? — Over there.", "choices": ["なん", "どこ", "だれ"], "answer": 1, "explain": "どこ asks for a place." },
+        { "type": "choice", "prompt": "おくには ＿＿ですか。", "en": "Which country are you from? (polite)", "choices": ["どちら", "どれ", "どの"], "answer": 0, "explain": "おくには どちらですか is the polite set phrase." },
+        { "type": "choice", "prompt": "かいしゃは どちらですか。＿＿。", "en": "Which company do you work for? — Mirai Bank.", "choices": ["あちらです", "にほんです", "みらいぎんこうです"], "answer": 2, "explain": "Answer with the company name." },
+        { "type": "choice", "prompt": "エスカレーターは どこですか。＿＿。", "en": "Where is the escalator? — It's that way.", "choices": ["あちらです", "どちらです", "エスカレーターです"], "answer": 0, "explain": "あちら points to a direction over there." },
+        { "type": "input", "prompt": "しょくどうは ＿＿ですか。ちかです。", "en": "Where is the cafeteria? — In the basement.", "answer": "どこ", "accepted": ["どちら"], "explain": "どこ (polite どちら) asks where." },
+        { "type": "input", "prompt": "おくには ＿＿ですか。ブラジルです。", "en": "Where are you from? — Brazil.", "answer": "どちら", "accepted": ["どこ"], "explain": "どちら is the polite question word here." }
+      ]
+    },
+    {
+      "id": "L03-G4",
+      "pattern": "N1 の N2 (country / maker)",
+      "meaning": "N2 made in / made by N1",
+      "explanation": "の can show where something was made or which company made it: にほんの くるま (a Japanese car). To ask \"made where / by which company?\" use どこの. Be careful not to confuse どこの (where from) with だれの (whose).",
+      "examples": [
+        { "jp": "これは 日本の 車です。", "kana": "これは にほんの くるまです。", "en": "This is a Japanese car." },
+        { "jp": "それは どこの ワインですか。フランスの ワインです。", "kana": "それは どこの ワインですか。フランスの ワインです。", "en": "Where is that wine from? — It's French wine." },
+        { "jp": "この 時計は スイスの 時計です。", "kana": "この とけいは スイスの とけいです。", "en": "This watch is a Swiss watch." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "これは イタリア＿＿ くつです。", "en": "These are Italian shoes.", "choices": ["は", "の", "も"], "answer": 1, "explain": "Country + の + product." },
+        { "type": "choice", "prompt": "それは ＿＿ ワインですか。フランスの ワインです。", "en": "Where is that wine from? — It's French wine.", "choices": ["どこの", "だれの", "なんの"], "answer": 0, "explain": "どこの asks where something is from." },
+        { "type": "choice", "prompt": "この とけいは ＿＿です。", "en": "This watch is Swiss-made.", "choices": ["スイスは", "スイスも", "スイスの"], "answer": 2, "explain": "スイスの (とけい) = Swiss (watch)." },
+        { "type": "choice", "prompt": "この カメラは どこのですか。＿＿。", "en": "Where is this camera from? — It's from Japan.", "choices": ["わたしのです", "にほんのです", "カメラのです"], "answer": 1, "explain": "どこの asks the origin, not the owner." },
+        { "type": "input", "prompt": "これは ＿＿の ネクタイですか。イタリアの ネクタイです。", "en": "Where is this tie from? — It's an Italian tie.", "answer": "どこ", "explain": "どこの = from where." },
+        { "type": "input", "prompt": "それは にほん＿＿ カメラです。", "en": "That is a Japanese camera.", "answer": "の", "explain": "Country + の + product." }
+      ]
+    },
+    {
+      "id": "L03-G5",
+      "pattern": "～は いくらですか",
+      "meaning": "How much is ~?",
+      "explanation": "いくら asks a price; answer with the number + えん (yen). Learn the sound changes: さんびゃく (300), ろっぴゃく (600), はっぴゃく (800), さんぜん (3,000), はっせん (8,000). 100 is just ひゃく and 1,000 is just せん, but 10,000 is いちまん, never ×まん alone.",
+      "examples": [
+        { "jp": "この ネクタイは いくらですか。1,000円です。", "kana": "この ネクタイは いくらですか。せんえんです。", "en": "How much is this tie? — It's 1,000 yen." },
+        { "jp": "その 靴は いくらですか。8,000円です。", "kana": "その くつは いくらですか。はっせんえんです。", "en": "How much are those shoes? — 8,000 yen." },
+        { "jp": "この ワインは 2,500円です。", "kana": "この ワインは にせんごひゃくえんです。", "en": "This wine is 2,500 yen." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "この かさは ＿＿ですか。ろっぴゃくえんです。", "en": "How much is this umbrella? — 600 yen.", "choices": ["いくら", "どこ", "なん"], "answer": 0, "explain": "いくら asks a price." },
+        { "type": "choice", "prompt": "¥300 = ＿＿", "en": "300 yen", "choices": ["さんひゃくえん", "さんびゃくえん", "さんぴゃくえん"], "answer": 1, "explain": "300 is さんびゃく." },
+        { "type": "choice", "prompt": "¥600 = ＿＿", "en": "600 yen", "choices": ["ろくひゃくえん", "ろくぴゃくえん", "ろっぴゃくえん"], "answer": 2, "explain": "600 is ろっぴゃく." },
+        { "type": "choice", "prompt": "¥10,000 = ＿＿", "en": "10,000 yen", "choices": ["せんえん", "まんえん", "いちまんえん"], "answer": 2, "explain": "10,000 needs いち: いちまん." },
+        { "type": "input", "prompt": "この ほんは ＿＿です。(¥1,000)", "en": "This book is 1,000 yen.", "answer": "せんえん", "explain": "1,000 is just せん." },
+        { "type": "input", "prompt": "この くつは ＿＿えんです。(¥8,000)", "en": "These shoes are 8,000 yen.", "answer": "はっせん", "explain": "8,000 is はっせん." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "円", "meaning": "yen, circle", "on": ["エン"], "kun": ["まるい"], "words": [
+      { "word": "円", "kana": "えん", "en": "yen" },
+      { "word": "百円", "kana": "ひゃくえん", "en": "100 yen" },
+      { "word": "千円", "kana": "せんえん", "en": "1,000 yen" }
+    ] },
+    { "char": "百", "meaning": "hundred", "on": ["ヒャク"], "kun": [], "words": [
+      { "word": "百", "kana": "ひゃく", "en": "hundred" },
+      { "word": "三百", "kana": "さんびゃく", "en": "three hundred" }
+    ] },
+    { "char": "千", "meaning": "thousand", "on": ["セン"], "kun": ["ち"], "words": [
+      { "word": "千", "kana": "せん", "en": "thousand" },
+      { "word": "三千", "kana": "さんぜん", "en": "three thousand" }
+    ] },
+    { "char": "万", "meaning": "ten thousand", "on": ["マン", "バン"], "kun": [], "words": [
+      { "word": "一万円", "kana": "いちまんえん", "en": "10,000 yen" },
+      { "word": "万", "kana": "まん", "en": "ten thousand" }
+    ] },
+    { "char": "国", "meaning": "country", "on": ["コク"], "kun": ["くに"], "words": [
+      { "word": "お国", "kana": "おくに", "en": "(your) country" },
+      { "word": "中国", "kana": "ちゅうごく", "en": "China" },
+      { "word": "韓国", "kana": "かんこく", "en": "South Korea" }
+    ] },
+    { "char": "会", "meaning": "meet, meeting", "on": ["カイ"], "kun": ["あう"], "words": [
+      { "word": "会社", "kana": "かいしゃ", "en": "company" },
+      { "word": "会議室", "kana": "かいぎしつ", "en": "meeting room" }
+    ] }
+  ]
+}

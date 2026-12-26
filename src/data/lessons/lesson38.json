@@ -1,0 +1,171 @@
+{
+  "lesson": 38,
+  "title": "Turning Actions into Nouns",
+  "vocab": [
+    { "id": "L38-V001", "kana": "そだてます", "kanji": "育てます", "en": "raise, bring up, grow", "pos": "verb2", "note": "こどもを そだてます" },
+    { "id": "L38-V002", "kana": "そだちます", "kanji": "育ちます", "en": "grow up", "pos": "verb1", "note": "intransitive" },
+    { "id": "L38-V003", "kana": "にゅういんします", "kanji": "入院します", "en": "enter the hospital", "pos": "verb3" },
+    { "id": "L38-V004", "kana": "たいいんします", "kanji": "退院します", "en": "leave the hospital", "pos": "verb3" },
+    { "id": "L38-V005", "kana": "にます", "kanji": "似ます", "en": "resemble", "pos": "verb2", "note": "usually ははに にて います" },
+    { "id": "L38-V006", "cue": "はんこを ～", "kana": "おします", "kanji": "押します", "en": "stamp (a seal)", "pos": "verb1", "note": "new meaning: はんこを おします (earlier: push)" },
+    { "id": "L38-V007", "kana": "かぎを かけます", "en": "lock", "pos": "verb2", "note": "new use of かけます" },
+    { "id": "L38-V008", "kana": "うそを つきます", "en": "tell a lie", "pos": "verb1" },
+    { "id": "L38-V009", "kana": "でんげんを いれます", "kanji": "電源を 入れます", "en": "turn on the power", "pos": "verb2" },
+    { "id": "L38-V010", "kana": "でんげんを きります", "kanji": "電源を 切ります", "en": "turn off the power", "pos": "verb1" },
+    { "id": "L38-V011", "kana": "せわを します", "kanji": "世話を します", "en": "look after", "pos": "verb3", "note": "いぬの せわを します" },
+    { "id": "L38-V012", "kana": "きもちが いい", "kanji": "気持ちが いい", "en": "pleasant, feel good", "pos": "expression" },
+    { "id": "L38-V013", "kana": "きもちが わるい", "kanji": "気持ちが 悪い", "en": "unpleasant, feel sick", "pos": "expression" },
+    { "id": "L38-V014", "kana": "おとなしい", "en": "quiet, gentle (by nature)", "pos": "i-adj" },
+    { "id": "L38-V015", "kana": "かわいがります", "en": "treat with affection, dote on", "pos": "verb1" },
+    { "id": "L38-V016", "kana": "たいくつ", "kanji": "退屈", "en": "boring, bored", "pos": "na-adj" },
+    { "id": "L38-V017", "kana": "おおきな ～", "kanji": "大きな ～", "en": "big -", "pos": "other", "note": "only before a noun" },
+    { "id": "L38-V018", "kana": "ちいさな ～", "kanji": "小さな ～", "en": "small -", "pos": "other", "note": "only before a noun" },
+    { "id": "L38-V019", "kana": "あかちゃん", "kanji": "赤ちゃん", "en": "baby", "pos": "noun" },
+    { "id": "L38-V020", "kana": "ふたご", "kanji": "双子", "en": "twins", "pos": "noun" },
+    { "id": "L38-V021", "kana": "しまい", "kanji": "姉妹", "en": "sisters", "pos": "noun" },
+    { "id": "L38-V022", "kana": "せいかく", "kanji": "性格", "en": "personality", "pos": "noun" },
+    { "id": "L38-V023", "kana": "しょうがっこう", "kanji": "小学校", "en": "elementary school", "pos": "noun" },
+    { "id": "L38-V024", "kana": "ちゅうがっこう", "kanji": "中学校", "en": "junior high school", "pos": "noun" },
+    { "id": "L38-V025", "kana": "えきまえ", "kanji": "駅前", "en": "area in front of the station", "pos": "noun" },
+    { "id": "L38-V026", "kana": "はたけ", "kanji": "畑", "en": "field (for crops)", "pos": "noun" },
+    { "id": "L38-V027", "kana": "かたほう", "kanji": "片方", "en": "one of a pair", "pos": "noun" },
+    { "id": "L38-V028", "kana": "おんど", "kanji": "温度", "en": "temperature (of things, rooms)", "pos": "noun" },
+    { "id": "L38-V029", "kana": "かたみち", "kanji": "片道", "en": "one way (trip)", "pos": "noun" },
+    { "id": "L38-V030", "kana": "おうふく", "kanji": "往復", "en": "round trip", "pos": "noun" },
+    { "id": "L38-V031", "kana": "はみがき", "kanji": "歯磨き", "en": "toothbrushing; toothpaste", "pos": "noun" },
+    { "id": "L38-V032", "kana": "はんこ", "en": "seal, name stamp", "pos": "noun" },
+    { "id": "L38-V033", "kana": "もうしこみしょ", "kanji": "申込書", "en": "application form", "pos": "noun" },
+    { "id": "L38-V034", "kana": "あっ、いけない。", "en": "Oh no! (noticing a mistake)", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L38-G1",
+      "pattern": "V dictionary のは adj です",
+      "meaning": "doing V is adj",
+      "explanation": "の turns a verb phrase into a noun, so the whole action can be the topic: およぐのは きもちが いいです. The verb is in the dictionary form, and the phrase can include its own object and particles (あさ はやく こうえんを あるくのは…). Typical adjectives here are おもしろい, むずかしい, たのしい, たいへん and きけん. A common mistake is to leave の out and say およぐは.",
+      "examples": [
+        { "jp": "双子を育てるのは大変です。", "kana": "ふたごを そだてるのは たいへんです。", "en": "Raising twins is hard work." },
+        { "jp": "朝早く海岸を歩くのは気持ちがいいです。", "kana": "あさ はやく かいがんを あるくのは きもちが いいです。", "en": "Walking along the seashore early in the morning feels good." },
+        { "jp": "一人で旅行するのはおもしろいです。", "kana": "ひとりで りょこうするのは おもしろいです。", "en": "Traveling alone is interesting." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "おんせんに ＿＿ きもちが いいです。", "en": "Bathing in a hot spring feels good.", "choices": ["はいるは", "はいるのは", "はいりますのは"], "answer": 1, "explain": "Dictionary form + の makes the action a noun, then は." },
+        { "type": "choice", "prompt": "かんじを ＿＿ のは たいへんです。", "en": "Memorizing kanji is hard.", "choices": ["おぼえる", "おぼえて", "おぼえます"], "answer": 0, "explain": "Use the dictionary form before のは." },
+        { "type": "choice", "prompt": "よる ひとりで あるく＿＿ あぶないです。", "en": "Walking alone at night is dangerous.", "choices": ["のを", "のに", "のは"], "answer": 2, "explain": "The action is the topic of the sentence, so のは." },
+        { "type": "choice", "prompt": "ともだちと はなすの＿＿ たのしいです。", "en": "Talking with friends is fun.", "choices": ["は", "を", "で"], "answer": 0, "explain": "The noun phrase はなすの is the topic, marked with は." },
+        { "type": "input", "prompt": "いぬの せわを ＿＿のは たいへんです。（します）", "en": "Looking after a dog is hard work.", "answer": "する", "explain": "The dictionary form of します is する." },
+        { "type": "input", "prompt": "にほんごで てがみを ＿＿のは むずかしいです。（かきます）", "en": "Writing letters in Japanese is difficult.", "answer": "かく", "explain": "The dictionary form of かきます is かく." }
+      ]
+    },
+    {
+      "id": "L38-G2",
+      "pattern": "V dictionary のが 好き / 嫌い / 上手 / 下手 / 速い / 遅い です",
+      "meaning": "like doing V; be good, fast, etc. at doing V",
+      "explanation": "Adjectives of liking and skill mark their object with が, so a verb phrase before them takes のが: わたしは えいがを みるのが すきです. はやい and おそい work the same way to describe how someone does an action: たなかさんは たべるのが はやいです. The person is the topic with は. ～ことが すきです is also possible, but の is more usual in conversation.",
+      "examples": [
+        { "jp": "わたしは星を見るのが好きです。", "kana": "わたしは ほしを みるのが すきです。", "en": "I like looking at the stars." },
+        { "jp": "リーさんは人の名前を覚えるのが速いです。", "kana": "リーさんは ひとの なまえを おぼえるのが はやいです。", "en": "Lee is quick at learning people's names." },
+        { "jp": "弟は歩くのが遅いです。", "kana": "おとうとは あるくのが おそいです。", "en": "My little brother is a slow walker." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "マリアさんは えを かく＿＿ じょうずです。", "en": "Maria is good at drawing.", "choices": ["のが", "のを", "のに"], "answer": 0, "explain": "じょうず marks its object with が, so のが." },
+        { "type": "choice", "prompt": "わたしは はなを ＿＿ のが すきです。", "en": "I like growing flowers.", "choices": ["そだてて", "そだてます", "そだてる"], "answer": 2, "explain": "Use the dictionary form before のが." },
+        { "type": "choice", "prompt": "キムさんは たべるの＿＿ はやいです。", "en": "Kim eats fast.", "choices": ["を", "が", "へ"], "answer": 1, "explain": "はやい describes the action, marked with が." },
+        { "type": "choice", "prompt": "わたしは うそを ＿＿ きらいです。", "en": "I hate telling lies.", "choices": ["つくのを", "つきますが", "つくが", "つくのが"], "answer": 3, "explain": "Dictionary form つく + のが before きらい." },
+        { "type": "input", "prompt": "あには ギターを ＿＿のが じょうずです。（ひきます）", "en": "My older brother is good at playing the guitar.", "answer": "ひく", "explain": "The dictionary form of ひきます is ひく." },
+        { "type": "input", "prompt": "わたしは りょうりを つくるの＿＿ へたです。", "en": "I'm bad at cooking.", "answer": "が", "explain": "へた takes が, just like じょうず." }
+      ]
+    },
+    {
+      "id": "L38-G3",
+      "pattern": "V dictionary のを 忘れました",
+      "meaning": "forgot to do V",
+      "explanation": "Use this when you intended to do something but it slipped your mind. The action is the object of わすれます, so it takes のを. The verb stays in the dictionary form even though the forgetting is past: くすりを のむのを わすれました, not のんだのを. (With the た-form, のんだのを わすれました, it would mean you did it and then forgot that you had.)",
+      "examples": [
+        { "jp": "部屋の鍵をかけるのを忘れました。", "kana": "へやの かぎを かけるのを わすれました。", "en": "I forgot to lock the room." },
+        { "jp": "書類にはんこを押すのを忘れました。", "kana": "しょるいに はんこを おすのを わすれました。", "en": "I forgot to stamp the document with my seal." },
+        { "jp": "牛乳を買うのを忘れて、また店へ行きました。", "kana": "ぎゅうにゅうを かうのを わすれて、また みせへ いきました。", "en": "I forgot to buy milk and went to the shop again." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "エアコンを ＿＿ わすれました。", "en": "I forgot to turn off the air conditioner.", "choices": ["けすのを", "けしたのを", "けしてを"], "answer": 0, "explain": "For something you failed to do, use dictionary form + のを." },
+        { "type": "choice", "prompt": "しゅくだいを もって くる＿＿ わすれました。", "en": "I forgot to bring my homework.", "choices": ["のが", "のは", "のを"], "answer": 2, "explain": "The action is the object of わすれました, so のを." },
+        { "type": "choice", "prompt": "あっ、いけない。たなかさんに ＿＿ のを わすれました。", "en": "Oh no! I forgot to call Tanaka.", "choices": ["でんわして", "でんわする", "でんわします"], "answer": 1, "explain": "Use the dictionary form でんわする before のを." },
+        { "type": "choice", "prompt": "パソコンの でんげんを きるのを ＿＿。", "en": "I forgot to turn off the computer.", "choices": ["わすれました", "すきです", "むずかしいです"], "answer": 0, "explain": "のを needs a verb such as わすれました; すき and むずかしい don't take を here." },
+        { "type": "input", "prompt": "くすりを ＿＿のを わすれました。（のみます）", "en": "I forgot to take my medicine.", "answer": "のむ", "explain": "The dictionary form of のみます is のむ." },
+        { "type": "input", "prompt": "てがみに きってを ＿＿のを わすれました。（はります = stick on）", "en": "I forgot to put a stamp on the letter.", "answer": "はる", "explain": "はります is Group I, so the dictionary form is はる." }
+      ]
+    },
+    {
+      "id": "L38-G4",
+      "pattern": "plain form のを 知って いますか",
+      "meaning": "do you know that ...?",
+      "explanation": "This asks whether the listener has heard a piece of news or a fact. Before のを you can use any plain form: dictionary, ない, た. Nouns and な-adjectives take な: たなかさんが びょうきなのを しって いますか. To say you didn't know until now, answer いいえ、しりませんでした; しりません would mean you still don't know. Inside the clause the subject takes が.",
+      "examples": [
+        { "jp": "駅前に大きなホテルができたのを知っていますか。", "kana": "えきまえに おおきな ホテルが できたのを しって いますか。", "en": "Did you know a big hotel has opened in front of the station?" },
+        { "jp": "明日会議がないのを知っていますか。", "kana": "あした かいぎが ないのを しって いますか。", "en": "Do you know there's no meeting tomorrow?" },
+        { "jp": "キムさんが来月結婚するのを知っていますか。", "kana": "キムさんが らいげつ けっこんするのを しって いますか。", "en": "Do you know that Kim is getting married next month?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "きむらさんが せんしゅう ＿＿ のを しって いますか。", "en": "Do you know that Kimura left the hospital last week?", "choices": ["たいいんしました", "たいいんした", "たいいんして"], "answer": 1, "explain": "A past fact takes the plain た-form before のを." },
+        { "type": "choice", "prompt": "あしたから やすみ＿＿ のを しって いますか。", "en": "Do you know that we're off from tomorrow?", "choices": ["だ", "の", "な"], "answer": 2, "explain": "A noun takes な before の: やすみなのを." },
+        { "type": "choice", "prompt": "リーさんが くにへ かえったのを しって いますか。…いいえ、＿＿。", "en": "Do you know Lee went back home? — No, I didn't know.", "choices": ["しりませんでした", "しって いました", "しりました"], "answer": 0, "explain": "You have just learned it, so the past negative しりませんでした is natural." },
+        { "type": "choice", "prompt": "たなかさんに あかちゃんが うまれた＿＿ しって いますか。", "en": "Did you know that Tanaka has had a baby?", "choices": ["のが", "のを", "のは"], "answer": 1, "explain": "The fact is the object of しって います, so のを." },
+        { "type": "input", "prompt": "らいしゅう テストが ＿＿のを しって いますか。（あります）", "en": "Do you know there's a test next week?", "answer": "ある", "explain": "The plain form of あります is ある." },
+        { "type": "input", "prompt": "かちょうが かいしゃを ＿＿のを しって いますか。（やめました）", "en": "Do you know the section manager quit the company?", "answer": "やめた", "explain": "The plain form of やめました is やめた." }
+      ]
+    },
+    {
+      "id": "L38-G5",
+      "pattern": "plain form のは N です",
+      "meaning": "the one / place / time / reason that ... is N",
+      "explanation": "Put the information you want to stress at the end: わたしは おおさかで うまれました → わたしが うまれたのは おおさかです. The の stands for the person, thing, place or time, and N after のは is the key new information. The clause before の is in the plain form and its subject takes が, not は. な-adjectives take な: いちばん たいせつなのは けんこうです.",
+      "examples": [
+        { "jp": "わたしが育ったのは小さな町です。", "kana": "わたしが そだったのは ちいさな まちです。", "en": "The place where I grew up is a small town." },
+        { "jp": "いちばん大切なのは家族です。", "kana": "いちばん たいせつなのは かぞくです。", "en": "What matters most is family." },
+        { "jp": "この書類を書いたのは木村さんです。", "kana": "この しょるいを かいたのは きむらさんです。", "en": "The person who wrote this document is Kimura." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたし＿＿ うまれたのは ちいさな しまです。", "en": "The place where I was born is a small island.", "choices": ["は", "が", "を"], "answer": 1, "explain": "The subject inside the clause takes が." },
+        { "type": "choice", "prompt": "いちばん ＿＿ のは はつおんです。", "en": "The most difficult thing is the pronunciation.", "choices": ["むずかしいな", "むずかしいだ", "むずかしい"], "answer": 2, "explain": "An い-adjective goes directly before の with nothing added." },
+        { "type": "choice", "prompt": "かいぎが はじまる＿＿ ２じです。", "en": "The time the meeting starts is two o'clock.", "choices": ["のは", "のを", "のに"], "answer": 0, "explain": "The clause is the topic and 2:00 is the key information, so のは." },
+        { "type": "choice", "prompt": "いま いちばん ＿＿ のは じかんです。", "en": "What I need most now is time.", "choices": ["ほしいな", "ほしいの", "ほしい"], "answer": 2, "explain": "ほしい is an い-adjective, so it goes straight before のは." },
+        { "type": "input", "prompt": "わたしが にほんへ ＿＿のは きょねんの ３がつです。（きました）", "en": "It was in March last year that I came to Japan.", "answer": "きた", "explain": "Use the plain past きた before のは." },
+        { "type": "input", "prompt": "この まちで いちばん ゆうめい＿＿のは おんせんです。", "en": "What this town is most famous for is its hot spring.", "answer": "な", "explain": "A な-adjective keeps な before の: ゆうめいなのは." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "育", "meaning": "raise, grow", "on": ["イク"], "kun": ["そだつ", "そだてる"], "words": [
+      { "word": "育てる", "kana": "そだてる", "en": "to raise, to grow" },
+      { "word": "育つ", "kana": "そだつ", "en": "to grow up" },
+      { "word": "教育", "kana": "きょういく", "en": "education" }
+    ] },
+    { "char": "退", "meaning": "retreat, leave", "on": ["タイ"], "kun": ["しりぞく"], "words": [
+      { "word": "退院", "kana": "たいいん", "en": "leaving the hospital" },
+      { "word": "退屈", "kana": "たいくつ", "en": "boring, bored" }
+    ] },
+    { "char": "押", "meaning": "push, press", "on": ["オウ"], "kun": ["おす"], "words": [
+      { "word": "押す", "kana": "おす", "en": "to push, to stamp" },
+      { "word": "押し入れ", "kana": "おしいれ", "en": "closet for bedding" }
+    ] },
+    { "char": "温", "meaning": "warm", "on": ["オン"], "kun": ["あたたかい", "あたためる"], "words": [
+      { "word": "温泉", "kana": "おんせん", "en": "hot spring" },
+      { "word": "温度", "kana": "おんど", "en": "temperature" },
+      { "word": "温かい", "kana": "あたたかい", "en": "warm (to the touch)" }
+    ] },
+    { "char": "泉", "meaning": "spring, fountain", "on": ["セン"], "kun": ["いずみ"], "words": [
+      { "word": "温泉", "kana": "おんせん", "en": "hot spring" },
+      { "word": "泉", "kana": "いずみ", "en": "spring, fountain" }
+    ] },
+    { "char": "片", "meaning": "one side, one of a pair", "on": ["ヘン"], "kun": ["かた"], "words": [
+      { "word": "片道", "kana": "かたみち", "en": "one way" },
+      { "word": "片づける", "kana": "かたづける", "en": "to tidy up" },
+      { "word": "片方", "kana": "かたほう", "en": "one of a pair" }
+    ] },
+    { "char": "歯", "meaning": "tooth", "on": ["シ"], "kun": ["は"], "words": [
+      { "word": "歯", "kana": "は", "en": "tooth" },
+      { "word": "歯医者", "kana": "はいしゃ", "en": "dentist" },
+      { "word": "歯磨き", "kana": "はみがき", "en": "toothbrushing; toothpaste" }
+    ] }
+  ]
+}

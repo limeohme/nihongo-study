@@ -1,0 +1,194 @@
+{
+  "lesson": 9,
+  "title": "Likes, skills and reasons",
+  "vocab": [
+    { "id": "L09-V001", "kana": "わかります", "en": "understand", "pos": "verb1", "note": "N が わかります" },
+    { "id": "L09-V002", "kana": "あります", "en": "have (things, time, plans)", "pos": "verb1", "note": "N が あります" },
+    { "id": "L09-V003", "kana": "すき", "kanji": "好き", "en": "liked, fond of", "pos": "na-adj" },
+    { "id": "L09-V004", "kana": "きらい", "kanji": "嫌い", "en": "disliked", "pos": "na-adj", "note": "ends in い but is a な-adjective" },
+    { "id": "L09-V005", "kana": "じょうず", "kanji": "上手", "en": "good at, skillful", "pos": "na-adj", "note": "not used about yourself" },
+    { "id": "L09-V006", "kana": "へた", "kanji": "下手", "en": "poor at, unskillful", "pos": "na-adj" },
+    { "id": "L09-V007", "kana": "のみもの", "kanji": "飲み物", "en": "drink, beverage", "pos": "noun" },
+    { "id": "L09-V008", "kana": "りょうり", "kanji": "料理", "en": "cooking, dish", "pos": "noun" },
+    { "id": "L09-V009", "kana": "スポーツ", "en": "sport", "pos": "noun" },
+    { "id": "L09-V010", "kana": "やきゅう", "kanji": "野球", "en": "baseball", "pos": "noun" },
+    { "id": "L09-V011", "kana": "ダンス", "en": "dance, dancing", "pos": "noun" },
+    { "id": "L09-V012", "kana": "りょこう", "kanji": "旅行", "en": "trip, travel", "pos": "noun" },
+    { "id": "L09-V013", "kana": "おんがく", "kanji": "音楽", "en": "music", "pos": "noun" },
+    { "id": "L09-V014", "kana": "うた", "kanji": "歌", "en": "song", "pos": "noun" },
+    { "id": "L09-V015", "kana": "ジャズ", "en": "jazz", "pos": "noun" },
+    { "id": "L09-V016", "kana": "コンサート", "en": "concert", "pos": "noun" },
+    { "id": "L09-V017", "kana": "カラオケ", "en": "karaoke", "pos": "noun" },
+    { "id": "L09-V018", "kana": "かぶき", "kanji": "歌舞伎", "en": "kabuki", "pos": "noun" },
+    { "id": "L09-V019", "kana": "アニメ", "en": "anime", "pos": "noun" },
+    { "id": "L09-V020", "kana": "え", "kanji": "絵", "en": "picture, drawing", "pos": "noun" },
+    { "id": "L09-V021", "kana": "じ", "kanji": "字", "en": "letter, character, handwriting", "pos": "noun" },
+    { "id": "L09-V022", "kana": "かんじ", "kanji": "漢字", "en": "kanji", "pos": "noun" },
+    { "id": "L09-V023", "kana": "ひらがな", "en": "hiragana", "pos": "noun" },
+    { "id": "L09-V024", "kana": "カタカナ", "en": "katakana", "pos": "noun" },
+    { "id": "L09-V025", "kana": "ローマじ", "kanji": "ローマ字", "en": "romaji, Roman letters", "pos": "noun" },
+    { "id": "L09-V026", "kana": "こまかい おかね", "kanji": "細かい お金", "en": "small change", "pos": "noun" },
+    { "id": "L09-V027", "kana": "チケット", "en": "ticket (concert, film)", "pos": "noun" },
+    { "id": "L09-V028", "kana": "じかん", "kanji": "時間", "en": "time", "pos": "noun" },
+    { "id": "L09-V029", "kana": "ようじ", "kanji": "用事", "en": "something to do, errand", "pos": "noun" },
+    { "id": "L09-V030", "kana": "やくそく", "kanji": "約束", "en": "appointment, promise", "pos": "noun" },
+    { "id": "L09-V031", "kana": "アルバイト", "en": "part-time job", "pos": "noun" },
+    { "id": "L09-V032", "kana": "ごしゅじん", "kanji": "ご主人", "en": "(someone else's) husband", "pos": "noun" },
+    { "id": "L09-V033", "kana": "おっと", "kanji": "夫", "en": "(my) husband", "pos": "noun" },
+    { "id": "L09-V034", "kana": "つま", "kanji": "妻", "en": "(my) wife", "pos": "noun" },
+    { "id": "L09-V035", "kana": "こども", "kanji": "子ども", "en": "child", "pos": "noun" },
+    { "id": "L09-V036", "kana": "よく", "en": "well, often", "pos": "adverb" },
+    { "id": "L09-V037", "kana": "だいたい", "en": "mostly, roughly", "pos": "adverb" },
+    { "id": "L09-V038", "kana": "たくさん", "en": "many, much, a lot", "pos": "adverb" },
+    { "id": "L09-V039", "kana": "すこし", "kanji": "少し", "en": "a little, a few", "pos": "adverb" },
+    { "id": "L09-V040", "kana": "ぜんぜん", "kanji": "全然", "en": "not at all (with negative)", "pos": "adverb" },
+    { "id": "L09-V041", "kana": "はやく", "kanji": "早く", "en": "early, quickly", "pos": "adverb" },
+    { "id": "L09-V042", "kana": "～から", "en": "because …", "pos": "conjunction" },
+    { "id": "L09-V043", "kana": "どうして", "en": "why", "pos": "adverb" },
+    { "id": "L09-V044", "kana": "ざんねんですね", "kanji": "残念ですね", "en": "That's a pity.", "pos": "expression" }
+  ],
+  "grammar": [
+    {
+      "id": "L09-G1",
+      "pattern": "N が すきです／きらいです／じょうずです／へたです",
+      "meaning": "like / dislike / be good at / be bad at N",
+      "explanation": "With すき, きらい, じょうず and へた, the thing you like or are good at is marked with が, not を: わたしは おんがくが すきです. All four are な-adjectives, so the negative is ～じゃありません: すきじゃありません. じょうず praises someone, so don't use it about yourself; it sounds like boasting. To ask about preferences, use どんな N が すきですか.",
+      "examples": [
+        { "jp": "わたしは 音楽が 好きです。", "kana": "わたしは おんがくが すきです。", "en": "I like music." },
+        { "jp": "マリアさんは 料理が 上手です。", "kana": "マリアさんは りょうりが じょうずです。", "en": "Maria is a good cook." },
+        { "jp": "わたしは 歌が 下手です。", "kana": "わたしは うたが へたです。", "en": "I'm bad at singing." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは スポーツ＿＿ すきです。", "en": "I like sports.", "choices": ["が", "を", "に"], "answer": 0, "explain": "The thing you like is marked with が." },
+        { "type": "choice", "prompt": "ミラーさんは ダンスが ＿＿です。", "en": "Mr. Miller is good at dancing.", "choices": ["すき", "じょうず", "きらい"], "answer": 1, "explain": "'Good at' is じょうず." },
+        { "type": "choice", "prompt": "＿＿ スポーツが すきですか。やきゅうが すきです。", "en": "What kind of sports do you like? I like baseball.", "choices": ["どう", "どれ", "どんな"], "answer": 2, "explain": "どんな + noun asks 'what kind of'." },
+        { "type": "choice", "prompt": "わたしは さかなが ＿＿。", "en": "I don't like fish.", "choices": ["すきじゃありません", "すきです", "じょうずです"], "answer": 0, "explain": "すき is a な-adjective; its negative is すきじゃありません." },
+        { "type": "input", "prompt": "わたしは やさい＿＿ きらいです。", "en": "I dislike vegetables.", "answer": "が", "explain": "きらい takes が for its object." },
+        { "type": "input", "prompt": "わたしは えが じょうずじゃありません。＿＿です。", "en": "I'm not good at drawing. I'm bad at it.", "answer": "へた", "explain": "The opposite of じょうず is へた." }
+      ]
+    },
+    {
+      "id": "L09-G2",
+      "pattern": "N が あります",
+      "meaning": "have N (things, time, plans)",
+      "explanation": "あります can mean 'have' when talking about possessions, time or plans: わたしは カメラが あります. The thing you have is marked with が, not を. The negative is ありません: じかんが ありません (I have no time). This あります is for things and abstract nouns; for people and animals, a different verb is used (lesson 10).",
+      "examples": [
+        { "jp": "わたしは パソコンが あります。", "kana": "わたしは パソコンが あります。", "en": "I have a computer." },
+        { "jp": "今日は 時間が ありません。", "kana": "きょうは じかんが ありません。", "en": "I don't have time today." },
+        { "jp": "あした 約束が あります。", "kana": "あした やくそくが あります。", "en": "I have an appointment tomorrow." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "わたしは カメラ＿＿ あります。", "en": "I have a camera.", "choices": ["を", "が", "で"], "answer": 1, "explain": "The thing you have is marked with が." },
+        { "type": "choice", "prompt": "すみません、こんばんは ようじが ＿＿。", "en": "Sorry, I have something to do tonight.", "choices": ["あります", "ありません", "わかります"], "answer": 0, "explain": "Having plans is expressed with あります." },
+        { "type": "choice", "prompt": "じかんが ありますか。いいえ、＿＿。", "en": "Do you have time? No, I don't.", "choices": ["あります", "すきです", "ありません"], "answer": 2, "explain": "The negative answer is ありません." },
+        { "type": "choice", "prompt": "コンサートの チケットが ＿＿。いっしょに いきませんか。", "en": "I have concert tickets. Would you like to go together?", "choices": ["わかります", "あります", "ありません"], "answer": 1, "explain": "You can only invite someone if you have the tickets." },
+        { "type": "input", "prompt": "わたしは じてんしゃ＿＿ あります。", "en": "I have a bicycle.", "answer": "が", "explain": "N が あります = have N." },
+        { "type": "input", "prompt": "Write 'don't have': きょうは しゅくだいが ＿＿。", "en": "I have no homework today.", "answer": "ありません", "explain": "The negative of あります is ありません." }
+      ]
+    },
+    {
+      "id": "L09-G3",
+      "pattern": "N が わかります",
+      "meaning": "understand N",
+      "explanation": "わかります means 'understand', and what you understand is marked with が: えいごが わかります. Using を here is a very common mistake. The negative is わかりません, which is also the polite way to say 'I don't know' or 'I don't understand'.",
+      "examples": [
+        { "jp": "わたしは 英語が わかります。", "kana": "わたしは えいごが わかります。", "en": "I understand English." },
+        { "jp": "漢字が 少し わかります。", "kana": "かんじが すこし わかります。", "en": "I understand a little kanji." },
+        { "jp": "この 言葉が わかりますか。", "kana": "この ことばが わかりますか。", "en": "Do you understand this word?" }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "ミラーさんは にほんご＿＿ わかります。", "en": "Mr. Miller understands Japanese.", "choices": ["が", "を", "へ"], "answer": 0, "explain": "わかります takes が, not を." },
+        { "type": "choice", "prompt": "カタカナが わかりますか。はい、＿＿。", "en": "Do you understand katakana? Yes, I do.", "choices": ["あります", "わかります", "すきです"], "answer": 1, "explain": "Answer with the same verb: わかります." },
+        { "type": "choice", "prompt": "この かんじが ＿＿か。いいえ、わかりません。", "en": "Do you understand this kanji? No, I don't.", "choices": ["あります", "じょうずです", "わかります"], "answer": 2, "explain": "The answer わかりません shows the question used わかります." },
+        { "type": "choice", "prompt": "わたしは ちゅうごくごが ぜんぜん ＿＿。", "en": "I don't understand Chinese at all.", "choices": ["わかります", "わかりません", "わかりました"], "answer": 1, "explain": "ぜんぜん goes with a negative verb." },
+        { "type": "input", "prompt": "えいご＿＿ わかりますか。", "en": "Do you understand English?", "answer": "が", "explain": "The thing you understand takes が." },
+        { "type": "input", "prompt": "この ことばが わかりますか。いいえ、＿＿。", "en": "Do you understand this word? No, I don't.", "answer": "わかりません", "explain": "The negative of わかります is わかりません." }
+      ]
+    },
+    {
+      "id": "L09-G4",
+      "pattern": "よく／だいたい／たくさん／すこし／あまり／ぜんぜん",
+      "meaning": "Adverbs of degree and amount",
+      "explanation": "Degree adverbs come before the verb or adjective. よく (well), だいたい (mostly) and すこし (a little) are used with affirmative verbs; あまり (not very) and ぜんぜん (not at all) are used with negative verbs. たくさん (a lot) and すこし describe quantity, often with あります. In textbook Japanese, ぜんぜん with an affirmative verb is considered incorrect.",
+      "examples": [
+        { "jp": "英語が よく わかります。", "kana": "えいごが よく わかります。", "en": "I understand English well." },
+        { "jp": "お金が たくさん あります。", "kana": "おかねが たくさん あります。", "en": "I have a lot of money." },
+        { "jp": "韓国語が 全然 わかりません。", "kana": "かんこくごが ぜんぜん わかりません。", "en": "I don't understand Korean at all." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "にほんごが ＿＿ わかります。", "en": "I mostly understand Japanese.", "choices": ["ぜんぜん", "だいたい", "あまり"], "answer": 1, "explain": "だいたい (mostly) works with an affirmative verb." },
+        { "type": "choice", "prompt": "フランスごが ＿＿ わかりません。", "en": "I don't understand French at all.", "choices": ["よく", "だいたい", "ぜんぜん"], "answer": 2, "explain": "'Not at all' is ぜんぜん + negative." },
+        { "type": "choice", "prompt": "じかんが ＿＿ ありません。", "en": "I don't have much time.", "choices": ["あまり", "すこし", "たくさん"], "answer": 0, "explain": "あまり + negative means 'not much'." },
+        { "type": "choice", "prompt": "わたしは アニメの ＤＶＤが ＿＿ あります。", "en": "I have a lot of anime DVDs.", "choices": ["ぜんぜん", "たくさん", "あまり"], "answer": 1, "explain": "たくさん means 'a lot' with an affirmative verb." },
+        { "type": "input", "prompt": "かんじが ＿＿ わかります。(a little)", "en": "I understand a little kanji.", "answer": "すこし", "explain": "'A little' is すこし." },
+        { "type": "input", "prompt": "やきゅうが ＿＿ わかりません。(not at all)", "en": "I don't understand baseball at all.", "answer": "ぜんぜん", "explain": "'Not at all' is ぜんぜん + negative." }
+      ]
+    },
+    {
+      "id": "L09-G5",
+      "pattern": "S1 から、S2",
+      "meaning": "Because S1, S2",
+      "explanation": "から after a sentence gives a reason: じかんが ありませんから、タクシーで いきます. The reason comes first and the result second, which is the opposite of English 'S2 because S1'. In polite speech, use the です/ます form before から. You can also give just the reason, ending with ～から or ～からです.",
+      "examples": [
+        { "jp": "時間が ありませんから、新聞を 読みません。", "kana": "じかんが ありませんから、しんぶんを よみません。", "en": "I don't read the newspaper because I have no time." },
+        { "jp": "今日は 用事が ありますから、早く 帰ります。", "kana": "きょうは ようじが ありますから、はやく かえります。", "en": "I have something to do today, so I'll go home early." },
+        { "jp": "この 店は 安いですから、いつも ここで 買います。", "kana": "この みせは やすいですから、いつも ここで かいます。", "en": "This shop is cheap, so I always buy things here." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "いそがしいです＿＿、どこも いきません。", "en": "I'm busy, so I won't go anywhere.", "choices": ["が", "から", "と"], "answer": 1, "explain": "から gives the reason." },
+        { "type": "choice", "prompt": "じかんが ありません＿＿、タクシーで いきます。", "en": "I don't have time, so I'll go by taxi.", "choices": ["から", "が", "を"], "answer": 0, "explain": "No time is the reason for taking a taxi." },
+        { "type": "choice", "prompt": "この レストランは おいしいですから、＿＿。", "en": "This restaurant is good, so I come here often.", "choices": ["たかいです", "ぜんぜん きません", "よく きます"], "answer": 2, "explain": "The result must follow logically from the reason." },
+        { "type": "choice", "prompt": "やきゅうが すきですから、＿＿。", "en": "I like baseball, so I often watch it on TV.", "choices": ["へたです", "よく テレビで みます", "あまり みません"], "answer": 1, "explain": "Liking baseball is a reason to watch it often." },
+        { "type": "input", "prompt": "あした テストが あります＿＿、こんばん べんきょうします。", "en": "I have a test tomorrow, so I'll study tonight.", "answer": "から", "explain": "から marks the reason." },
+        { "type": "input", "prompt": "さむいです＿＿、きょうは うちに います。", "en": "It's cold, so I'll stay home today.", "answer": "から", "explain": "The cold weather is the reason." }
+      ]
+    },
+    {
+      "id": "L09-G6",
+      "pattern": "どうして ～か",
+      "meaning": "Why …?",
+      "explanation": "どうして asks for a reason: どうして たべませんか (Why don't you eat?). The answer usually ends with ～から: じかんが ありませんから. Answering with just a sentence and no から can sound abrupt, so add から to make it clear you are giving a reason.",
+      "examples": [
+        { "jp": "どうして 朝ごはんを 食べませんか。時間が ありませんから。", "kana": "どうして あさごはんを たべませんか。じかんが ありませんから。", "en": "Why don't you eat breakfast? Because I don't have time." },
+        { "jp": "どうして 日本語を 勉強しますか。日本の 歌が 好きですから。", "kana": "どうして にほんごを べんきょうしますか。にほんの うたが すきですから。", "en": "Why do you study Japanese? Because I like Japanese songs." },
+        { "jp": "どうして きのう 来ませんでしたか。用事が ありましたから。", "kana": "どうして きのう きませんでしたか。ようじが ありましたから。", "en": "Why didn't you come yesterday? Because I had something to do." }
+      ],
+      "drills": [
+        { "type": "choice", "prompt": "＿＿ はやく かえりますか。ようじが ありますから。", "en": "Why are you going home early? Because I have something to do.", "choices": ["どうして", "どこ", "だれ"], "answer": 0, "explain": "The answer gives a reason, so the question asks 'why'." },
+        { "type": "choice", "prompt": "どうして タクシーで いきますか。じかんが あまり ありません＿＿。", "en": "Why are you going by taxi? Because I don't have much time.", "choices": ["が", "から", "か"], "answer": 1, "explain": "A reason in answer to どうして ends in から." },
+        { "type": "choice", "prompt": "A: どうして カラオケに いきませんか。 B: ＿＿。", "en": "A: Why aren't you going to karaoke? B: Because I'm bad at singing.", "choices": ["カラオケですから", "うたが じょうずですから", "うたが へたですから"], "answer": 2, "explain": "Being bad at singing explains not going." },
+        { "type": "choice", "prompt": "＿＿ にほんごを べんきょうしますか。にほんの アニメが すきですから。", "en": "Why do you study Japanese? Because I like Japanese anime.", "choices": ["いつ", "どうして", "どこで"], "answer": 1, "explain": "A から answer replies to どうして." },
+        { "type": "input", "prompt": "＿＿ さかなを たべませんか。きらいですから。", "en": "Why don't you eat fish? Because I don't like it.", "answer": "どうして", "explain": "'Why' is どうして." },
+        { "type": "input", "prompt": "どうして きのう きませんでしたか。ようじが ありました＿＿。", "en": "Why didn't you come yesterday? Because I had something to do.", "answer": "から", "explain": "End a reason with から." }
+      ]
+    }
+  ],
+  "kanji": [
+    { "char": "好", "meaning": "like, fond of", "on": ["コウ"], "kun": ["すき", "このむ"], "words": [
+      { "word": "好き", "kana": "すき", "en": "liked" },
+      { "word": "大好き", "kana": "だいすき", "en": "really like, love" }
+    ] },
+    { "char": "歌", "meaning": "song, sing", "on": ["カ"], "kun": ["うた", "うたう"], "words": [
+      { "word": "歌", "kana": "うた", "en": "song" },
+      { "word": "歌手", "kana": "かしゅ", "en": "singer" },
+      { "word": "歌舞伎", "kana": "かぶき", "en": "kabuki" }
+    ] },
+    { "char": "字", "meaning": "character, letter", "on": ["ジ"], "kun": [], "words": [
+      { "word": "字", "kana": "じ", "en": "character, handwriting" },
+      { "word": "漢字", "kana": "かんじ", "en": "kanji" },
+      { "word": "ローマ字", "kana": "ローマじ", "en": "romaji" }
+    ] },
+    { "char": "楽", "meaning": "fun, music, ease", "on": ["ガク", "ラク"], "kun": ["たのしい"], "words": [
+      { "word": "楽しい", "kana": "たのしい", "en": "fun" },
+      { "word": "音楽", "kana": "おんがく", "en": "music" }
+    ] },
+    { "char": "音", "meaning": "sound", "on": ["オン"], "kun": ["おと"], "words": [
+      { "word": "音楽", "kana": "おんがく", "en": "music" },
+      { "word": "音", "kana": "おと", "en": "sound" }
+    ] },
+    { "char": "少", "meaning": "a little, few", "on": ["ショウ"], "kun": ["すこし", "すくない"], "words": [
+      { "word": "少し", "kana": "すこし", "en": "a little" },
+      { "word": "少ない", "kana": "すくない", "en": "few, little" }
+    ] }
+  ]
+}
